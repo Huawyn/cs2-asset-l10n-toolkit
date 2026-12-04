@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <Configurations>Debug;Release</Configurations>
+    <LangVersion>latest</LangVersion>
+
+    <!-- Paradox Mods 配置路径 -->
+    <PublishConfigurationPath>Properties\PublishConfiguration.xml</PublishConfigurationPath>
+
+    <!-- 仅作为纯语言包外壳，不生成多余依赖 -->
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <!-- 自动引入 CS2 官方 Modding Toolchain（在游戏 Options -> Modding 中安装） -->
+  <Import Project="$([System.Environment]::GetEnvironmentVariable('CSII_TOOLPATH', 'EnvironmentVariableTarget.User'))\Mod.props" />
+  <Import Project="$([System.Environment]::GetEnvironmentVariable('CSII_TOOLPATH', 'EnvironmentVariableTarget.User'))\Mod.targets" />
+
+  <!-- 纯 I18n EveryWhere 语言包外壳不包含 ECS/Burst 系统，按官方 Mod.targets 说明跳过 Unity ECS 后处理 -->
+  <ItemGroup>
+    <Analyzer Remove="$(EntityPackagePath)\*.dll" />
+  </ItemGroup>
+  <Target Name="CheckUnityModProjectPath" />
+  <Target Name="CheckEntityPackagePath" />
+  <Target Name="RunModPostProcessor" />
+  <Target Name="RunModPublisher" AfterTargets="Publish">
+    <Error Condition="!Exists('$(ModPublisherPath)')" Text="Mod publisher not found, please check the path: $(ModPublisherPath)" />
+    <Message Text="Run mod publisher: $(ModPublisherArgs)" Importance="high" />
+    <Exec Command="$(ModPublisherArgs)" EnvironmentVariables="DOTNET_ROLL_FORWARD=Major" LogStandardErrorAsError="true" />
+  </Target>
+
+  <ItemGroup>
+    <Reference Include="Game">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Colossal.Logging">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- 自动将 lang/ 下的语言包 JSON 复制到编译输出与 Paradox Mods 发布包中 -->
+  <ItemGroup>
+    <Content Include="lang\**">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

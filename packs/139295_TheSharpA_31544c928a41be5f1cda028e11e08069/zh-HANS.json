@@ -1,0 +1,22 @@
+{
+  "Assets.DESCRIPTION[TheSharp Gate LOGOX]": "TheSharp 公寓大门 [兼容4车道道路]（无标志）",
+  "Assets.DESCRIPTION[TheSharp Gate]": "TheSharp 公寓大门 [兼容4车道道路]",
+  "Assets.DESCRIPTION[TheSharp Information]": "TheSharp 公寓警卫室",
+  "Assets.DESCRIPTION[TheSharp ParkingProp]": "TheSharp 公寓停车场道具（\r\n建议使用小巷）",
+  "Assets.DESCRIPTION[TheSharp Parking]": "TheSharp 公寓停车场，可容纳400辆车。",
+  "Assets.DESCRIPTION[TheSharpA]": "TheSharp 公寓 A型",
+  "Assets.DESCRIPTION[TheSharpB]": "TheSharp 公寓 B型",
+  "Assets.DESCRIPTION[TheSharpC]": "TheSharp 公寓 C型",
+  "Assets.DESCRIPTION[TheSharpD2]": "TheSharp 公寓 D2型",
+  "Assets.DESCRIPTION[TheSharpD]": "TheSharp 公寓 D型",
+  "Assets.NAME[TheSharp Gate LOGOX]": "TheSharp 大门（无标志）",
+  "Assets.NAME[TheSharp Gate]": "TheSharp 大门",
+  "Assets.NAME[TheSharp Information]": "TheSharp 服务台",
+  "Assets.NAME[TheSharp ParkingProp]": "TheSharp 停车场道具",
+  "Assets.NAME[TheSharp Parking]": "TheSharp 停车场",
+  "Assets.NAME[TheSharpA]": "The Sharp A",
+  "Assets.NAME[TheSharpB]": "The Sharp B",
+  "Assets.NAME[TheSharpC]": "The Sharp C",
+  "Assets.NAME[TheSharpD2]": "The Sharp D2",
+  "Assets.NAME[TheSharpD]": "The Sharp D"
+}

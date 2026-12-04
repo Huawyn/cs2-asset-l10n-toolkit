@@ -1,0 +1,18 @@
+{
+  "Assets.NAME[CSKRIParkingAwning]": "停车场雨棚",
+  "Assets.NAME[CSKRIParkingPARCSCCTV]": "停车场监控摄像头",
+  "Assets.NAME[CSKRIParkingPARCSFloor]": "停车场道闸地感",
+  "Assets.NAME[CSKRIParkingPARCSMainBox]": "停车场道闸主机",
+  "Assets.NAME[CSKRIParkingPARCSPayBox]": "停车场缴费机",
+  "Assets.NAME[CSKRIParkingPARCSSet]": "停车场道闸套装",
+  "Assets.NAME[CSKRParkingDecalAccessible1x]": "无障碍车位贴花 1x",
+  "Assets.NAME[CSKRParkingDecalAccessibleBlue1x]": "蓝色无障碍车位贴花 1x",
+  "Assets.NAME[CSKRParkingDecalClosed1x]": "封闭车位贴花 1x",
+  "Assets.NAME[CSKRParkingDecalClosed2x]": "封闭车位贴花 2x",
+  "Assets.NAME[CSKRParkingDecalClosed3x]": "封闭车位贴花 3x",
+  "Assets.NAME[CSKRParkingDecalClosed4x]": "封闭车位贴花 4x",
+  "Assets.NAME[CSKRParkingDecalClosed5x]": "封闭车位贴花 5x",
+  "Assets.NAME[CSKRParkingDecalClosedBoth1x]": "双侧封闭车位贴花 1x",
+  "Assets.NAME[CSKRParkingStopper2x]": "车位挡车器 2x",
+  "Assets.NAME[CSKRParkingStopper]": "车位挡车器"
+}

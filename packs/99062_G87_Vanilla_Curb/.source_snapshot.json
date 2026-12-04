@@ -1,0 +1,12 @@
+{
+  "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Round Decal]": "Vanilla curb cornerstone with rounded style to use with the **Vanilla Curb**",
+  "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Square Decal]": "Vanilla curb cornerstone with square style to use with the **Vanilla Curb**",
+  "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb Decal]": "Vanilla curb decal to use on elevated segments. Will be shown on top of surfaces and ground decals.",
+  "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb NetLane]": "Vanilla curb netlane to use on ground. Will be drawn on top of surfaces and ground decals. \n Will not work on elevated segments.",
+  "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb Short Decal]": "Short version of the vanilla curb decal to use on elevated segments. Will be shown on top of surfaces and ground decals.",
+  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Round Decal]": "G87 Vanilla Curb Cornerstone Rounded",
+  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Square Decal]": "G87 Vanilla Curb Cornerstone Square",
+  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Decal]": "G87 Vanilla Curb",
+  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb NetLane]": "G87 Vanilla Curb",
+  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Short Decal]": "G87 Vanilla Curb Short"
+}
