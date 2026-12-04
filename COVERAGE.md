@@ -1,9 +1,9 @@
 # 已覆盖外文资产模组汉化清单
 
-- 更新时间：`2026-12-04T21:20:01+08:00`
+- 更新时间：`2026-12-04T22:54:13+08:00`
 - 构建模式：`bilingual-desc`
-- 总覆盖模组数：**114** 个
-- 总词条进度：**2161 / 2161** (100.0%)
+- 总覆盖模组数：**135** 个
+- 总词条进度：**2332 / 2332** (100.0%)
 
 | Mod ID | 模组名称 | 版本 | 已翻/总计 | 完成度 |
 | :--- | :--- | :---: | :---: | :---: |
@@ -20,8 +20,10 @@
 | [128337](https://mods.paradoxplaza.com/mods/128337/Windows) | TheContinent1_f9941405c8a43895f9d71d466ad5682b | v4 | 4/4 | 100.0% |
 | [129958](https://mods.paradoxplaza.com/mods/129958/Windows) | guardrailConcrete1m_8998b4c25222fca81b7f3036bbf1d5b4 | v1 | 54/54 | 100.0% |
 | [130495](https://mods.paradoxplaza.com/mods/130495/Windows) | raisedPlanter1x1_f4a68f19df7d7dab0da774ed3bc954d2 | v1 | 32/32 | 100.0% |
+| [130868](https://mods.paradoxplaza.com/mods/130868/Windows) | CSKRPilotiVillaABCD | v5 | 8/8 | 100.0% |
 | [132517](https://mods.paradoxplaza.com/mods/132517/Windows) | csemart_8316e7b11fe52a42850ca96c2af2cc34 | v1 | 2/2 | 100.0% |
 | [133209](https://mods.paradoxplaza.com/mods/133209/Windows) | Yeouido XI_6cc80a99a38b010ad513a0303017ffd5 | v3 | 2/2 | 100.0% |
+| [133606](https://mods.paradoxplaza.com/mods/133606/Windows) | csstarbucksdt_8907ae6ccca9450b893145ed3650ff9f | v2 | 2/2 | 100.0% |
 | [134038](https://mods.paradoxplaza.com/mods/134038/Windows) | Volchoria Map Theme 2K test | v1 | 1/1 | 100.0% |
 | [134530](https://mods.paradoxplaza.com/mods/134530/Windows) | cskrstonefencewall2m_6d3f5cc723823b229eb90c5835e6cc11 | v1 | 8/8 | 100.0% |
 | [134562](https://mods.paradoxplaza.com/mods/134562/Windows) | Bench_b91a9359ed01eaae5e19e28924f0fb69 | v8 | 42/42 | 100.0% |
@@ -54,8 +56,10 @@
 | [144643](https://mods.paradoxplaza.com/mods/144643/Windows) | ResidentialRentPlanterThree_3a7c3d4e48bb539d3a32fb719c16419b | v1 | 6/6 | 100.0% |
 | [145679](https://mods.paradoxplaza.com/mods/145679/Windows) | ResidentialRentPlanterFive_d7096b66810f34522fb1d62e1937ad02 | v2 | 6/6 | 100.0% |
 | [146159](https://mods.paradoxplaza.com/mods/146159/Windows) | IFS_fe2f74cc985fa62abb44dabd6636798e | v5 | 1/1 | 100.0% |
+| [146450](https://mods.paradoxplaza.com/mods/146450/Windows) | EcoCity Xi A 101_c4cf7baabf187c51586902281c88094c | v1 | 32/32 | 100.0% |
 | [146530](https://mods.paradoxplaza.com/mods/146530/Windows) | JPfence01_e96b3d7c26880ba6ed71d9a39840c0de | v1 | 6/6 | 100.0% |
 | [146849](https://mods.paradoxplaza.com/mods/146849/Windows) | Park1_3f8cb0d83584e0372f1f4741f595e068 | v1 | 1/1 | 100.0% |
+| [147164](https://mods.paradoxplaza.com/mods/147164/Windows) | BreusovHouse_4c1300c9c738fc970c1739302a03759f | v2 | 2/2 | 100.0% |
 | [147821](https://mods.paradoxplaza.com/mods/147821/Windows) | booyoungB_a4f148f3527f6d4cab91ca5fd1648d9f | v2 | 14/14 | 100.0% |
 | [149013](https://mods.paradoxplaza.com/mods/149013/Windows) | CSKRIParkingPARCSSet | v3 | 16/16 | 100.0% |
 | [149016](https://mods.paradoxplaza.com/mods/149016/Windows) | CSKRFireStation_e59b9d22b0856ee789e7f7100db8ede4 | v1 | 2/2 | 100.0% |
@@ -95,10 +99,12 @@
 | [156408](https://mods.paradoxplaza.com/mods/156408/Windows) | LOTTEMart CommercialHigh_0df8f31cde627d14abd7c4bc0232783d | v1 | 6/6 | 100.0% |
 | [156427](https://mods.paradoxplaza.com/mods/156427/Windows) | Playground1_4baa78f25d6aea4d60feaa2d1d9f62b9 | v1 | 2/2 | 100.0% |
 | [157210](https://mods.paradoxplaza.com/mods/157210/Windows) | MRM005VardhikaProcessHallLongV004_1aa71c9f21138384aad726fac9f2124d | v1 | 24/24 | 100.0% |
+| [158570](https://mods.paradoxplaza.com/mods/158570/Windows) | CSKRMotorwayMedianFenceNetFence_f193ac4f98eb5356aacc2e249e0184ef | v4 | 3/3 | 100.0% |
 | [159269](https://mods.paradoxplaza.com/mods/159269/Windows) | SeptemberCorner_a6a28acbf55766ff29431950238aeab7 | v2 | 4/4 | 100.0% |
 | [159277](https://mods.paradoxplaza.com/mods/159277/Windows) | September_da698e5be96e62d3c6774b44d96b957d | v1 | 2/2 | 100.0% |
 | [160641](https://mods.paradoxplaza.com/mods/160641/Windows) | LineHigh_4f506ed6bc38b44b2af404100ffbce54 | v1 | 2/2 | 100.0% |
 | [160645](https://mods.paradoxplaza.com/mods/160645/Windows) | Line_c9e5b61783657e20093e8b4dd7e54119 | v1 | 1/1 | 100.0% |
+| [161786](https://mods.paradoxplaza.com/mods/161786/Windows) | Apt3C01B01V008_6bb06a2c8412a5fb4e63db65b2fff999 | v1 | 24/24 | 100.0% |
 | [162324](https://mods.paradoxplaza.com/mods/162324/Windows) | ResidentialRenovatedTen_22e1c90c93c9ab5df4d2958b32fb8642 | v1 | 1/1 | 100.0% |
 | [162335](https://mods.paradoxplaza.com/mods/162335/Windows) | School 214-2-22_ed81369ca86090c816fec3b39980bb03 | v1 | 2/2 | 100.0% |
 | [162965](https://mods.paradoxplaza.com/mods/162965/Windows) | KR CommercialHigh01_74a4d89eb1cdec02209dd36e54b28688 | v1 | 12/12 | 100.0% |
@@ -108,8 +114,23 @@
 | [165424](https://mods.paradoxplaza.com/mods/165424/Windows) | SovietElevatedMetro_cdced0a5ccc9a07f7adfa248b095cfea | v1 | 2/2 | 100.0% |
 | [165820](https://mods.paradoxplaza.com/mods/165820/Windows) | PalletJack01_ed0482eecfefc9147764d3d7622cf681 | v2 | 36/36 | 100.0% |
 | [166187](https://mods.paradoxplaza.com/mods/166187/Windows) | Apgujeong Hyundai Apt_e407c792c2cc094e2b299f2c7721d3bb | v2 | 7/7 | 100.0% |
+| [166488](https://mods.paradoxplaza.com/mods/166488/Windows) | zhyGlazedCraneGraphite_f7f77c1da5cfe570239acaa8922507ef | v3 | 15/15 | 100.0% |
+| [166996](https://mods.paradoxplaza.com/mods/166996/Windows) | NA_DuluthCentralHighSchool_e4d84303ecf3a2880fdcf10b0f2b675a | v1 | 4/4 | 100.0% |
+| [167206](https://mods.paradoxplaza.com/mods/167206/Windows) | LiangpingPeoplesHospitalV11_4bb9d16c935650f380228e6903e93dbe | v1 | 1/1 | 100.0% |
 | [167252](https://mods.paradoxplaza.com/mods/167252/Windows) | ResidentialBrick1447C1_4079b2ae0d4532a043301467bb101ba6 | v1 | 2/2 | 100.0% |
+| [167716](https://mods.paradoxplaza.com/mods/167716/Windows) | corsa24EU01VGSH | v2 | 4/4 | 100.0% |
+| [168063](https://mods.paradoxplaza.com/mods/168063/Windows) | TGV2N2RameMotrice | v2 | 3/3 | 100.0% |
+| [168096](https://mods.paradoxplaza.com/mods/168096/Windows) | VotourV5_a0734406f7e84d446914c019f8169310 | v1 | 1/1 | 100.0% |
+| [168167](https://mods.paradoxplaza.com/mods/168167/Windows) | Vare Junior Highschool | v1 | 1/1 | 100.0% |
+| [168392](https://mods.paradoxplaza.com/mods/168392/Windows) | LiangpingNo1DormitoryV25_4d6a22746803d2ebb1a2ccf06609eefc | v1 | 1/1 | 100.0% |
+| [168419](https://mods.paradoxplaza.com/mods/168419/Windows) | CST Citta Studi Pack | v2 | 56/56 | 100.0% |
+| [168902](https://mods.paradoxplaza.com/mods/168902/Windows) | DLH100NYKDAIFA_af9e351bca04dae174cb5f10e59b1a78 | v1 | 2/2 | 100.0% |
+| [169452](https://mods.paradoxplaza.com/mods/169452/Windows) | LadaAzimut_d49cec22f09faeb5ec8f80ed8e2ef995 | v9 | 5/5 | 100.0% |
 | [169531](https://mods.paradoxplaza.com/mods/169531/Windows) | McDonalds | v1 | 3/3 | 100.0% |
+| [170054](https://mods.paradoxplaza.com/mods/170054/Windows) | GLPFictionalLogisticsCenter_a907054b95aa75056ad3dea0dc829b4c | v1 | 2/2 | 100.0% |
+| [170522](https://mods.paradoxplaza.com/mods/170522/Windows) | LadaVesta_0e538306de0865f35370b825e01767a5 | v4 | 2/2 | 100.0% |
+| [170523](https://mods.paradoxplaza.com/mods/170523/Windows) | LadaAura_8ecd8438e39ae5726bd893b173827738 | v3 | 1/1 | 100.0% |
+| [170526](https://mods.paradoxplaza.com/mods/170526/Windows) | Moskvich3_8d07ee8c383ab1772c78175fdc2dcc80 | v3 | 2/2 | 100.0% |
 | [81336](https://mods.paradoxplaza.com/mods/81336/Windows) | ParkingLotsByDomeAssetPack | v5 | 54/54 | 100.0% |
 | [84644](https://mods.paradoxplaza.com/mods/84644/Windows) | 0Harmony | v30 | 9/9 | 100.0% |
 | [90896](https://mods.paradoxplaza.com/mods/90896/Windows) | G87 Piccana Tarumi IC Pack | v1 | 72/72 | 100.0% |

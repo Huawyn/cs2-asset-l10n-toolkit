@@ -28,6 +28,8 @@
     <Error Condition="!Exists('$(ModPublisherPath)')" Text="Mod publisher not found, please check the path: $(ModPublisherPath)" />
     <Message Text="Run mod publisher: $(ModPublisherArgs)" Importance="high" />
     <Exec Command="$(ModPublisherArgs)" EnvironmentVariables="DOTNET_ROLL_FORWARD=Major" LogStandardErrorAsError="true" />
+    <!-- 发布/更新完成后自动清理本地测试目录，避免与线上订阅版重复加载 -->
+    <RemoveDir Directories="$(DeployDir)" Condition="'$(ModPublisherCommand)'=='NewVersion' OR '$(ModPublisherCommand)'=='Publish'" />
   </Target>
 
   <ItemGroup>

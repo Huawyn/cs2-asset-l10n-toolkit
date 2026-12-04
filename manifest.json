@@ -2,7 +2,7 @@
   "mods": {
     "112128": {
       "key_count": 10,
-      "last_extracted": "2026-12-04T18:13:06+08:00",
+      "last_extracted": "2026-12-04T21:51:47+08:00",
       "mod_id": "112128",
       "name": "Street-Lights",
       "pack_dir": "112128_Street-Lights",
@@ -16,7 +16,7 @@
     },
     "114483": {
       "key_count": 15,
-      "last_extracted": "2026-12-04T18:13:07+08:00",
+      "last_extracted": "2026-12-04T21:51:47+08:00",
       "mod_id": "114483",
       "name": "Taller Trees",
       "pack_dir": "114483_Taller_Trees",
@@ -30,7 +30,7 @@
     },
     "115132": {
       "key_count": 43,
-      "last_extracted": "2026-12-04T18:13:07+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "115132",
       "name": "Fences",
       "pack_dir": "115132_Fences",
@@ -44,7 +44,7 @@
     },
     "115233": {
       "key_count": 6,
-      "last_extracted": "2026-12-04T18:13:07+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "115233",
       "name": "Bollards",
       "pack_dir": "115233_Bollards",
@@ -72,7 +72,7 @@
     },
     "126709": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:07+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "126709",
       "name": "G87 Concrete Surface 01",
       "pack_dir": "126709_G87_Concrete_Surface_01",
@@ -86,7 +86,7 @@
     },
     "126751": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:07+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "126751",
       "name": "G87 Vanilla Asphalt Surface UM",
       "pack_dir": "126751_G87_Vanilla_Asphalt_Surface_UM",
@@ -100,7 +100,7 @@
     },
     "126838": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "126838",
       "name": "Laclassy2_ae658dc520bd0a7219270292e5cefa0d",
       "pack_dir": "126838_Laclassy2_ae658dc520bd0a7219270292e5cefa0d",
@@ -114,7 +114,7 @@
     },
     "127313": {
       "key_count": 1,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "127313",
       "name": "Subway Underpass Crossing Entrance",
       "pack_dir": "127313_Subway_Underpass_Crossing_Entrance",
@@ -128,7 +128,7 @@
     },
     "128073": {
       "key_count": 16,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "128073",
       "name": "StairLanding2x1m_405eeb2e02de1dede20043a768713dd5",
       "pack_dir": "128073_StairLanding2x1m_405eeb2e02de1dede20043a768713dd",
@@ -142,7 +142,7 @@
     },
     "128337": {
       "key_count": 4,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "128337",
       "name": "TheContinent1_f9941405c8a43895f9d71d466ad5682b",
       "pack_dir": "128337_TheContinent1_f9941405c8a43895f9d71d466ad5682b",
@@ -156,7 +156,7 @@
     },
     "129958": {
       "key_count": 54,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "129958",
       "name": "guardrailConcrete1m_8998b4c25222fca81b7f3036bbf1d5b4",
       "pack_dir": "129958_guardrailConcrete1m_8998b4c25222fca81b7f3036bbf1",
@@ -170,7 +170,7 @@
     },
     "130495": {
       "key_count": 32,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "130495",
       "name": "raisedPlanter1x1_f4a68f19df7d7dab0da774ed3bc954d2",
       "pack_dir": "130495_raisedPlanter1x1_f4a68f19df7d7dab0da774ed3bc954d",
@@ -182,9 +182,23 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "130868": {
+      "key_count": 8,
+      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "mod_id": "130868",
+      "name": "CSKRPilotiVillaABCD",
+      "pack_dir": "130868_CSKRPilotiVillaABCD",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 8,
+      "upstream_has_zh": false,
+      "version": "5"
+    },
     "132517": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "132517",
       "name": "csemart_8316e7b11fe52a42850ca96c2af2cc34",
       "pack_dir": "132517_csemart_8316e7b11fe52a42850ca96c2af2cc34",
@@ -198,7 +212,7 @@
     },
     "133209": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "133209",
       "name": "Yeouido XI_6cc80a99a38b010ad513a0303017ffd5",
       "pack_dir": "133209_Yeouido_XI_6cc80a99a38b010ad513a0303017ffd5",
@@ -210,9 +224,23 @@
       "upstream_has_zh": false,
       "version": "3"
     },
+    "133606": {
+      "key_count": 2,
+      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "mod_id": "133606",
+      "name": "csstarbucksdt_8907ae6ccca9450b893145ed3650ff9f",
+      "pack_dir": "133606_csstarbucksdt_8907ae6ccca9450b893145ed3650ff9f",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "134038": {
       "key_count": 1,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "134038",
       "name": "Volchoria Map Theme 2K test",
       "pack_dir": "134038_Volchoria_Map_Theme_2K_test",
@@ -226,7 +254,7 @@
     },
     "134530": {
       "key_count": 8,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "134530",
       "name": "cskrstonefencewall2m_6d3f5cc723823b229eb90c5835e6cc11",
       "pack_dir": "134530_cskrstonefencewall2m_6d3f5cc723823b229eb90c5835e",
@@ -240,7 +268,7 @@
     },
     "134562": {
       "key_count": 42,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "134562",
       "name": "Bench_b91a9359ed01eaae5e19e28924f0fb69",
       "pack_dir": "134562_Bench_b91a9359ed01eaae5e19e28924f0fb69",
@@ -254,7 +282,7 @@
     },
     "134788": {
       "key_count": 12,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:48+08:00",
       "mod_id": "134788",
       "name": "FKI Head Office Building_2d61a91d36a93ce0c8b424b75618d33e",
       "pack_dir": "134788_FKI_Head_Office_Building_2d61a91d36a93ce0c8b424b",
@@ -268,7 +296,7 @@
     },
     "135181": {
       "key_count": 28,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "135181",
       "name": "SoFi Stand Straight Stack_b963873389f42bb3c484e42ac0d2e0fd",
       "pack_dir": "135181_SoFi_Stand_Straight_Stack_b963873389f42bb3c484e4",
@@ -283,7 +311,7 @@
     },
     "136089": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "136089",
       "name": "Yeouido Park Centre_f49d7f6ec8e920680c67b0aa7f8e1a69",
       "pack_dir": "136089_Yeouido_Park_Centre_f49d7f6ec8e920680c67b0aa7f8e",
@@ -297,7 +325,7 @@
     },
     "136474": {
       "key_count": 4,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "136474",
       "name": "RusOffice_027423e95d81e5ab9cbb0a1a735671aa",
       "pack_dir": "136474_RusOffice_027423e95d81e5ab9cbb0a1a735671aa",
@@ -311,7 +339,7 @@
     },
     "136910": {
       "key_count": 8,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "136910",
       "name": "KR Apartment_567a9d691548fef82f50ad75dde0209c",
       "pack_dir": "136910_KR_Apartment_567a9d691548fef82f50ad75dde0209c",
@@ -325,7 +353,7 @@
     },
     "137550": {
       "key_count": 3,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "137550",
       "name": "GT Tower_ec1d5f22a56b071086603ae327fd8d2e",
       "pack_dir": "137550_GT_Tower_ec1d5f22a56b071086603ae327fd8d2e",
@@ -339,7 +367,7 @@
     },
     "137766": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "137766",
       "name": "Panel_270fd4e2379e5ac0720f97cd348da4cf",
       "pack_dir": "137766_Panel_270fd4e2379e5ac0720f97cd348da4cf",
@@ -353,7 +381,7 @@
     },
     "138071": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "138071",
       "name": "CSDoanXiApt30_bf6ae971892c93dc4b6680751cfcb03f",
       "pack_dir": "138071_CSDoanXiApt30_bf6ae971892c93dc4b6680751cfcb03f",
@@ -367,7 +395,7 @@
     },
     "138854": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "138854",
       "name": "Auto_64a61f6ca70b3bc6ce1b2ec1c3224c40",
       "pack_dir": "138854_Auto_64a61f6ca70b3bc6ce1b2ec1c3224c40",
@@ -381,7 +409,7 @@
     },
     "138899": {
       "key_count": 303,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "138899",
       "name": "NA_BasicDetailingPack01",
       "pack_dir": "138899_NA_BasicDetailingPack01",
@@ -396,7 +424,7 @@
     },
     "139156": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:08+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "139156",
       "name": "Panel9_f2ffb02b54310c0239c6c5d3eb75971c",
       "pack_dir": "139156_Panel9_f2ffb02b54310c0239c6c5d3eb75971c",
@@ -410,7 +438,7 @@
     },
     "139295": {
       "key_count": 20,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "139295",
       "name": "TheSharpA_31544c928a41be5f1cda028e11e08069",
       "pack_dir": "139295_TheSharpA_31544c928a41be5f1cda028e11e08069",
@@ -424,7 +452,7 @@
     },
     "139319": {
       "key_count": 70,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "139319",
       "name": "a1101 logo_488a263528a19937c1efe422f7fd1473",
       "pack_dir": "139319_a1101_logo_488a263528a19937c1efe422f7fd1473",
@@ -438,7 +466,7 @@
     },
     "139696": {
       "key_count": 6,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "139696",
       "name": "ResidentialPanel111Gray_0690eb958ea9f49e974720f23935f6d8",
       "pack_dir": "139696_ResidentialPanel111Gray_0690eb958ea9f49e974720f2",
@@ -452,7 +480,7 @@
     },
     "140031": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "140031",
       "name": "Residential447Nine_4a1b3fe594d4aba8b4bc0db47d0579c9",
       "pack_dir": "140031_Residential447Nine_4a1b3fe594d4aba8b4bc0db47d057",
@@ -466,7 +494,7 @@
     },
     "140142": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "140142",
       "name": "Lenin Statue Prop_2008ad7ef230606e3b4a44196e895c37",
       "pack_dir": "140142_Lenin_Statue_Prop_2008ad7ef230606e3b4a44196e895c",
@@ -480,7 +508,7 @@
     },
     "140571": {
       "key_count": 4,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "140571",
       "name": "EurasiaTowers1_dd12195c7d64666a5fe8ac502f32af28",
       "pack_dir": "140571_EurasiaTowers1_dd12195c7d64666a5fe8ac502f32af28",
@@ -494,7 +522,7 @@
     },
     "140599": {
       "key_count": 3,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "140599",
       "name": "RoadPolice3_cda7dec7139024a38d9505f9d0f8cc81",
       "pack_dir": "140599_RoadPolice3_cda7dec7139024a38d9505f9d0f8cc81",
@@ -508,7 +536,7 @@
     },
     "141043": {
       "key_count": 5,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "141043",
       "name": "CS Starfield",
       "pack_dir": "141043_CS_Starfield",
@@ -522,7 +550,7 @@
     },
     "141079": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "141079",
       "name": "CommercialUniversam_8320c782b9bd30ba355d6538232cfa7f",
       "pack_dir": "141079_CommercialUniversam_8320c782b9bd30ba355d6538232c",
@@ -536,7 +564,7 @@
     },
     "141118": {
       "key_count": 32,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "141118",
       "name": "curbLargeCircle_916fcde4cc67563bcb7b6b94c591d52c",
       "pack_dir": "141118_curbLargeCircle_916fcde4cc67563bcb7b6b94c591d52c",
@@ -550,7 +578,7 @@
     },
     "141427": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "141427",
       "name": "UndergroundParking_3cfa3deaa8f7503f5243483eda2da865",
       "pack_dir": "141427_UndergroundParking_3cfa3deaa8f7503f5243483eda2da",
@@ -564,7 +592,7 @@
     },
     "142195": {
       "key_count": 4,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "142195",
       "name": "ZealandStudios_e444dab8d568fac6743c87f29e86e753",
       "pack_dir": "142195_ZealandStudios_e444dab8d568fac6743c87f29e86e753",
@@ -578,7 +606,7 @@
     },
     "142253": {
       "key_count": 48,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "142253",
       "name": "EcoCity Xi A_994bf0bf4a7f04524df40b4bdba9a172",
       "pack_dir": "142253_EcoCity_Xi_A_994bf0bf4a7f04524df40b4bdba9a172",
@@ -592,7 +620,7 @@
     },
     "142259": {
       "key_count": 10,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "142259",
       "name": "CSKRCurvedStreamParkFloor32m_0b3983ce9148893e31382455f49e3d53",
       "pack_dir": "142259_CSKRCurvedStreamParkFloor32m_0b3983ce9148893e313",
@@ -606,7 +634,7 @@
     },
     "143883": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "143883",
       "name": "School 2C-02-08_475226c3634f43fce74473a4c7fa63b0",
       "pack_dir": "143883_School_2C-02-08_475226c3634f43fce74473a4c7fa63b0",
@@ -620,7 +648,7 @@
     },
     "144643": {
       "key_count": 6,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "144643",
       "name": "ResidentialRentPlanterThree_3a7c3d4e48bb539d3a32fb719c16419b",
       "pack_dir": "144643_ResidentialRentPlanterThree_3a7c3d4e48bb539d3a32",
@@ -634,7 +662,7 @@
     },
     "145679": {
       "key_count": 6,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "145679",
       "name": "ResidentialRentPlanterFive_d7096b66810f34522fb1d62e1937ad02",
       "pack_dir": "145679_ResidentialRentPlanterFive_d7096b66810f34522fb1d",
@@ -648,7 +676,7 @@
     },
     "146159": {
       "key_count": 1,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "146159",
       "name": "IFS_fe2f74cc985fa62abb44dabd6636798e",
       "pack_dir": "146159_IFS_fe2f74cc985fa62abb44dabd6636798e",
@@ -660,9 +688,23 @@
       "upstream_has_zh": false,
       "version": "5"
     },
+    "146450": {
+      "key_count": 32,
+      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "mod_id": "146450",
+      "name": "EcoCity Xi A 101_c4cf7baabf187c51586902281c88094c",
+      "pack_dir": "146450_EcoCity_Xi_A_101_c4cf7baabf187c51586902281c88094",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 32,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "146530": {
       "key_count": 6,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "146530",
       "name": "JPfence01_e96b3d7c26880ba6ed71d9a39840c0de",
       "pack_dir": "146530_JPfence01_e96b3d7c26880ba6ed71d9a39840c0de",
@@ -676,7 +718,7 @@
     },
     "146849": {
       "key_count": 1,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "146849",
       "name": "Park1_3f8cb0d83584e0372f1f4741f595e068",
       "pack_dir": "146849_Park1_3f8cb0d83584e0372f1f4741f595e068",
@@ -688,9 +730,23 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "147164": {
+      "key_count": 2,
+      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "mod_id": "147164",
+      "name": "BreusovHouse_4c1300c9c738fc970c1739302a03759f",
+      "pack_dir": "147164_BreusovHouse_4c1300c9c738fc970c1739302a03759f",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "147821": {
       "key_count": 14,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:49+08:00",
       "mod_id": "147821",
       "name": "booyoungB_a4f148f3527f6d4cab91ca5fd1648d9f",
       "pack_dir": "147821_booyoungB_a4f148f3527f6d4cab91ca5fd1648d9f",
@@ -704,7 +760,7 @@
     },
     "149013": {
       "key_count": 16,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "149013",
       "name": "CSKRIParkingPARCSSet",
       "pack_dir": "149013_CSKRIParkingPARCSSet",
@@ -718,7 +774,7 @@
     },
     "149016": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:09+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "149016",
       "name": "CSKRFireStation_e59b9d22b0856ee789e7f7100db8ede4",
       "pack_dir": "149016_CSKRFireStation_e59b9d22b0856ee789e7f7100db8ede4",
@@ -732,7 +788,7 @@
     },
     "149385": {
       "key_count": 1,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "149385",
       "name": "JPFence_6f268c3c7ce3887fed38563654cdc4b5",
       "pack_dir": "149385_JPFence_6f268c3c7ce3887fed38563654cdc4b5",
@@ -746,7 +802,7 @@
     },
     "149558": {
       "key_count": 10,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "149558",
       "name": "CSKRParkingLotTiny2c",
       "pack_dir": "149558_CSKRParkingLotTiny2c",
@@ -760,7 +816,7 @@
     },
     "150122": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "150122",
       "name": "KKICv0433_a241a0b405771e009a9e5320a1eac407",
       "pack_dir": "150122_KKICv0433_a241a0b405771e009a9e5320a1eac407",
@@ -774,7 +830,7 @@
     },
     "150406": {
       "key_count": 4,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "150406",
       "name": "Fence1_3722acfcfb6d4bcd5a3311a3fe1a4f2a",
       "pack_dir": "150406_Fence1_3722acfcfb6d4bcd5a3311a3fe1a4f2a",
@@ -788,7 +844,7 @@
     },
     "150833": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "150833",
       "name": "CS2Import_918d833a0397184b434db4e407fef3a1",
       "pack_dir": "150833_CS2Import_918d833a0397184b434db4e407fef3a1",
@@ -802,7 +858,7 @@
     },
     "150862": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "150862",
       "name": "DCHPFV0102_5c873c2ae70d7987fad99efd685315f8",
       "pack_dir": "150862_DCHPFV0102_5c873c2ae70d7987fad99efd685315f8",
@@ -816,7 +872,7 @@
     },
     "151010": {
       "key_count": 4,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "151010",
       "name": "SCBBV02_685122165565b2e049ff1b615b1607e2",
       "pack_dir": "151010_SCBBV02_685122165565b2e049ff1b615b1607e2",
@@ -830,7 +886,7 @@
     },
     "151145": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "151145",
       "name": "JJBCKV06_65877485778870e2283027be075fb2e9",
       "pack_dir": "151145_JJBCKV06_65877485778870e2283027be075fb2e9",
@@ -844,7 +900,7 @@
     },
     "151533": {
       "key_count": 13,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "151533",
       "name": "BWHFMCV04_576dcc2585b8403379d5b42ef241fe2f",
       "pack_dir": "151533_BWHFMCV04_576dcc2585b8403379d5b42ef241fe2f",
@@ -858,7 +914,7 @@
     },
     "151756": {
       "key_count": 46,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "151756",
       "name": "DaelimA_bfd7d8a3ada40ed7fb30410c26fd53d9",
       "pack_dir": "151756_DaelimA_bfd7d8a3ada40ed7fb30410c26fd53d9",
@@ -872,7 +928,7 @@
     },
     "151824": {
       "key_count": 8,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "151824",
       "name": "FitBeeBicycleAssemblyPlantV006_f6ea5d964a5194256a34cdcc2bdcf4dd",
       "pack_dir": "151824_FitBeeBicycleAssemblyPlantV006_f6ea5d964a5194256",
@@ -886,7 +942,7 @@
     },
     "152143": {
       "key_count": 7,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "152143",
       "name": "CPMCV04_2639f3433e38b4883f2f30a917629cac",
       "pack_dir": "152143_CPMCV04_2639f3433e38b4883f2f30a917629cac",
@@ -900,7 +956,7 @@
     },
     "152402": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "152402",
       "name": "CSKRSemiconductorFab_0399c92e1344d06263db55af892afe47",
       "pack_dir": "152402_CSKRSemiconductorFab_0399c92e1344d06263db55af892",
@@ -914,7 +970,7 @@
     },
     "152557": {
       "key_count": 4,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "152557",
       "name": "NoNameStandardHeadquartersV014_2479aa6b3426cb639a7fb8b5a6ff8d83",
       "pack_dir": "152557_NoNameStandardHeadquartersV014_2479aa6b3426cb639",
@@ -928,7 +984,7 @@
     },
     "152635": {
       "key_count": 15,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "152635",
       "name": "MidoRiHeadquartersOfficeV02_b436b1720caa3e943777768ae823c7b2",
       "pack_dir": "152635_MidoRiHeadquartersOfficeV02_b436b1720caa3e943777",
@@ -942,7 +998,7 @@
     },
     "152661": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "152661",
       "name": "CSKRNHGasStation_4467993a5a634a0a555203210ebe65f6",
       "pack_dir": "152661_CSKRNHGasStation_4467993a5a634a0a555203210ebe65f",
@@ -956,7 +1012,7 @@
     },
     "152667": {
       "key_count": 5,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "152667",
       "name": "CSKRRuralOverpassNoEV_17cb32c82d062cb712e71ba08d24b96a",
       "pack_dir": "152667_CSKRRuralOverpassNoEV_17cb32c82d062cb712e71ba08d",
@@ -970,7 +1026,7 @@
     },
     "152732": {
       "key_count": 25,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "152732",
       "name": "IndustrialPlantKitDistillationBlockBV02_f23133143be47a6abf257709fdf1e17d",
       "pack_dir": "152732_IndustrialPlantKitDistillationBlockBV02_f2313314",
@@ -984,7 +1040,7 @@
     },
     "152787": {
       "key_count": 17,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "152787",
       "name": "ReHuAMWaferManufacturing_0031fad69387f68645e3ca3a153ae2ab",
       "pack_dir": "152787_ReHuAMWaferManufacturing_0031fad69387f68645e3ca3",
@@ -998,7 +1054,7 @@
     },
     "153148": {
       "key_count": 12,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "153148",
       "name": "HiSUIRoboticsMainAssemblyHallV02_8783c6cd34bf052f55d61dd13b22f76a",
       "pack_dir": "153148_HiSUIRoboticsMainAssemblyHallV02_8783c6cd34bf052",
@@ -1012,7 +1068,7 @@
     },
     "153632": {
       "key_count": 30,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "153632",
       "name": "HyojaJugongA_e02daeb9fe83596884fff7d6b25dd825",
       "pack_dir": "153632_HyojaJugongA_e02daeb9fe83596884fff7d6b25dd825",
@@ -1026,7 +1082,7 @@
     },
     "153644": {
       "key_count": 6,
-      "last_extracted": "2026-12-04T18:13:10+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "153644",
       "name": "MixedRentBrickTwo_9a50853709e2894bea93090b4fd0a1ef",
       "pack_dir": "153644_MixedRentBrickTwo_9a50853709e2894bea93090b4fd0a1",
@@ -1040,7 +1096,7 @@
     },
     "154597": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:50+08:00",
       "mod_id": "154597",
       "name": "ResidentialBrick1447С2_9617fb2eed6f45a6d244cac889d47c27",
       "pack_dir": "154597_ResidentialBrick1447С2_9617fb2eed6f45a6d244cac88",
@@ -1054,7 +1110,7 @@
     },
     "154836": {
       "key_count": 14,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "154836",
       "name": "PPF013IntegratedRollingDispatchComplexV002_0ed7ccaafdcc0a594a62549500a62e32",
       "pack_dir": "154836_PPF013IntegratedRollingDispatchComplexV002_0ed7c",
@@ -1068,7 +1124,7 @@
     },
     "154930": {
       "key_count": 1,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "154930",
       "name": "A359CLCF_e8c70419a5ba8b1837b558aacf7ce1ba",
       "pack_dir": "154930_A359CLCF_e8c70419a5ba8b1837b558aacf7ce1ba",
@@ -1082,7 +1138,7 @@
     },
     "155214": {
       "key_count": 15,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "155214",
       "name": "NayoraMainManufacturingBuildingV09_c2275d3cf7f14458890c42ee4255d463",
       "pack_dir": "155214_NayoraMainManufacturingBuildingV09_c2275d3cf7f14",
@@ -1096,7 +1152,7 @@
     },
     "155441": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "155441",
       "name": "ResidentialRenovated1447С2_fae9430e46763086dbffc947218fa7c9",
       "pack_dir": "155441_ResidentialRenovated1447С2_fae9430e46763086dbffc",
@@ -1110,7 +1166,7 @@
     },
     "155785": {
       "key_count": 1,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "155785",
       "name": "CSKRStreetCCTV_dff2c35ae12311c016b3f8d25b35ef0f",
       "pack_dir": "155785_CSKRStreetCCTV_dff2c35ae12311c016b3f8d25b35ef0f",
@@ -1124,7 +1180,7 @@
     },
     "155864": {
       "key_count": 4,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "155864",
       "name": "CSKRTrafficMirror_e44bdce32b40218fcd666f776dd21bf6",
       "pack_dir": "155864_CSKRTrafficMirror_e44bdce32b40218fcd666f776dd21b",
@@ -1138,7 +1194,7 @@
     },
     "155867": {
       "key_count": 1,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "155867",
       "name": "ResidentialHighxzs9_6da270cba292a50322c574795061a9ae",
       "pack_dir": "155867_ResidentialHighxzs9_6da270cba292a50322c574795061",
@@ -1152,7 +1208,7 @@
     },
     "155982": {
       "key_count": 1,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "155982",
       "name": "hotelcn5_2a226410b2f038da6b2a86eb39011dbc",
       "pack_dir": "155982_hotelcn5_2a226410b2f038da6b2a86eb39011dbc",
@@ -1166,7 +1222,7 @@
     },
     "156252": {
       "key_count": 12,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "156252",
       "name": "CITYGAL2TechFlexBlockBV005_7305453a3ed38f95e37349e0b56d2a7a",
       "pack_dir": "156252_CITYGAL2TechFlexBlockBV005_7305453a3ed38f95e3734",
@@ -1180,7 +1236,7 @@
     },
     "156262": {
       "key_count": 13,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "156262",
       "name": "ACRO river view 101_207ac78070335ece12eade64ac52fac9",
       "pack_dir": "156262_ACRO_river_view_101_207ac78070335ece12eade64ac52",
@@ -1194,7 +1250,7 @@
     },
     "156408": {
       "key_count": 6,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "156408",
       "name": "LOTTEMart CommercialHigh_0df8f31cde627d14abd7c4bc0232783d",
       "pack_dir": "156408_LOTTEMart_CommercialHigh_0df8f31cde627d14abd7c4b",
@@ -1208,7 +1264,7 @@
     },
     "156427": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "156427",
       "name": "Playground1_4baa78f25d6aea4d60feaa2d1d9f62b9",
       "pack_dir": "156427_Playground1_4baa78f25d6aea4d60feaa2d1d9f62b9",
@@ -1222,7 +1278,7 @@
     },
     "157210": {
       "key_count": 24,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "157210",
       "name": "MRM005VardhikaProcessHallLongV004_1aa71c9f21138384aad726fac9f2124d",
       "pack_dir": "157210_MRM005VardhikaProcessHallLongV004_1aa71c9f211383",
@@ -1234,9 +1290,23 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "158570": {
+      "key_count": 3,
+      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "mod_id": "158570",
+      "name": "CSKRMotorwayMedianFenceNetFence_f193ac4f98eb5356aacc2e249e0184ef",
+      "pack_dir": "158570_CSKRMotorwayMedianFenceNetFence_f193ac4f98eb5356",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 3,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
     "159269": {
       "key_count": 4,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "159269",
       "name": "SeptemberCorner_a6a28acbf55766ff29431950238aeab7",
       "pack_dir": "159269_SeptemberCorner_a6a28acbf55766ff29431950238aeab7",
@@ -1250,7 +1320,7 @@
     },
     "159277": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:11+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "159277",
       "name": "September_da698e5be96e62d3c6774b44d96b957d",
       "pack_dir": "159277_September_da698e5be96e62d3c6774b44d96b957d",
@@ -1264,7 +1334,7 @@
     },
     "160641": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:12+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "160641",
       "name": "LineHigh_4f506ed6bc38b44b2af404100ffbce54",
       "pack_dir": "160641_LineHigh_4f506ed6bc38b44b2af404100ffbce54",
@@ -1278,7 +1348,7 @@
     },
     "160645": {
       "key_count": 1,
-      "last_extracted": "2026-12-04T18:13:12+08:00",
+      "last_extracted": "2026-12-04T21:51:51+08:00",
       "mod_id": "160645",
       "name": "Line_c9e5b61783657e20093e8b4dd7e54119",
       "pack_dir": "160645_Line_c9e5b61783657e20093e8b4dd7e54119",
@@ -1290,9 +1360,23 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "161786": {
+      "key_count": 24,
+      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "mod_id": "161786",
+      "name": "Apt3C01B01V008_6bb06a2c8412a5fb4e63db65b2fff999",
+      "pack_dir": "161786_Apt3C01B01V008_6bb06a2c8412a5fb4e63db65b2fff999",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 24,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "162324": {
       "key_count": 1,
-      "last_extracted": "2026-12-04T18:13:12+08:00",
+      "last_extracted": "2026-12-04T21:51:52+08:00",
       "mod_id": "162324",
       "name": "ResidentialRenovatedTen_22e1c90c93c9ab5df4d2958b32fb8642",
       "pack_dir": "162324_ResidentialRenovatedTen_22e1c90c93c9ab5df4d2958b",
@@ -1306,7 +1390,7 @@
     },
     "162335": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:12+08:00",
+      "last_extracted": "2026-12-04T21:51:52+08:00",
       "mod_id": "162335",
       "name": "School 214-2-22_ed81369ca86090c816fec3b39980bb03",
       "pack_dir": "162335_School_214-2-22_ed81369ca86090c816fec3b39980bb03",
@@ -1320,7 +1404,7 @@
     },
     "162965": {
       "key_count": 12,
-      "last_extracted": "2026-12-04T18:13:12+08:00",
+      "last_extracted": "2026-12-04T21:51:52+08:00",
       "mod_id": "162965",
       "name": "KR CommercialHigh01_74a4d89eb1cdec02209dd36e54b28688",
       "pack_dir": "162965_KR_CommercialHigh01_74a4d89eb1cdec02209dd36e54b2",
@@ -1334,7 +1418,7 @@
     },
     "163170": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:12+08:00",
+      "last_extracted": "2026-12-04T21:51:52+08:00",
       "mod_id": "163170",
       "name": "SovietMemorialPark1_4866821576252c31d23f62fd0edbe600",
       "pack_dir": "163170_SovietMemorialPark1_4866821576252c31d23f62fd0edb",
@@ -1348,7 +1432,7 @@
     },
     "164525": {
       "key_count": 11,
-      "last_extracted": "2026-12-04T18:13:12+08:00",
+      "last_extracted": "2026-12-04T21:51:52+08:00",
       "mod_id": "164525",
       "name": "FKI Head Office Building_2d61a91d36a93ce0c8b424b75618d33e",
       "pack_dir": "164525_FKI_Head_Office_Building_2d61a91d36a93ce0c8b424b",
@@ -1362,7 +1446,7 @@
     },
     "165049": {
       "key_count": 30,
-      "last_extracted": "2026-12-04T18:13:12+08:00",
+      "last_extracted": "2026-12-04T21:51:52+08:00",
       "mod_id": "165049",
       "name": "APInvisibleRoadPack-0.1.3",
       "pack_dir": "165049_APInvisibleRoadPack-0.1.3",
@@ -1377,7 +1461,7 @@
     },
     "165424": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:13+08:00",
+      "last_extracted": "2026-12-04T21:51:52+08:00",
       "mod_id": "165424",
       "name": "SovietElevatedMetro_cdced0a5ccc9a07f7adfa248b095cfea",
       "pack_dir": "165424_SovietElevatedMetro_cdced0a5ccc9a07f7adfa248b095",
@@ -1391,7 +1475,7 @@
     },
     "165820": {
       "key_count": 36,
-      "last_extracted": "2026-12-04T18:13:13+08:00",
+      "last_extracted": "2026-12-04T21:51:52+08:00",
       "mod_id": "165820",
       "name": "PalletJack01_ed0482eecfefc9147764d3d7622cf681",
       "pack_dir": "165820_PalletJack01_ed0482eecfefc9147764d3d7622cf681",
@@ -1405,7 +1489,7 @@
     },
     "166187": {
       "key_count": 7,
-      "last_extracted": "2026-12-04T18:13:13+08:00",
+      "last_extracted": "2026-12-04T21:51:52+08:00",
       "mod_id": "166187",
       "name": "Apgujeong Hyundai Apt_e407c792c2cc094e2b299f2c7721d3bb",
       "pack_dir": "166187_Apgujeong_Hyundai_Apt_e407c792c2cc094e2b299f2c77",
@@ -1417,9 +1501,51 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "166488": {
+      "key_count": 15,
+      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "mod_id": "166488",
+      "name": "zhyGlazedCraneGraphite_f7f77c1da5cfe570239acaa8922507ef",
+      "pack_dir": "166488_zhyGlazedCraneGraphite_f7f77c1da5cfe570239acaa89",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 15,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "166996": {
+      "key_count": 4,
+      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "mod_id": "166996",
+      "name": "NA_DuluthCentralHighSchool_e4d84303ecf3a2880fdcf10b0f2b675a",
+      "pack_dir": "166996_NA_DuluthCentralHighSchool_e4d84303ecf3a2880fdcf",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "167206": {
+      "key_count": 1,
+      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "mod_id": "167206",
+      "name": "LiangpingPeoplesHospitalV11_4bb9d16c935650f380228e6903e93dbe",
+      "pack_dir": "167206_LiangpingPeoplesHospitalV11_4bb9d16c935650f38022",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "167252": {
       "key_count": 2,
-      "last_extracted": "2026-12-04T18:13:13+08:00",
+      "last_extracted": "2026-12-04T21:51:52+08:00",
       "mod_id": "167252",
       "name": "ResidentialBrick1447C1_4079b2ae0d4532a043301467bb101ba6",
       "pack_dir": "167252_ResidentialBrick1447C1_4079b2ae0d4532a043301467b",
@@ -1431,9 +1557,122 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "167716": {
+      "key_count": 4,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "167716",
+      "name": "corsa24EU01VGSH",
+      "pack_dir": "167716_corsa24EU01VGSH",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "168063": {
+      "key_count": 3,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "168063",
+      "name": "TGV2N2RameMotrice",
+      "pack_dir": "168063_TGV2N2RameMotrice",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 3,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "168096": {
+      "key_count": 1,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "168096",
+      "name": "VotourV5_a0734406f7e84d446914c019f8169310",
+      "pack_dir": "168096_VotourV5_a0734406f7e84d446914c019f8169310",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "168167": {
+      "key_count": 1,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "168167",
+      "name": "Vare Junior Highschool",
+      "pack_dir": "168167_Vare_Junior_Highschool",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "168392": {
+      "key_count": 1,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "168392",
+      "name": "LiangpingNo1DormitoryV25_4d6a22746803d2ebb1a2ccf06609eefc",
+      "pack_dir": "168392_LiangpingNo1DormitoryV25_4d6a22746803d2ebb1a2ccf",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "168419": {
+      "key_count": 56,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "168419",
+      "name": "CST Citta Studi Pack",
+      "pack_dir": "168419_CST_Citta_Studi_Pack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 56,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "168902": {
+      "key_count": 2,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "168902",
+      "name": "DLH100NYKDAIFA_af9e351bca04dae174cb5f10e59b1a78",
+      "pack_dir": "168902_DLH100NYKDAIFA_af9e351bca04dae174cb5f10e59b1a78",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "169452": {
+      "key_count": 5,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "169452",
+      "name": "LadaAzimut_d49cec22f09faeb5ec8f80ed8e2ef995",
+      "pack_dir": "169452_LadaAzimut_d49cec22f09faeb5ec8f80ed8e2ef995",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 5,
+      "upstream_has_zh": false,
+      "version": "9"
+    },
     "169531": {
       "key_count": 3,
-      "last_extracted": "2026-12-04T18:13:13+08:00",
+      "last_extracted": "2026-12-04T21:51:53+08:00",
       "mod_id": "169531",
       "name": "McDonalds",
       "pack_dir": "169531_McDonalds",
@@ -1445,9 +1684,65 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "170054": {
+      "key_count": 2,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "170054",
+      "name": "GLPFictionalLogisticsCenter_a907054b95aa75056ad3dea0dc829b4c",
+      "pack_dir": "170054_GLPFictionalLogisticsCenter_a907054b95aa75056ad3",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "170522": {
+      "key_count": 2,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "170522",
+      "name": "LadaVesta_0e538306de0865f35370b825e01767a5",
+      "pack_dir": "170522_LadaVesta_0e538306de0865f35370b825e01767a5",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
+    "170523": {
+      "key_count": 1,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "170523",
+      "name": "LadaAura_8ecd8438e39ae5726bd893b173827738",
+      "pack_dir": "170523_LadaAura_8ecd8438e39ae5726bd893b173827738",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "170526": {
+      "key_count": 2,
+      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "mod_id": "170526",
+      "name": "Moskvich3_8d07ee8c383ab1772c78175fdc2dcc80",
+      "pack_dir": "170526_Moskvich3_8d07ee8c383ab1772c78175fdc2dcc80",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
     "81336": {
       "key_count": 54,
-      "last_extracted": "2026-12-04T18:13:16+08:00",
+      "last_extracted": "2026-12-04T21:51:56+08:00",
       "mod_id": "81336",
       "name": "ParkingLotsByDomeAssetPack",
       "pack_dir": "81336_ParkingLotsByDomeAssetPack",
@@ -1461,7 +1756,7 @@
     },
     "84644": {
       "key_count": 9,
-      "last_extracted": "2026-12-04T18:13:17+08:00",
+      "last_extracted": "2026-12-04T21:51:57+08:00",
       "mod_id": "84644",
       "name": "0Harmony",
       "pack_dir": "84644_0Harmony",
@@ -1475,7 +1770,7 @@
     },
     "90896": {
       "key_count": 72,
-      "last_extracted": "2026-12-04T18:13:17+08:00",
+      "last_extracted": "2026-12-04T21:51:57+08:00",
       "mod_id": "90896",
       "name": "G87 Piccana Tarumi IC Pack",
       "pack_dir": "90896_G87_Piccana_Tarumi_IC_Pack",
@@ -1488,7 +1783,7 @@
     },
     "92245": {
       "key_count": 172,
-      "last_extracted": "2026-12-04T18:13:18+08:00",
+      "last_extracted": "2026-12-04T21:51:57+08:00",
       "mod_id": "92245",
       "name": "BridgeExpansionAssetPack",
       "pack_dir": "92245_BridgeExpansionAssetPack",
@@ -1502,7 +1797,7 @@
     },
     "94265": {
       "key_count": 63,
-      "last_extracted": "2026-12-04T18:13:18+08:00",
+      "last_extracted": "2026-12-04T21:51:58+08:00",
       "mod_id": "94265",
       "name": "VibrantFoliageAssetPack",
       "pack_dir": "94265_VibrantFoliageAssetPack",
@@ -1516,7 +1811,7 @@
     },
     "97145": {
       "key_count": 68,
-      "last_extracted": "2026-12-04T18:13:19+08:00",
+      "last_extracted": "2026-12-04T21:51:58+08:00",
       "mod_id": "97145",
       "name": "G87 Vanilla Asphalt",
       "pack_dir": "97145_G87_Vanilla_Asphalt",
@@ -1529,7 +1824,7 @@
     },
     "97828": {
       "key_count": 204,
-      "last_extracted": "2026-12-04T18:13:20+08:00",
+      "last_extracted": "2026-12-04T21:52:00+08:00",
       "mod_id": "97828",
       "name": "G87 UK Road Markings",
       "pack_dir": "97828_G87_UK_Road_Markings",
@@ -1542,7 +1837,7 @@
     },
     "98624": {
       "key_count": 84,
-      "last_extracted": "2026-12-04T18:13:22+08:00",
+      "last_extracted": "2026-12-04T21:52:02+08:00",
       "mod_id": "98624",
       "name": "G87 Road Markings SC",
       "pack_dir": "98624_G87_Road_Markings_SC",
@@ -1555,7 +1850,7 @@
     },
     "99062": {
       "key_count": 10,
-      "last_extracted": "2026-12-04T18:13:22+08:00",
+      "last_extracted": "2026-12-04T21:52:02+08:00",
       "mod_id": "99062",
       "name": "G87 Vanilla Curb",
       "pack_dir": "99062_G87_Vanilla_Curb",
@@ -1568,7 +1863,7 @@
     },
     "99292": {
       "key_count": 24,
-      "last_extracted": "2026-12-04T18:13:24+08:00",
+      "last_extracted": "2026-12-04T21:52:04+08:00",
       "mod_id": "99292",
       "name": "G87 Vanilla DG",
       "pack_dir": "99292_G87_Vanilla_DG",
@@ -1581,7 +1876,7 @@
     },
     "99944": {
       "key_count": 46,
-      "last_extracted": "2026-12-04T18:13:24+08:00",
+      "last_extracted": "2026-12-04T21:52:04+08:00",
       "mod_id": "99944",
       "name": "G87 Vanilla PVM",
       "pack_dir": "99944_G87_Vanilla_PVM",
@@ -1593,5 +1888,5 @@
       "version": "4"
     }
   },
-  "updated_at": "2026-12-04T18:45:04+08:00"
+  "updated_at": "2026-12-04T22:54:13+08:00"
 }
