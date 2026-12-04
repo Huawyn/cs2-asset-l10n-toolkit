@@ -24,7 +24,7 @@ if __package__ in (None, ""):
 from scripts.common import (
     extract_placeholders,
     extract_tags,
-    get_locale_asset_dir,
+    get_locale_category_dir,
     get_snapshot_path,
     load_config,
     read_json,
@@ -35,20 +35,27 @@ from scripts.common import (
 CODE_FENCE_RE = re.compile(r"^```(?:json)?\s*|\s*```$", re.IGNORECASE)
 
 
-def build_system_prompt(glossary: Dict[str, Any], target_locale: str) -> str:
+def build_system_prompt(glossary: Dict[str, Any], target_locale: str, category: str = "Asset") -> str:
     terms = glossary.get("terms", {})
     rules = glossary.get("style_rules", [])
 
     terms_lines = "\n".join(f"- {en} -> {zh}" for en, zh in terms.items())
     rules_lines = "\n".join(f"{i + 1}. {rule}" for i, rule in enumerate(rules))
 
+    if category == "Asset":
+        role_desc = f"任务：将用户提供的资产模组本地化条目翻译为地道、简洁的目标语言（目标语言代码：{target_locale}）。"
+        extra_rule = "3. 同一资产包内的系列建筑/道具命名风格必须保持统一。"
+    else:
+        role_desc = f"任务：将用户提供的功能模组/插件（{category}）界面 UI、设置项及说明文本翻译为地道、简洁、准确的目标语言（目标语言代码：{target_locale}）。"
+        extra_rule = "3. 按钮、标签页、开关名称要简短直观，设置说明要忠实准确，保留快捷键说明与术语一致性。"
+
     return (
         f"你是《都市：天际线 2》（Cities: Skylines II）资深本地化译者。\n"
-        f"任务：将用户提供的资产模组本地化条目翻译为地道、简洁的目标语言（目标语言代码：{target_locale}）。\n\n"
+        f"{role_desc}\n\n"
         f"【硬性要求】\n"
         f"1. 必须仅输出合法的 JSON 对象，Key 必须与输入完全一致，严禁增删或改动任何 Key。\n"
         f"2. 严禁修改、删除或翻译花括号占位符（如 {{0}}、{{VALUE}}）及富文本标签（如 <br>、<b>）。\n"
-        f"3. 同一资产包内的系列建筑/道具命名风格必须保持统一。\n"
+        f"{extra_rule}\n"
         f"{rules_lines}\n\n"
         f"【术语表】\n{terms_lines}\n"
     )
@@ -176,10 +183,10 @@ def run_ai_translate(
 
     todo_data = read_json(todo_path)
     target_locale: str = locale_override or todo_data.get("target_locale") or cfg.get("target_locale", "zh-HANS")
-    target_asset_dir = get_locale_asset_dir(cfg, target_locale)
+    default_cat: str = cfg["_paths"]["category_dir"]
 
     glossary = read_json(glossary_path) if glossary_path.exists() else {}
-    system_prompt = build_system_prompt(glossary, target_locale)
+    prompt_cache: Dict[str, str] = {}
 
     api_key = os.environ.get(api_key_env, "")
     if not dry_run and translator_fn is None and not api_key:
@@ -191,9 +198,10 @@ def run_ai_translate(
     stats = {"batches": 0, "accepted": 0, "rejected": 0, "skipped_packs": 0}
 
     for pack_entry in todo_data.get("packs", []):
+        category = pack_entry.get("category") or default_cat
         filename = pack_entry.get("file") or f"{pack_entry.get('pack_dir', '')}.json"
         stem = Path(filename).stem
-        if only_packs and filename not in only_packs and stem not in only_packs:
+        if only_packs and filename not in only_packs and stem not in only_packs and f"{category}/{filename}" not in only_packs:
             stats["skipped_packs"] += 1
             continue
 
@@ -204,13 +212,18 @@ def run_ai_translate(
         if not items:
             continue
 
-        tr_path = target_asset_dir / filename
-        snap_path = get_snapshot_path(cfg, target_locale, filename)
+        if category not in prompt_cache:
+            prompt_cache[category] = build_system_prompt(glossary, target_locale, category=category)
+        system_prompt = prompt_cache[category]
+
+        target_cat_dir = get_locale_category_dir(cfg, target_locale, category)
+        tr_path = target_cat_dir / filename
+        snap_path = get_snapshot_path(cfg, target_locale, filename, category=category)
 
         tr_data: Dict[str, str] = read_json(tr_path) if tr_path.exists() else {}
         snap_data: Dict[str, str] = read_json(snap_path) if snap_path.exists() else {}
 
-        print(f"\n[{target_locale}] 处理资产包: {filename} ({mod_name}) — 待翻 {len(items)} 条")
+        print(f"\n[{target_locale}/{category}] 处理词典: {filename} ({mod_name}) — 待翻 {len(items)} 条")
 
         for start in range(0, len(items), batch_size):
             batch = items[start : start + batch_size]

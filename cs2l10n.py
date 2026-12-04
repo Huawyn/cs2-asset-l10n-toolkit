@@ -18,8 +18,8 @@ import sys
 from pathlib import Path
 
 from scripts.common import (
-    get_locale_asset_dir,
-    list_source_files,
+    get_locale_category_dir,
+    list_source_entries,
     load_config,
     load_manifest,
     read_json,
@@ -32,7 +32,6 @@ def cmd_status(config_path: Path | None, locale_override: str | None) -> None:
     paths = cfg["_paths"]
     manifest = load_manifest(paths["manifest_path"])
     target_locale: str = locale_override or cfg.get("target_locale", "zh-HANS")
-    target_dir = get_locale_asset_dir(cfg, target_locale)
 
     mods_by_file = {
         meta.get("file"): meta
@@ -40,19 +39,19 @@ def cmd_status(config_path: Path | None, locale_override: str | None) -> None:
         if isinstance(meta, dict)
     }
 
-    src_files = list_source_files(cfg)
-    if not src_files:
-        print("当前还没有任何已提取的资产包。请先运行: python cs2l10n.py extract")
+    src_entries = list_source_entries(cfg)
+    if not src_entries:
+        print("当前还没有任何已提取的词典包。请先运行: python cs2l10n.py extract")
         return
 
     total_en = 0
     total_tr = 0
     print(f"目标语种: {target_locale}")
-    print(f"{'词典文件名':<44} {'版本':<8} {'已翻/总计':<12} {'进度':>7}")
-    print("-" * 76)
-    for sf in src_files:
+    print(f"{'分类/词典文件名':<50} {'版本':<8} {'已翻/总计':<12} {'进度':>7}")
+    print("-" * 82)
+    for cat, sf in src_entries:
         en_data = read_json(sf)
-        tr_path = target_dir / sf.name
+        tr_path = get_locale_category_dir(cfg, target_locale, cat) / sf.name
         tr_data = read_json(tr_path) if tr_path.exists() else {}
         n_en = len(en_data)
         n_tr = sum(1 for k in en_data if isinstance(tr_data.get(k), str) and tr_data[k].strip())
@@ -60,11 +59,12 @@ def cmd_status(config_path: Path | None, locale_override: str | None) -> None:
         total_tr += n_tr
         ver = (mods_by_file.get(sf.name) or {}).get("version", "-")
         pct = (n_tr / n_en * 100.0) if n_en else 100.0
-        print(f"{sf.name:<44} v{str(ver):<7} {f'{n_tr}/{n_en}':<12} {pct:6.1f}%")
+        rel_label = f"{cat}/{sf.name}"
+        print(f"{rel_label:<50} v{str(ver):<7} {f'{n_tr}/{n_en}':<12} {pct:6.1f}%")
 
-    print("-" * 76)
+    print("-" * 82)
     overall = (total_tr / total_en * 100.0) if total_en else 100.0
-    print(f"{'总计 (' + str(len(src_files)) + ' 个资产包)':<53} {f'{total_tr}/{total_en}':<12} {overall:6.1f}%")
+    print(f"{'总计 (' + str(len(src_entries)) + ' 个词典包)':<59} {f'{total_tr}/{total_en}':<12} {overall:6.1f}%")
 
 
 def main() -> None:
@@ -77,11 +77,14 @@ def main() -> None:
     sub = parser.add_subparsers(dest="command", required=True)
 
     # 1. extract
-    p_ext = sub.add_parser("extract", help="扫描 pdx_mods / mods_subscribed 提取外文资产词条")
+    p_ext = sub.add_parser("extract", help="扫描 pdx_mods / mods_subscribed 提取外文资产或功能模组词条")
     p_ext.add_argument("--mods-dir", type=Path, default=None)
+    p_ext.add_argument("--category", default="Asset", choices=("Asset", "Mod", "Plugin"))
     p_ext.add_argument("--include-all-keys", action="store_true")
     p_ext.add_argument("--skip-existing-zh", action="store_true")
     p_ext.add_argument("--mod-ids", nargs="+", default=None)
+    p_ext.add_argument("--import-json", type=Path, default=None, help="直接导入外部导出的 en-US.json 到指定分类")
+    p_ext.add_argument("--name", default=None, help="配合 --import-json 指定显示名称")
 
     # 2. diff
     p_diff = sub.add_parser("diff", help="对比游戏内导出全量字典与原版基准字典")
@@ -141,9 +144,12 @@ def main() -> None:
         mod.run_extract(
             config_path=args.config,
             mods_dir_override=args.mods_dir,
+            category=args.category,
             include_all_keys=args.include_all_keys,
             skip_existing_zh=args.skip_existing_zh,
             only_mod_ids=set(args.mod_ids) if args.mod_ids else None,
+            import_json=args.import_json,
+            display_name_override=args.name,
         )
     elif args.command == "diff":
         mod = importlib.import_module("scripts.02_diff_dump")

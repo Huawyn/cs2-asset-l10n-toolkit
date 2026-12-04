@@ -24,9 +24,9 @@ if __package__ in (None, ""):
 from scripts.common import (
     extract_placeholders,
     extract_tags,
-    get_locale_asset_dir,
+    get_locale_category_dir,
     has_utf8_bom,
-    list_source_files,
+    list_source_entries,
     list_target_locales,
     load_config,
     read_json,
@@ -42,7 +42,7 @@ def run_lint(
     strict: bool = False,
 ) -> Tuple[List[str], List[str]]:
     cfg = load_config(config_path)
-    src_files = list_source_files(cfg)
+    src_entries = list_source_entries(cfg)
     locales = [locale_override] if locale_override else list_target_locales(cfg)
     if not locales:
         locales = [cfg.get("target_locale", "zh-HANS")]
@@ -50,25 +50,26 @@ def run_lint(
     errors: List[str] = []
     warnings: List[str] = []
 
-    en_cache: Dict[str, Dict[str, str]] = {}
-    for sf in src_files:
+    en_cache: Dict[Tuple[str, str], Dict[str, str]] = {}
+    for cat, sf in src_entries:
         try:
-            en_cache[sf.name] = read_json(sf)
+            en_cache[(cat, sf.name)] = read_json(sf)
         except Exception as exc:
-            errors.append(f"[en-US/{sf.name}] 无法解析: {exc}")
+            errors.append(f"[en-US/{cat}/{sf.name}] 无法解析: {exc}")
 
     for locale in locales:
-        target_dir = get_locale_asset_dir(cfg, locale)
         seen_keys: Dict[str, Tuple[str, str]] = {}
 
-        for sf in src_files:
+        for cat, sf in src_entries:
             fname = sf.name
-            en_data = en_cache.get(fname)
+            en_data = en_cache.get((cat, fname))
             if en_data is None:
                 continue
 
+            target_dir = get_locale_category_dir(cfg, locale, cat)
             tr_path = target_dir / fname
-            label = f"{locale}/{fname}"
+            rel_id = f"{cat}/{fname}"
+            label = f"{locale}/{rel_id}"
 
             if not tr_path.exists():
                 warnings.append(f"[{label}] 缺少译文文件")
@@ -117,12 +118,12 @@ def run_lint(
                 prev = seen_keys.get(k)
                 if prev is not None and prev[1] != tr_val:
                     errors.append(
-                        f"[{locale} 跨包冲突] Key={k} 在 {prev[0]} ({prev[1]!r}) 与 {fname} ({tr_val!r}) 中译文不一致"
+                        f"[{locale} 跨包冲突] Key={k} 在 {prev[0]} ({prev[1]!r}) 与 {rel_id} ({tr_val!r}) 中译文不一致"
                     )
                 else:
-                    seen_keys[k] = (fname, tr_val)
+                    seen_keys[k] = (rel_id, tr_val)
 
-        print(f"[{locale}] 质检扫描: {len(src_files)} 个资产包，{len(seen_keys)} 条唯一已翻词条。")
+        print(f"[{locale}] 质检扫描: {len(src_entries)} 个词典包，{len(seen_keys)} 条唯一已翻词条。")
 
     print(
         f"质检汇总: 错误 (Errors)={len(errors)}，警告 (Warnings)={len(warnings)}"

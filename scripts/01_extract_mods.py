@@ -25,7 +25,7 @@ if __package__ in (None, ""):
 from scripts.common import (
     filter_asset_entries,
     format_pack_filename,
-    get_locale_asset_dir,
+    get_locale_category_dir,
     load_config,
     load_manifest,
     now_iso,
@@ -277,12 +277,256 @@ def _guess_mod_display_name(mod_dir: Path, mod_id: str) -> str:
     return f"Mod_{mod_id}"
 
 
+def extract_dll_embedded_jsons(raw: bytes) -> Tuple[Dict[str, str], bool]:
+    """Scan a .NET assembly for length-prefixed embedded JSON localization dictionaries."""
+    found_dicts: List[Dict[str, str]] = []
+    idx = 0
+    raw_len = len(raw)
+    while idx < raw_len:
+        p1 = raw.find(b"{\r\n", idx)
+        p2 = raw.find(b"{\n", idx)
+        if p1 == -1 and p2 == -1:
+            break
+        pos = p1 if (p2 == -1 or (p1 != -1 and p1 < p2)) else p2
+        start = pos - 3 if (pos >= 3 and raw[pos - 3 : pos] == b"\xef\xbb\xbf") else pos
+        if start >= 4:
+            length = struct.unpack_from("<I", raw, start - 4)[0]
+            if 64 < length < 2_000_000 and start + length <= raw_len:
+                try:
+                    parsed = json.loads(raw[start : start + length].decode("utf-8-sig"))
+                    if isinstance(parsed, dict) and len(parsed) >= 3:
+                        str_dict = {
+                            str(k): str(v)
+                            for k, v in parsed.items()
+                            if isinstance(k, str) and isinstance(v, str)
+                        }
+                        if len(str_dict) >= 3:
+                            found_dicts.append(str_dict)
+                            idx = start + length
+                            continue
+                except Exception:
+                    pass
+        idx = pos + 2
+
+    if not found_dicts:
+        return {}, False
+
+    has_zh = False
+    english_dicts: List[Dict[str, str]] = []
+    for d in found_dicts:
+        sample_vals = list(d.values())[:60]
+        zh_hits = sum(1 for v in sample_vals if CJK_RE.search(v) and not JP_KANA_RE.search(v))
+        if zh_hits >= max(3, len(sample_vals) // 4):
+            has_zh = True
+            continue
+        non_ascii_vals = sum(1 for v in sample_vals if any(ord(ch) > 127 for ch in v))
+        if non_ascii_vals <= max(2, len(sample_vals) // 8):
+            english_dicts.append(d)
+
+    merged: Dict[str, str] = {}
+    for d in sorted(english_dicts, key=len, reverse=True):
+        merged.update(d)
+    if english_dicts:
+        merged.update(english_dicts[0])
+    return merged, has_zh
+
+
+def extract_dll_options_locale(dll_path: Path, raw: bytes) -> Dict[str, str]:
+    """Extract CS2 ModSetting Options.* localization keys directly from .NET IL (LocaleEN)."""
+    bsjb = raw.find(b"BSJB")
+    if bsjb < 0 or bsjb + 20 > len(raw):
+        return {}
+    try:
+        ver_len = struct.unpack_from("<I", raw, bsjb + 12)[0]
+        pos = bsjb + 16 + ver_len
+        _, num_streams = struct.unpack_from("<HH", raw, pos)
+        pos += 4
+        streams: Dict[str, Tuple[int, int]] = {}
+        for _ in range(num_streams):
+            off, sz = struct.unpack_from("<II", raw, pos)
+            pos += 8
+            end = raw.index(b"\x00", pos)
+            name = raw[pos:end].decode("ascii", errors="ignore")
+            pos = (end + 4) & ~3
+            streams[name] = (bsjb + off, sz)
+
+        if "#~" not in streams or "#Strings" not in streams or "#US" not in streams:
+            return {}
+
+        st_off, _ = streams["#Strings"]
+        us_off, us_sz = streams["#US"]
+
+        def get_str(idx: int) -> str:
+            end = raw.index(b"\x00", st_off + idx)
+            return raw[st_off + idx : end].decode("utf-8", errors="replace")
+
+        def read_us(token: int) -> Optional[str]:
+            idx = token & 0x00FFFFFF
+            i = us_off + idx
+            if i >= us_off + us_sz:
+                return None
+            b0 = raw[i]
+            if (b0 & 0x80) == 0:
+                slen = b0
+                i += 1
+            elif (b0 & 0xC0) == 0x80:
+                slen = ((b0 & 0x3F) << 8) | raw[i + 1]
+                i += 2
+            else:
+                slen = (
+                    ((b0 & 0x1F) << 24)
+                    | (raw[i + 1] << 16)
+                    | (raw[i + 2] << 8)
+                    | raw[i + 3]
+                )
+                i += 4
+            if slen <= 1 or i + slen - 1 > us_off + us_sz:
+                return ""
+            return raw[i : i + slen - 1].decode("utf-16le", errors="replace")
+
+        t_off, _ = streams["#~"]
+        heap_sizes = raw[t_off + 6]
+        valid_mask = struct.unpack_from("<Q", raw, t_off + 8)[0]
+        p = t_off + 24
+        rc: Dict[int, int] = {}
+        for tid in range(64):
+            if valid_mask & (1 << tid):
+                rc[tid] = struct.unpack_from("<I", raw, p)[0]
+                p += 4
+
+        str_sz = 4 if (heap_sizes & 1) else 2
+        guid_sz = 4 if (heap_sizes & 2) else 2
+        blob_sz = 4 if (heap_sizes & 4) else 2
+
+        def ridx(off: int, sz: int) -> Tuple[int, int]:
+            val = struct.unpack_from("<I", raw, off)[0] if sz == 4 else struct.unpack_from("<H", raw, off)[0]
+            return val, off + sz
+
+        def cidx_sz(tables: List[int], bits: int) -> int:
+            return 4 if max(rc.get(t, 0) for t in tables) >= (1 << (16 - bits)) else 2
+
+        def tidx_sz(t: int) -> int:
+            return 4 if rc.get(t, 0) >= 65536 else 2
+
+        p += rc.get(0, 0) * (2 + str_sz + guid_sz * 3)
+        rs_sz = cidx_sz([0, 0x1A, 0x23, 1], 2)
+        type_refs: List[Tuple[str, str]] = []
+        for _ in range(rc.get(1, 0)):
+            p += rs_sz
+            ni, p = ridx(p, str_sz)
+            nsi, p = ridx(p, str_sz)
+            type_refs.append((get_str(nsi), get_str(ni)))
+
+        tdor_sz = cidx_sz([2, 1, 0x1B], 2)
+        type_defs: List[Tuple[str, str, str]] = []
+        for _ in range(rc.get(2, 0)):
+            p += 4
+            ni, p = ridx(p, str_sz)
+            nsi, p = ridx(p, str_sz)
+            ext, p = ridx(p, tdor_sz)
+            p += tidx_sz(4) + tidx_sz(6)
+            ext_tag = ext & 3
+            ext_row = ext >> 2
+            base_name = type_refs[ext_row - 1][1] if (ext_tag == 1 and 1 <= ext_row <= len(type_refs)) else ""
+            type_defs.append((get_str(nsi), get_str(ni), base_name))
+
+        p += rc.get(3, 0) * tidx_sz(4)
+        p += rc.get(4, 0) * (2 + str_sz + blob_sz)
+        p += rc.get(5, 0) * tidx_sz(6)
+        p += rc.get(6, 0) * (4 + 2 + 2 + str_sz + blob_sz + tidx_sz(8))
+        p += rc.get(7, 0) * tidx_sz(8)
+        p += rc.get(8, 0) * (2 + 2 + str_sz)
+
+        ifaces: List[Tuple[int, str]] = []
+        for _ in range(rc.get(9, 0)):
+            cls, p = ridx(p, tidx_sz(2))
+            ifc, p = ridx(p, tdor_sz)
+            tag = ifc & 3
+            row = ifc >> 2
+            iname = type_refs[row - 1][1] if (tag == 1 and 1 <= row <= len(type_refs)) else ""
+            ifaces.append((cls, iname))
+
+        mrp_sz = cidx_sz([2, 1, 0x1A, 6, 0x1B], 3)
+        target_methods = {
+            "GetSettingsLocaleID",
+            "GetOptionTabLocaleID",
+            "GetOptionGroupLocaleID",
+            "GetOptionLabelLocaleID",
+            "GetOptionDescLocaleID",
+        }
+        member_ref_tokens: Dict[int, str] = {}
+        for row_i in range(1, rc.get(10, 0) + 1):
+            p += mrp_sz
+            ni, p = ridx(p, str_sz)
+            p += blob_sz
+            mname = get_str(ni)
+            if mname in target_methods:
+                member_ref_tokens[0x0A000000 | row_i] = mname
+
+        if not member_ref_tokens:
+            return {}
+
+        asm_name = dll_path.stem
+        mod_full: Optional[str] = None
+        setting_name: Optional[str] = None
+        for cls_idx, iname in ifaces:
+            if iname == "IMod" and 1 <= cls_idx <= len(type_defs):
+                ns, tn, _ = type_defs[cls_idx - 1]
+                mod_full = f"{ns}.{tn}" if ns else tn
+        for _ns, tn, base in type_defs:
+            if base == "ModSetting":
+                setting_name = tn
+        if not mod_full or not setting_name:
+            return {}
+
+        mod_id_str = f"{asm_name}.{mod_full}"
+        options: Dict[str, str] = {}
+        q = 0
+        while q < bsjb - 10:
+            if raw[q] == 0x6F:  # callvirt
+                tok = struct.unpack_from("<I", raw, q + 1)[0]
+                mname = member_ref_tokens.get(tok)
+                if mname:
+                    val: Optional[str] = None
+                    val_pos = -1
+                    for fwd in range(5, 16):
+                        if q + fwd + 5 <= bsjb and raw[q + fwd] == 0x72 and raw[q + fwd + 4] == 0x70:
+                            val = read_us(struct.unpack_from("<I", raw, q + fwd + 1)[0])
+                            val_pos = q + fwd
+                            break
+                    # Skip dynamic concatenated values (e.g. "Output Folder:\n" + Path.Combine(...))
+                    if val is not None and val.endswith("\n"):
+                        q += 1
+                        continue
+                    if mname == "GetSettingsLocaleID" and val:
+                        options[f"Options.SECTION[{mod_id_str}]"] = val
+                    elif val is not None and val_pos > 0:
+                        if q >= 5 and raw[q - 5] == 0x72 and raw[q - 1] == 0x70:
+                            arg = read_us(struct.unpack_from("<I", raw, q - 4)[0]) or ""
+                            if not arg:
+                                q += 1
+                                continue
+                            if mname == "GetOptionTabLocaleID":
+                                options[f"Options.TAB[{mod_id_str}.{arg}]"] = val
+                            elif mname == "GetOptionGroupLocaleID":
+                                options[f"Options.GROUP[{mod_id_str}.{arg}]"] = val
+                            elif mname == "GetOptionLabelLocaleID":
+                                options[f"Options.OPTION[{mod_id_str}.{setting_name}.{arg}]"] = val
+                            elif mname == "GetOptionDescLocaleID":
+                                options[f"Options.OPTION_DESCRIPTION[{mod_id_str}.{setting_name}.{arg}]"] = val
+            q += 1
+        return options
+    except Exception:
+        return {}
+
+
 def extract_from_mod_dir(
     mod_dir: Path,
     source_locales: List[str],
     target_locale: str,
     asset_prefixes: List[str],
     include_all_keys: bool = False,
+    extract_dll: bool = False,
 ) -> Tuple[Dict[str, str], bool, List[str]]:
     src_set = {loc.lower() for loc in source_locales}
     explicit_entries: Dict[str, str] = {}
@@ -364,6 +608,25 @@ def extract_from_mod_dir(
                 process_file_bytes(rel, file_path.read_bytes())
             except Exception:
                 continue
+        elif extract_dll and suffix == ".dll" and not file_path.name.lower().startswith(("0harmony", "reinforced")):
+            try:
+                dll_bytes = file_path.read_bytes()
+                dll_entries, dll_has_zh = extract_dll_embedded_jsons(dll_bytes)
+                if dll_has_zh:
+                    has_target_locale = True
+                opt_entries = extract_dll_options_locale(file_path, dll_bytes)
+                if opt_entries:
+                    dll_entries.update(opt_entries)
+                    sources_used.add("dll_options")
+                if dll_entries:
+                    filtered = filter_asset_entries(
+                        dll_entries, asset_prefixes, include_all=include_all_keys
+                    )
+                    if filtered:
+                        explicit_entries.update(filtered)
+                        sources_used.add("dll")
+            except Exception:
+                continue
 
     merged = dict(prefab_fallback_entries)
     merged.update(explicit_entries)
@@ -373,9 +636,12 @@ def extract_from_mod_dir(
 def run_extract(
     config_path: Optional[Path] = None,
     mods_dir_override: Optional[Path] = None,
+    category: str = "Asset",
     include_all_keys: bool = False,
     skip_existing_zh: bool = False,
     only_mod_ids: Optional[Set[str]] = None,
+    import_json: Optional[Path] = None,
+    display_name_override: Optional[str] = None,
 ) -> Dict[str, Any]:
     cfg = load_config(config_path)
     paths = cfg["_paths"]
@@ -386,19 +652,69 @@ def run_extract(
     asset_prefixes: List[str] = cfg.get("asset_key_prefixes", ["Assets.NAME[", "Assets.DESCRIPTION["])
     skip_mod_ids: Set[str] = {str(x) for x in cfg.get("skip_mod_ids", [])}
 
+    is_code_category = category in ("Mod", "Plugin")
+    effective_include_all = include_all_keys or is_code_category
+
+    en_cat_dir = get_locale_category_dir(cfg, "en-US", category)
+    target_cat_dir = get_locale_category_dir(cfg, target_locale, category)
+    en_cat_dir.mkdir(parents=True, exist_ok=True)
+    target_cat_dir.mkdir(parents=True, exist_ok=True)
+
+    manifest = load_manifest(manifest_path)
+    mods_meta: Dict[str, Any] = manifest["mods"]
+
+    if import_json is not None:
+        if not import_json.exists():
+            raise FileNotFoundError(f"未找到待导入的 JSON 文件: {import_json}")
+        raw_entries = read_json(import_json)
+        if not isinstance(raw_entries, dict):
+            raise ValueError(f"导入文件必须是 JSON 对象字典: {import_json}")
+        entries = {
+            str(k): str(v)
+            for k, v in raw_entries.items()
+            if isinstance(k, str) and isinstance(v, str)
+        }
+        mod_id = next(iter(only_mod_ids)) if only_mod_ids else "0"
+        existing_meta = mods_meta.get(mod_id, {})
+        display_name = display_name_override or existing_meta.get("name") or import_json.stem
+        filename = existing_meta.get("file") or format_pack_filename(mod_id, display_name)
+        en_path = en_cat_dir / filename
+        zh_path = target_cat_dir / filename
+        write_json(en_path, entries, sort_keys=True)
+        if not zh_path.exists():
+            write_json(zh_path, {}, sort_keys=True)
+        zh_data = read_json(zh_path)
+        translated_count = sum(
+            1 for k in entries if isinstance(zh_data.get(k), str) and zh_data[k].strip()
+        )
+        mods_meta[mod_id] = {
+            "category": category,
+            "mod_id": mod_id,
+            "name": display_name,
+            "version": existing_meta.get("version") or "1",
+            "file": filename,
+            "sources": ["import_json"],
+            "upstream_has_zh": existing_meta.get("upstream_has_zh", False),
+            "key_count": len(entries),
+            "translated_count": translated_count,
+            "last_extracted": now_iso(),
+        }
+        save_manifest(manifest_path, manifest)
+        print(f"[导入/{category}] {filename} ({display_name}) -> {len(entries)} 条词条")
+        return {
+            "scanned": 1,
+            "extracted": 1,
+            "updated": 0,
+            "skipped_no_keys": 0,
+            "skipped_has_zh": 0,
+            "total_keys": len(entries),
+        }
+
     if not mods_dir.exists():
         raise FileNotFoundError(
             f"未找到模组缓存目录: {mods_dir}\n"
             f"请检查 config.json 中的 cs2_appdata_dir 或使用 --mods-dir 指定路径。"
         )
-
-    en_asset_dir = get_locale_asset_dir(cfg, "en-US")
-    target_asset_dir = get_locale_asset_dir(cfg, target_locale)
-    en_asset_dir.mkdir(parents=True, exist_ok=True)
-    target_asset_dir.mkdir(parents=True, exist_ok=True)
-
-    manifest = load_manifest(manifest_path)
-    mods_meta: Dict[str, Any] = manifest["mods"]
 
     latest_mod_dirs: Dict[str, Tuple[int, str, Path]] = {}
     for entry in sorted(mods_dir.iterdir()):
@@ -414,6 +730,9 @@ def run_extract(
         if mod_id in skip_mod_ids:
             continue
         if only_mod_ids and mod_id not in only_mod_ids:
+            continue
+        existing_cat = (mods_meta.get(mod_id) or {}).get("category")
+        if not only_mod_ids and existing_cat and existing_cat != category:
             continue
 
         prev = latest_mod_dirs.get(mod_id)
@@ -436,7 +755,8 @@ def run_extract(
             source_locales=source_locales,
             target_locale=target_locale,
             asset_prefixes=asset_prefixes,
-            include_all_keys=include_all_keys,
+            include_all_keys=effective_include_all,
+            extract_dll=is_code_category,
         )
 
         if not entries:
@@ -449,10 +769,10 @@ def run_extract(
             continue
 
         existing_meta = mods_meta.get(mod_id, {})
-        display_name = existing_meta.get("name") or _guess_mod_display_name(mod_dir, mod_id)
+        display_name = display_name_override or existing_meta.get("name") or _guess_mod_display_name(mod_dir, mod_id)
         filename = existing_meta.get("file") or format_pack_filename(mod_id, display_name)
-        en_path = en_asset_dir / filename
-        zh_path = target_asset_dir / filename
+        en_path = en_cat_dir / filename
+        zh_path = target_cat_dir / filename
 
         is_new = not en_path.exists()
         old_en = read_json(en_path) if en_path.exists() else {}
@@ -468,6 +788,7 @@ def run_extract(
         translated_count = sum(1 for k in entries if isinstance(zh_data.get(k), str) and zh_data[k].strip())
 
         mods_meta[mod_id] = {
+            "category": category,
             "mod_id": mod_id,
             "name": display_name,
             "version": ver_str,
@@ -484,13 +805,13 @@ def run_extract(
         tag = "新增" if is_new else "同步"
         zh_flag = " (原包已有中文)" if has_zh else ""
         print(
-            f"[{tag}] {filename} (v{ver_str}) -> "
+            f"[{tag}/{category}] {filename} (v{ver_str}) -> "
             f"{len(entries)} 条词条 [{','.join(sources)}]{zh_flag}"
         )
 
     save_manifest(manifest_path, manifest)
     print(
-        f"\n提取完成: 扫描 {stats['scanned']} 个模组，收录 {stats['extracted']} 个资产包"
+        f"\n提取完成: 扫描 {stats['scanned']} 个模组，收录 {stats['extracted']} 个{category}词典"
         f"（共 {stats['total_keys']} 条词条，更新 {stats['updated']} 个，无词条跳过 {stats['skipped_no_keys']} 个）。"
     )
     return stats
@@ -498,19 +819,25 @@ def run_extract(
 
 def main() -> None:
     setup_console_utf8()
-    parser = argparse.ArgumentParser(description="扫描 CS2 模组缓存并提取外文资产本地化词条")
+    parser = argparse.ArgumentParser(description="扫描 CS2 模组缓存并提取外文资产/功能模组本地化词条")
     parser.add_argument("--config", type=Path, default=None, help="自定义 config.json 路径")
     parser.add_argument("--mods-dir", type=Path, default=None, help="手动指定 pdx_mods / mods_subscribed 路径")
+    parser.add_argument("--category", default="Asset", choices=("Asset", "Mod", "Plugin"), help="目标分类目录")
     parser.add_argument("--include-all-keys", action="store_true", help="提取全部本地化 Key")
     parser.add_argument("--skip-existing-zh", action="store_true", help="跳过自带目标语言或原生中文的模组")
     parser.add_argument("--mod-ids", nargs="+", default=None, help="只扫描指定的 ModID 列表")
+    parser.add_argument("--import-json", type=Path, default=None, help="直接导入外部导出的 en-US.json")
+    parser.add_argument("--name", default=None, help="配合 --import-json 或 --mod-ids 指定显示名称")
     args = parser.parse_args()
     run_extract(
         config_path=args.config,
         mods_dir_override=args.mods_dir,
+        category=args.category,
         include_all_keys=args.include_all_keys,
         skip_existing_zh=args.skip_existing_zh,
         only_mod_ids=set(args.mod_ids) if args.mod_ids else None,
+        import_json=args.import_json,
+        display_name_override=args.name,
     )
 
 

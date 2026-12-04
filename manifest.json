@@ -2119,6 +2119,21 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "91433": {
+      "category": "Mod",
+      "file": "091433_Info_Loom.json",
+      "key_count": 859,
+      "last_extracted": "2026-12-05T02:01:54+08:00",
+      "mod_id": "91433",
+      "name": "Info Loom",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 859,
+      "upstream_has_zh": true,
+      "version": "49"
+    },
     "92245": {
       "file": "092245_BridgeExpansionAssetPack.json",
       "key_count": 172,
@@ -2226,5 +2241,5 @@
       "version": "4"
     }
   },
-  "updated_at": "2026-12-05T00:22:53+08:00"
+  "updated_at": "2026-12-05T02:06:44+08:00"
 }

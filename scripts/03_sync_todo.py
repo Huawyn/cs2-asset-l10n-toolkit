@@ -17,9 +17,9 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from scripts.common import (
-    get_locale_asset_dir,
+    get_locale_category_dir,
     get_snapshot_path,
-    list_source_files,
+    list_source_entries,
     load_config,
     load_manifest,
     now_iso,
@@ -43,9 +43,6 @@ def run_sync_todo(
     target_locale: str = locale_override or cfg.get("target_locale", "zh-HANS")
     default_locale: str = cfg.get("target_locale", "zh-HANS")
 
-    target_asset_dir = get_locale_asset_dir(cfg, target_locale)
-    target_asset_dir.mkdir(parents=True, exist_ok=True)
-
     manifest = load_manifest(manifest_path)
     mods_by_file = {
         meta.get("file"): meta
@@ -64,11 +61,13 @@ def run_sync_todo(
         "orphans_pruned": 0,
     }
 
-    for src_file in list_source_files(cfg):
+    for category, src_file in list_source_entries(cfg):
         summary["packs_total"] += 1
         filename = src_file.name
-        tr_path = target_asset_dir / filename
-        snap_path = get_snapshot_path(cfg, target_locale, filename)
+        target_cat_dir = get_locale_category_dir(cfg, target_locale, category)
+        target_cat_dir.mkdir(parents=True, exist_ok=True)
+        tr_path = target_cat_dir / filename
+        snap_path = get_snapshot_path(cfg, target_locale, filename, category=category)
 
         en_data: Dict[str, str] = read_json(src_file)
         tr_data: Dict[str, str] = read_json(tr_path) if tr_path.exists() else {}
@@ -130,6 +129,7 @@ def run_sync_todo(
         if items:
             todo_packs.append(
                 {
+                    "category": category,
                     "file": filename,
                     "mod_name": (meta or {}).get("name", src_file.stem),
                     "mod_id": (meta or {}).get("mod_id", ""),

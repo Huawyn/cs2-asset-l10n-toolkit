@@ -252,6 +252,66 @@ class PipelineEndToEndTest(unittest.TestCase):
             self.assertIn('<ModVersion Value="1.0.1" />', xml_text)
             self.assertIn("新增 1 个资产包", xml_text)
 
+    def test_multi_category_asset_mod_plugin_build_and_lint(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cfg_path = root / "config.json"
+            write_json(
+                cfg_path,
+                {
+                    "localization_dir": "Localization",
+                    "category_dir": "Asset",
+                    "categories": ["Asset", "Mod", "Plugin"],
+                    "snapshots_dir": "work/snapshots",
+                    "manifest_path": "manifest.json",
+                    "todo_path": "work/todo_translate.json",
+                    "release_notes_path": "work/RELEASE_NOTES.md",
+                    "local_mod_output_dir": "mod",
+                    "target_locale": "zh-HANS",
+                },
+            )
+            write_json(
+                root / "Localization" / "en-US" / "Asset" / "001001_House.json",
+                {"Assets.NAME[HouseA]": "House A", "Assets.DESCRIPTION[HouseA]": "Nice house"},
+            )
+            write_json(
+                root / "Localization" / "zh-HANS" / "Asset" / "001001_House.json",
+                {"Assets.NAME[HouseA]": "住宅A", "Assets.DESCRIPTION[HouseA]": "漂亮的住宅"},
+            )
+            write_json(
+                root / "Localization" / "en-US" / "Mod" / "091433_InfoLoom.json",
+                {"Options.OPTION[InfoLoom.Hide]": "Hide Section"},
+            )
+            write_json(
+                root / "Localization" / "zh-HANS" / "Mod" / "091433_InfoLoom.json",
+                {"Options.OPTION[InfoLoom.Hide]": "隐藏分区"},
+            )
+            write_json(
+                root / "Localization" / "en-US" / "Plugin" / "099001_SamplePlugin.json",
+                {"SamplePlugin.Title": "Sample Plugin"},
+            )
+            write_json(
+                root / "Localization" / "zh-HANS" / "Plugin" / "099001_SamplePlugin.json",
+                {"SamplePlugin.Title": "示例插件"},
+            )
+
+            todo = mod_todo.run_sync_todo(config_path=cfg_path)
+            self.assertEqual(todo["summary"]["packs_total"], 3)
+            self.assertEqual(todo["summary"]["new_todo"], 0)
+
+            errors, warnings = mod_lint.run_lint(config_path=cfg_path)
+            self.assertEqual(errors, [])
+            self.assertEqual(warnings, [])
+
+            built = mod_build.run_build(config_path=cfg_path, mode="bilingual-desc")
+            self.assertEqual(built["pack_count"], 3)
+            self.assertEqual(built["entry_count"], 4)
+            merged = read_json(Path(built["output_file"]))
+            # Asset description gets [原名: ...], Mod/Plugin UI stays clean
+            self.assertIn("[原名: House A]", merged["Assets.DESCRIPTION[HouseA]"])
+            self.assertEqual(merged["Options.OPTION[InfoLoom.Hide]"], "隐藏分区")
+            self.assertEqual(merged["SamplePlugin.Title"], "示例插件")
+
 
 if __name__ == "__main__":
     unittest.main()

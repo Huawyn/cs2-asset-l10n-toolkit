@@ -21,8 +21,8 @@ if __package__ in (None, ""):
 
 from scripts.common import (
     TRAILING_HEX_HASH_RE,
-    get_locale_asset_dir,
-    list_source_files,
+    get_locale_category_dir,
+    list_source_entries,
     list_target_locales,
     load_config,
     load_manifest,
@@ -31,6 +31,12 @@ from scripts.common import (
     setup_console_utf8,
     write_json,
 )
+
+CATEGORY_LABELS = {
+    "Asset": "资产包",
+    "Mod": "功能模组",
+    "Plugin": "插件",
+}
 
 LOCALE_DISPLAY_NAMES = {
     "zh-HANS": "简体中文",
@@ -74,21 +80,22 @@ def collect_current_state(cfg: Dict[str, Any]) -> Dict[str, Any]:
         if isinstance(meta, dict)
     }
 
-    src_files = list_source_files(cfg)
+    src_entries = list_source_entries(cfg)
     locales = list_target_locales(cfg)
     if not locales:
         locales = [default_locale]
 
-    en_cache = {sf.name: read_json(sf) for sf in src_files}
+    en_cache = {(cat, sf.name): read_json(sf) for cat, sf in src_entries}
     locale_counts: Dict[str, int] = {}
     primary_packs: Dict[str, Dict[str, Any]] = {}
 
     for locale in locales:
-        target_dir = get_locale_asset_dir(cfg, locale)
         unique_keys = set()
-        for sf in src_files:
+        for cat, sf in src_entries:
             fname = sf.name
-            en_data = en_cache[fname]
+            pack_key = f"{cat}/{fname}"
+            en_data = en_cache[(cat, fname)]
+            target_dir = get_locale_category_dir(cfg, locale, cat)
             tr_path = target_dir / fname
             tr_data = read_json(tr_path) if tr_path.exists() else {}
             translated = 0
@@ -100,7 +107,8 @@ def collect_current_state(cfg: Dict[str, Any]) -> Dict[str, Any]:
             if locale == default_locale:
                 meta = mods_by_file.get(fname, {})
                 mod_id = str(meta.get("mod_id") or fname.split("_", 1)[0].lstrip("0") or "0")
-                primary_packs[fname] = {
+                primary_packs[pack_key] = {
+                    "category": cat,
                     "mod_id": mod_id,
                     "name": meta.get("name") or sf.stem,
                     "file": fname,
@@ -121,9 +129,21 @@ def collect_current_state(cfg: Dict[str, Any]) -> Dict[str, Any]:
     }
 
 
+def _normalize_pack_map(raw_packs: Dict[str, Any]) -> Dict[str, Any]:
+    norm: Dict[str, Any] = {}
+    for k, v in raw_packs.items():
+        if "/" not in k:
+            cat = (v or {}).get("category") or "Asset"
+            norm[f"{cat}/{k}"] = {**v, "category": cat}
+        else:
+            cat = k.split("/", 1)[0]
+            norm[k] = {**v, "category": (v or {}).get("category") or cat}
+    return norm
+
+
 def _compute_diff(prev: Optional[Dict[str, Any]], curr: Dict[str, Any]) -> Dict[str, Any]:
-    prev_packs: Dict[str, Any] = (prev or {}).get("packs", {})
-    curr_packs: Dict[str, Any] = curr.get("packs", {})
+    prev_packs: Dict[str, Any] = _normalize_pack_map((prev or {}).get("packs", {}))
+    curr_packs: Dict[str, Any] = _normalize_pack_map(curr.get("packs", {}))
     prev_locales: Dict[str, int] = (prev or {}).get("locales", {})
     curr_locales: Dict[str, int] = curr.get("locales", {})
 
@@ -163,21 +183,31 @@ def _format_changelog_bullets(curr: Dict[str, Any], diff: Dict[str, Any]) -> Lis
         bullets.append(f"- 新增支持语种：{names}。")
 
     if added_packs:
-        sample_names = [TRAILING_HEX_HASH_RE.sub("", p["name"]).strip() for p in added_packs[:5]]
-        suffix = "等" if len(added_packs) > 5 else ""
-        detail = f"（包含{'、'.join(sample_names)}{suffix}）" if sample_names else ""
+        by_cat: Dict[str, List[Dict[str, Any]]] = {}
+        for p in added_packs:
+            by_cat.setdefault(p.get("category") or "Asset", []).append(p)
+        parts = []
+        for cat in ("Mod", "Plugin", "Asset"):
+            plist = by_cat.get(cat)
+            if not plist:
+                continue
+            label = CATEGORY_LABELS.get(cat, cat)
+            sample_names = [TRAILING_HEX_HASH_RE.sub("", p["name"]).strip() for p in plist[:5]]
+            suffix = "等" if len(plist) > 5 else ""
+            detail = f"（包含{'、'.join(sample_names)}{suffix}）" if sample_names else ""
+            parts.append(f"新增 {len(plist)} 个{label}{detail}")
         bullets.append(
-            f"- 新增 {len(added_packs)} 个资产包{detail}，总收录增至 {curr['pack_count']} 个资产包、{curr['unique_entry_count']} 条对齐官方术语的译文。"
+            f"- {'；'.join(parts)}，总收录增至 {curr['pack_count']} 个模组与资产包、{curr['unique_entry_count']} 条对齐官方术语的译文。"
         )
     elif updated_packs:
         delta = diff["net_entry_delta"]
         sign = f"+{delta}" if delta > 0 else str(delta)
         bullets.append(
-            f"- 更新 {len(updated_packs)} 个已有资产包译文（净变化 {sign} 条），总收录 {curr['pack_count']} 个资产包、{curr['unique_entry_count']} 条译文。"
+            f"- 更新 {len(updated_packs)} 个已有模组/资产包译文（净变化 {sign} 条），总收录 {curr['pack_count']} 个模组与资产包、{curr['unique_entry_count']} 条译文。"
         )
     else:
         bullets.append(
-            f"- 校对并优化现有译文，当前共收录 {curr['pack_count']} 个资产包、{curr['unique_entry_count']} 条对齐官方术语的译文。"
+            f"- 校对并优化现有译文，当前共收录 {curr['pack_count']} 个模组与资产包、{curr['unique_entry_count']} 条对齐官方术语的译文。"
         )
 
     if added_packs and updated_packs:
@@ -224,18 +254,13 @@ def _apply_to_xml_and_readme(
         )
         # Update numeric summary in LongDescription
         text = re.sub(
-            r"目前已收录 \*\*\d+ 个纯外文资产包、\d+ 余条资产译文\*\*",
-            f"目前已收录 **{pack_count} 个外文与区域资产包、{approx_entries} 余条资产译文**",
+            r"目前已收录 \*\*\d+ 个(?:纯外文资产包|外文与区域资产包|外文模组与资产包)、\d+ 余条(?:资产)?译文\*\*",
+            f"目前已收录 **{pack_count} 个外文模组与资产包、{approx_entries} 余条译文**",
             text,
         )
         text = re.sub(
-            r"目前已收录 \*\*\d+ 个外文与区域资产包、\d+ 余条资产译文\*\*",
-            f"目前已收录 **{pack_count} 个外文与区域资产包、{approx_entries} 余条资产译文**",
-            text,
-        )
-        text = re.sub(
-            r"（已覆盖 \d+ 个外文(?:与区域)?资产包、\d+ 余条译文）",
-            f"（已覆盖 {pack_count} 个外文与区域资产包、{approx_entries} 余条译文）",
+            r"（已覆盖 \d+ 个(?:外文(?:与区域)?资产包|外文模组与资产包)、\d+ 余条译文）",
+            f"（已覆盖 {pack_count} 个外文模组与资产包、{approx_entries} 余条译文）",
             text,
         )
         xml_path.write_text(text, encoding="utf-8", newline="\n")
@@ -244,13 +269,13 @@ def _apply_to_xml_and_readme(
     if readme_path.exists():
         rtext = readme_path.read_text(encoding="utf-8-sig")
         rtext = re.sub(
-            r"\[查看全部 \d+ 个已收录资产包（COVERAGE\.md）\]",
-            f"[查看全部 {pack_count} 个已收录资产包（COVERAGE.md）]",
+            r"\[查看全部 \d+ 个已收录(?:资产包|模组与资产包)（COVERAGE\.md）\]",
+            f"[查看全部 {pack_count} 个已收录模组与资产包（COVERAGE.md）]",
             rtext,
         )
         rtext = re.sub(
-            r"（`zh-HANS`，已收录 \d+ 个(?:纯外文|外文与区域)资产包、\d+ 余条译文）",
-            f"（`zh-HANS`，已收录 {pack_count} 个外文与区域资产包、{approx_entries} 余条译文）",
+            r"（`zh-HANS`，已收录 \d+ 个(?:纯外文|外文与区域)?(?:资产包|模组与资产包)、\d+ 余条译文）",
+            f"（`zh-HANS`，已收录 {pack_count} 个外文模组与资产包、{approx_entries} 余条译文）",
             rtext,
         )
         readme_path.write_text(rtext, encoding="utf-8", newline="\n")

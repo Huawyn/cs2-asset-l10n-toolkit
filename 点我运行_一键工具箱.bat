@@ -6,16 +6,17 @@ cd /d "%~dp0"
 :MENU
 cls
 echo ========================================================
-echo      《都市：天际线 2》外文资产汉化 一键工具箱
+echo      《都市：天际线 2》外文模组与资产汉化 一键工具箱
 echo ========================================================
 echo   当前目录: %CD%
 echo.
-echo   [1] 提取新下载的外文资产 + 生成待翻译清单 (extract + todo)
+echo   [1] 提取新下载的外文资产 + 生成待翻译清单 (extract Asset + todo)
 echo   [2] 用 DeepSeek 自动批量翻译待翻词条 (translate)
 echo   [3] 质检、合并打包 + 自动生成更新概览 (lint + build + notes)
 echo   [4] 自动写入版本号与更新日志，并推送新版本上线 (PublishNewVersion)
 echo   [5] 仅更新标题/简介/封面/外链，不升版本 (UpdateMetadata)
-echo   [6] 查看当前所有资产包翻译进度 (status)
+echo   [6] 查看当前所有分类翻译进度 (status)
+echo   [7] 按模组编号提取指定功能模组或插件 (extract Mod/Plugin + todo)
 echo   [0] 退出
 echo ========================================================
 set "choice="
@@ -28,6 +29,7 @@ if "%choice%"=="3" goto STEP_BUILD
 if "%choice%"=="4" goto STEP_PUBLISH_NEW
 if "%choice%"=="5" goto STEP_UPDATE_META
 if "%choice%"=="6" goto STEP_STATUS
+if "%choice%"=="7" goto STEP_EXTRACT_CODE
 if "%choice%"=="0" exit /b 0
 echo 输入无效，请重新选择。
 pause
@@ -129,6 +131,29 @@ goto MENU
 :STEP_STATUS
 echo.
 python cs2l10n.py status
+echo.
+pause
+goto MENU
+
+:STEP_EXTRACT_CODE
+echo.
+set "cat="
+set /p cat=请输入分类（1=Mod 功能模组，2=Plugin 插件，直接回车默认 Mod）: 
+set "cat=%cat: =%"
+if "%cat%"=="2" (set "catname=Plugin") else (set "catname=Mod")
+set "mid="
+set /p mid=请输入模组数字编号（如 Info Loom 为 91433，多个用空格隔开）: 
+if "%mid%"=="" (
+    echo 未输入模组编号，已取消。
+    pause
+    goto MENU
+)
+echo.
+echo === [1/2] 正在提取 %catname% 词条（编号: %mid%）... ===
+python cs2l10n.py extract --category %catname% --mod-ids %mid%
+echo.
+echo === [2/2] 正在更新待翻译清单... ===
+python cs2l10n.py todo
 echo.
 pause
 goto MENU

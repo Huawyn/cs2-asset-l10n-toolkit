@@ -16,8 +16,8 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from scripts.common import (
-    get_locale_asset_dir,
-    list_source_files,
+    get_locale_category_dir,
+    list_source_entries,
     list_target_locales,
     load_config,
     load_manifest,
@@ -27,6 +27,12 @@ from scripts.common import (
     write_json,
 )
 
+CATEGORY_LABELS = {
+    "Asset": "资产",
+    "Mod": "功能模组",
+    "Plugin": "插件",
+}
+
 
 def _format_entry(
     key: str,
@@ -35,8 +41,9 @@ def _format_entry(
     en_dict: Dict[str, str],
     mode: str,
     locale: str,
+    category: str = "Asset",
 ) -> str:
-    if mode == "normal" or not en_val:
+    if mode == "normal" or not en_val or category != "Asset":
         return tr_val
 
     if mode == "bilingual-name" and key.startswith("Assets.NAME["):
@@ -77,7 +84,7 @@ def run_build(
         or (project_root / "mod")
     )
 
-    src_files = list_source_files(cfg)
+    src_entries = list_source_entries(cfg)
     locales = [locale_override] if locale_override else list_target_locales(cfg)
     if not locales:
         locales = [default_locale]
@@ -89,23 +96,23 @@ def run_build(
         if isinstance(meta, dict)
     }
 
-    en_cache = {sf.name: read_json(sf) for sf in src_files}
+    en_cache = {(cat, sf.name): read_json(sf) for cat, sf in src_entries}
     locale_outputs: Dict[str, Dict[str, Any]] = {}
     primary_rows: List[Dict[str, Any]] = []
     primary_total_keys = 0
     primary_total_translated = 0
 
     for locale in locales:
-        target_dir = get_locale_asset_dir(cfg, locale)
         merged: Dict[str, str] = {}
         conflicts: List[str] = []
         rows: List[Dict[str, Any]] = []
         total_keys = 0
         total_translated = 0
 
-        for sf in src_files:
+        for cat, sf in src_entries:
             fname = sf.name
-            en_data = en_cache[fname]
+            en_data = en_cache[(cat, fname)]
+            target_dir = get_locale_category_dir(cfg, locale, cat)
             tr_path = target_dir / fname
             tr_data: Dict[str, str] = read_json(tr_path) if tr_path.exists() else {}
 
@@ -115,9 +122,11 @@ def run_build(
                 if not isinstance(tr_val, str) or not tr_val.strip():
                     continue
                 pack_translated += 1
-                formatted = _format_entry(k, tr_val.strip(), en_val, en_data, mode, locale)
+                formatted = _format_entry(
+                    k, tr_val.strip(), en_val, en_data, mode, locale, category=cat
+                )
                 if k in merged and merged[k] != formatted:
-                    conflicts.append(f"{k} (来自 {fname})")
+                    conflicts.append(f"{k} (来自 {cat}/{fname})")
                 merged[k] = formatted
 
             total_keys += len(en_data)
@@ -126,6 +135,7 @@ def run_build(
             raw_mod_id = meta.get("mod_id") or fname.split("_", 1)[0].lstrip("0") or "0"
             rows.append(
                 {
+                    "category": cat,
                     "mod_id": raw_mod_id,
                     "file": fname,
                     "name": meta.get("name") or sf.stem,
@@ -163,28 +173,36 @@ def run_build(
     lang_summary_parts = [
         f"`{loc}` ({info['entry_count']} 条)" for loc, info in locale_outputs.items()
     ]
+    cat_counts: Dict[str, int] = {}
+    for r in primary_rows:
+        cat_counts[r["category"]] = cat_counts.get(r["category"], 0) + 1
+    cat_summary = " / ".join(
+        f"{CATEGORY_LABELS.get(c, c)} {n} 个" for c, n in cat_counts.items()
+    )
     md_lines = [
-        "# 已覆盖外文资产模组本地化清单",
+        "# 已覆盖外文模组与资产本地化清单",
         "",
         f"- 更新时间：`{now_iso()}`",
         f"- 构建模式：`{mode}`",
         f"- 已支持语种：{', '.join(lang_summary_parts)}",
-        f"- 总覆盖模组数：**{len(primary_rows)}** 个",
+        f"- 总覆盖模组数：**{len(primary_rows)}** 个（{cat_summary}）",
         f"- 主语种（`{default_locale}`）词条进度：**{primary_total_translated} / {primary_total_keys}** ({overall_pct:.1f}%)",
         "",
-        "| Mod ID | 模组名称 | 词典文件 | 版本 | 已翻/总计 | 完成度 |",
-        "| :--- | :--- | :--- | :---: | :---: | :---: |",
+        "| 分类 | Mod ID | 模组名称 | 词典文件 | 版本 | 已翻/总计 | 完成度 |",
+        "| :---: | :--- | :--- | :--- | :---: | :---: | :---: |",
     ]
     for row in primary_rows:
         mod_id = str(row["mod_id"])
+        cat = row["category"]
+        cat_label = CATEGORY_LABELS.get(cat, cat)
         id_cell = (
             f"[{mod_id}](https://mods.paradoxplaza.com/mods/{mod_id}/Windows)"
             if mod_id.isdigit() and mod_id != "0"
             else mod_id
         )
-        file_link = f"[`{row['file']}`](./Localization/{default_locale}/Asset/{row['file']})"
+        file_link = f"[`{row['file']}`](./Localization/{default_locale}/{cat}/{row['file']})"
         md_lines.append(
-            f"| {id_cell} | {row['name']} | {file_link} | v{row['version']} | "
+            f"| {cat_label} | {id_cell} | {row['name']} | {file_link} | v{row['version']} | "
             f"{row['translated']}/{row['total']} | {row['pct']:.1f}% |"
         )
 

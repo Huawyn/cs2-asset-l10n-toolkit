@@ -93,6 +93,13 @@ def load_config(config_path: Optional[Path] = None) -> Dict[str, Any]:
 
     localization_dir = expand_path(data.get("localization_dir", "Localization"), base_dir)
     category_dir = str(data.get("category_dir", "Asset"))
+    raw_categories = data.get("categories")
+    if isinstance(raw_categories, list) and raw_categories:
+        categories = [str(c).strip() for c in raw_categories if str(c).strip()]
+    else:
+        categories = [category_dir]
+    if category_dir not in categories:
+        categories.insert(0, category_dir)
     snapshots_dir = expand_path(data.get("snapshots_dir", "work/snapshots"), base_dir)
 
     data["_paths"] = {
@@ -102,6 +109,7 @@ def load_config(config_path: Optional[Path] = None) -> Dict[str, Any]:
         "local_mod_output_dir": local_mod_output,
         "localization_dir": localization_dir,
         "category_dir": category_dir,
+        "categories": categories,
         "snapshots_dir": snapshots_dir,
         "manifest_path": expand_path(data.get("manifest_path", "manifest.json"), base_dir),
         "glossary_path": expand_path(data.get("glossary_path", "glossary.json"), base_dir),
@@ -194,29 +202,57 @@ def save_manifest(manifest_path: Path, manifest: Dict[str, Any]) -> None:
     write_json(manifest_path, manifest, sort_keys=True)
 
 
+def get_categories(cfg: Dict[str, Any]) -> List[str]:
+    return list(cfg["_paths"].get("categories") or [cfg["_paths"]["category_dir"]])
+
+
+def get_locale_category_dir(cfg: Dict[str, Any], locale: str, category: str) -> Path:
+    return cfg["_paths"]["localization_dir"] / locale / category
+
+
 def get_locale_asset_dir(cfg: Dict[str, Any], locale: str) -> Path:
     paths = cfg["_paths"]
     return paths["localization_dir"] / locale / paths["category_dir"]
 
 
-def get_snapshot_path(cfg: Dict[str, Any], locale: str, filename: str) -> Path:
-    return cfg["_paths"]["snapshots_dir"] / locale / filename
+def get_snapshot_path(
+    cfg: Dict[str, Any], locale: str, filename: str, category: str = "Asset"
+) -> Path:
+    base = cfg["_paths"]["snapshots_dir"] / locale
+    if category == cfg["_paths"]["category_dir"]:
+        return base / filename
+    return base / category / filename
+
+
+def list_source_entries(
+    cfg: Dict[str, Any],
+    source_locale: str = "en-US",
+    categories: Optional[Iterable[str]] = None,
+) -> List[Tuple[str, Path]]:
+    cats = list(categories) if categories is not None else get_categories(cfg)
+    entries: List[Tuple[str, Path]] = []
+    for cat in cats:
+        src_dir = get_locale_category_dir(cfg, source_locale, cat)
+        if not src_dir.exists():
+            continue
+        for p in sorted(src_dir.iterdir()):
+            if p.is_file() and p.suffix.lower() == ".json":
+                entries.append((cat, p))
+    return entries
 
 
 def list_source_files(cfg: Dict[str, Any], source_locale: str = "en-US") -> List[Path]:
-    src_dir = get_locale_asset_dir(cfg, source_locale)
-    if not src_dir.exists():
-        return []
-    return sorted(p for p in src_dir.iterdir() if p.is_file() and p.suffix.lower() == ".json")
+    return [p for _cat, p in list_source_entries(cfg, source_locale=source_locale)]
 
 
 def list_target_locales(cfg: Dict[str, Any], source_locale: str = "en-US") -> List[str]:
     loc_dir: Path = cfg["_paths"]["localization_dir"]
-    cat_dir: str = cfg["_paths"]["category_dir"]
+    cats = get_categories(cfg)
     if not loc_dir.exists():
         return []
     locales = []
     for entry in sorted(loc_dir.iterdir()):
-        if entry.is_dir() and entry.name != source_locale and (entry / cat_dir).is_dir():
-            locales.append(entry.name)
+        if entry.is_dir() and entry.name != source_locale:
+            if any((entry / c).is_dir() for c in cats):
+                locales.append(entry.name)
     return locales

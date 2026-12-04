@@ -4,6 +4,11 @@
   "local_mod_output_dir": "mod",
   "localization_dir": "Localization",
   "category_dir": "Asset",
+  "categories": [
+    "Asset",
+    "Mod",
+    "Plugin"
+  ],
   "snapshots_dir": "work/snapshots",
   "manifest_path": "manifest.json",
   "glossary_path": "glossary.json",
