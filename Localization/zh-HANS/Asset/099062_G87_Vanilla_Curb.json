@@ -1,12 +1,12 @@
 {
-  "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Round Decal]": "原版路缘石转角贴花，圆角样式，与 **Vanilla Curb** 搭配使用",
-  "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Square Decal]": "原版路缘石转角贴花，直角样式，与 **Vanilla Curb** 搭配使用",
+  "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Round Decal]": "原版路缘石转角贴花，圆角样式，与**原版路缘石**搭配使用",
+  "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Square Decal]": "原版路缘石转角贴花，直角样式，与**原版路缘石**搭配使用",
   "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb Decal]": "原版路缘石贴花，用于高架路段。将显示在表面和地面贴花之上。",
   "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb NetLane]": "原版路缘石网络车道，用于地面。将绘制在表面和地面贴花之上。\n不适用于高架路段。",
   "Assets.DESCRIPTION[G87 Vanilla Curb Misc G87 Vanilla Curb Short Decal]": "原版路缘石贴花的短款版本，用于高架路段。将显示在表面和地面贴花之上。",
-  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Round Decal]": "G87 原版路缘石转角 圆角",
-  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Square Decal]": "G87 原版路缘石转角 直角",
-  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Decal]": "G87 原版路缘石",
-  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb NetLane]": "G87 原版路缘石",
-  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Short Decal]": "G87 原版路缘石 短款"
+  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Round Decal]": "G87原版路缘石转角圆角",
+  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Cornerstone Square Decal]": "G87原版路缘石转角直角",
+  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Decal]": "G87原版路缘石",
+  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb NetLane]": "G87原版路缘石",
+  "Assets.NAME[G87 Vanilla Curb Misc G87 Vanilla Curb Short Decal]": "G87原版路缘石短款"
 }

@@ -4,14 +4,14 @@
 
 * **官方模组订阅页面**：[点击订阅（模组编号：170667）](https://mods.paradoxplaza.com/mods/170667/Windows)
 * **官方论坛讨论与许愿帖**：[前往 Paradox 官方论坛讨论区](https://forum.paradoxplaza.com/forum/threads/mod-asset-packs-multi-language-localization-collection-id-170667.1953150/)
-* **完整已覆盖外文资产清单**：[查看全部 135 个已收录资产包（COVERAGE.md）](./COVERAGE.md)
+* **完整已覆盖外文资产清单**：[查看全部 159 个已收录资产包（COVERAGE.md）](./COVERAGE.md)
 * **所有分语种词典源码目录**：[`Localization/`](./Localization)（按 `语言代码/Asset/模组编号_名称.json` 有序归档）
 
 ---
 
 ## 多语言扩展路线图
 
-* **当前已支持**：简体中文（`zh-HANS`，已收录 135 个纯外文资产包、2270 余条译文）
+* **当前已支持**：简体中文（`zh-HANS`，已收录 159 个外文与区域资产包、2730 余条译文）
 * **下一步计划**：优先扩展支持 **繁体中文（`zh-HANT`）**
 * **长期规划**：逐步扩展覆盖日语、韩语、德语、法语、西班牙语等游戏支持的更多国家与地区语言
 
@@ -49,7 +49,7 @@
 * [`Localization/`](./Localization)：按 `语言代码 / Asset / 模组ID_名称.json` 分级归档的多语言词典目录（如 `Localization/en-US/Asset/`、`Localization/zh-HANS/Asset/`，后续扩展 `zh-HANT/`、`ja-JP/` 等）
 * [`glossary.json`](./glossary.json)：依据《都市：天际线 2》本体官方词典整理的术语对照表
 * [`mod/`](./mod)：基于 I18n EveryWhere 的极简语言包发布工程
-* [`scripts/`](./scripts)：自动化提取、增量比对、批量初翻、质检与合并脚本（使用文档见 [`TOOLKIT_GUIDE.md`](./TOOLKIT_GUIDE.md)）
+* [`scripts/`](./scripts)：自动化提取、增量比对、批量初翻、质检与合并脚本（可直接运行根目录 `点我运行_一键工具箱.bat`）
 
 ## 版权声明
 

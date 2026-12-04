@@ -110,7 +110,9 @@ def load_config(config_path: Optional[Path] = None) -> Dict[str, Any]:
             data.get("baseline_en_path", "work/vanilla_en.json"), base_dir
         ),
         "dump_en_path": expand_path(data.get("dump_en_path", "work/all_en.json"), base_dir),
-        "dist_dir": expand_path(data.get("dist_dir", "dist"), base_dir),
+        "release_notes_path": expand_path(
+            data.get("release_notes_path", "work/RELEASE_NOTES.md"), base_dir
+        ),
     }
     return data
 

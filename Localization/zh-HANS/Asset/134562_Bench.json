@@ -29,16 +29,16 @@
   "Assets.NAME[HorsemanFountain]": "骑士喷泉",
   "Assets.NAME[Kiosk]": "售货亭",
   "Assets.NAME[Pool]": "水池",
-  "Assets.NAME[Prop01]": "道具 01",
-  "Assets.NAME[Streetlamp05m]": "路灯 0.5m",
-  "Assets.NAME[Streetlamp1side3m]": "单侧路灯 3m",
-  "Assets.NAME[Streetlamp2sided4m]": "双侧路灯 4m",
-  "Assets.NAME[Streetlamp3m]": "路灯 3m",
+  "Assets.NAME[Prop01]": "道具01",
+  "Assets.NAME[Streetlamp05m]": "路灯0.5m",
+  "Assets.NAME[Streetlamp1side3m]": "单侧路灯3m",
+  "Assets.NAME[Streetlamp2sided4m]": "双侧路灯4m",
+  "Assets.NAME[Streetlamp3m]": "路灯3m",
   "Assets.NAME[Terrain01]": "白色铺路石",
   "Assets.NAME[Terrain02]": "浅灰色铺路石",
   "Assets.NAME[Terrain03]": "深灰色铺路石",
   "Assets.NAME[Terrain04]": "红色铺路石",
   "Assets.NAME[Terrain05]": "黄色铺路石",
   "Assets.NAME[Urn]": "瓮式花盆",
-  "Assets.NAME[Walllamp02m]": "壁灯 0.2m"
+  "Assets.NAME[Walllamp02m]": "壁灯0.2m"
 }

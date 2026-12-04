@@ -1,9 +1,23 @@
 {
   "mods": {
+    "100454": {
+      "file": "100454_China_Pack.json",
+      "key_count": 363,
+      "last_extracted": "2026-12-04T23:40:00+08:00",
+      "mod_id": "100454",
+      "name": "China Pack (官方中国区域包 Find It 建筑补全)",
+      "sources": [
+        "cok",
+        "prefab_untranslated_only"
+      ],
+      "translated_count": 363,
+      "upstream_has_zh": true,
+      "version": "1"
+    },
     "112128": {
       "file": "112128_Street-Lights.json",
       "key_count": 10,
-      "last_extracted": "2026-12-04T21:51:47+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "112128",
       "name": "Street-Lights",
       "sources": [
@@ -17,7 +31,7 @@
     "114483": {
       "file": "114483_Taller_Trees.json",
       "key_count": 15,
-      "last_extracted": "2026-12-04T21:51:47+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "114483",
       "name": "Taller Trees",
       "sources": [
@@ -31,7 +45,7 @@
     "115132": {
       "file": "115132_Fences.json",
       "key_count": 43,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "115132",
       "name": "Fences",
       "sources": [
@@ -45,7 +59,7 @@
     "115233": {
       "file": "115233_Bollards.json",
       "key_count": 6,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "115233",
       "name": "Bollards",
       "sources": [
@@ -73,7 +87,7 @@
     "126709": {
       "file": "126709_G87_Concrete_Surface_01.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "126709",
       "name": "G87 Concrete Surface 01",
       "sources": [
@@ -87,7 +101,7 @@
     "126751": {
       "file": "126751_G87_Vanilla_Asphalt_Surface_UM.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "126751",
       "name": "G87 Vanilla Asphalt Surface UM",
       "sources": [
@@ -101,7 +115,7 @@
     "126838": {
       "file": "126838_Laclassy2.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "126838",
       "name": "Laclassy2_ae658dc520bd0a7219270292e5cefa0d",
       "sources": [
@@ -112,10 +126,24 @@
       "upstream_has_zh": false,
       "version": "13"
     },
+    "127244": {
+      "file": "127244_SECCellTower01.json",
+      "key_count": 2,
+      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "mod_id": "127244",
+      "name": "SECCellTower01_c7c20d1f17d41f20a67211749c53032e",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "127313": {
       "file": "127313_Subway_Underpass_Crossing_Entrance.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "127313",
       "name": "Subway Underpass Crossing Entrance",
       "sources": [
@@ -129,7 +157,7 @@
     "128073": {
       "file": "128073_StairLanding2x1m.json",
       "key_count": 16,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "128073",
       "name": "StairLanding2x1m_405eeb2e02de1dede20043a768713dd5",
       "sources": [
@@ -143,7 +171,7 @@
     "128337": {
       "file": "128337_TheContinent1.json",
       "key_count": 4,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "128337",
       "name": "TheContinent1_f9941405c8a43895f9d71d466ad5682b",
       "sources": [
@@ -154,10 +182,38 @@
       "upstream_has_zh": false,
       "version": "4"
     },
+    "128453": {
+      "file": "128453_PHONEBOOTH.json",
+      "key_count": 2,
+      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "mod_id": "128453",
+      "name": "PHONEBOOTH_6022191726bd446a6287d6e2a51e4c30",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "128615": {
+      "file": "128615_UKPostbox.json",
+      "key_count": 2,
+      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "mod_id": "128615",
+      "name": "UKPostbox_82e995bb1a3679f00ba6a970f7412b3c",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "5"
+    },
     "129958": {
       "file": "129958_guardrailConcrete1m.json",
       "key_count": 54,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "129958",
       "name": "guardrailConcrete1m_8998b4c25222fca81b7f3036bbf1d5b4",
       "sources": [
@@ -168,10 +224,24 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "130320": {
+      "file": "130320_UK_Newsagents.json",
+      "key_count": 6,
+      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "mod_id": "130320",
+      "name": "UK Newsagents",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 6,
+      "upstream_has_zh": false,
+      "version": "8"
+    },
     "130495": {
       "file": "130495_raisedPlanter1x1.json",
       "key_count": 32,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "130495",
       "name": "raisedPlanter1x1_f4a68f19df7d7dab0da774ed3bc954d2",
       "sources": [
@@ -185,7 +255,7 @@
     "130868": {
       "file": "130868_CSKRPilotiVillaABCD.json",
       "key_count": 8,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "130868",
       "name": "CSKRPilotiVillaABCD",
       "sources": [
@@ -199,7 +269,7 @@
     "132517": {
       "file": "132517_csemart.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "132517",
       "name": "csemart_8316e7b11fe52a42850ca96c2af2cc34",
       "sources": [
@@ -213,7 +283,7 @@
     "133209": {
       "file": "133209_Yeouido_XI.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "133209",
       "name": "Yeouido XI_6cc80a99a38b010ad513a0303017ffd5",
       "sources": [
@@ -224,10 +294,24 @@
       "upstream_has_zh": false,
       "version": "3"
     },
+    "133512": {
+      "file": "133512_USPS_Post_Office.json",
+      "key_count": 18,
+      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "mod_id": "133512",
+      "name": "USPS Post Office",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 18,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "133606": {
       "file": "133606_csstarbucksdt.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "133606",
       "name": "csstarbucksdt_8907ae6ccca9450b893145ed3650ff9f",
       "sources": [
@@ -241,7 +325,7 @@
     "134038": {
       "file": "134038_Volchoria_Map_Theme_2K_test.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "134038",
       "name": "Volchoria Map Theme 2K test",
       "sources": [
@@ -252,10 +336,39 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "134186": {
+      "file": "134186_PostBox.json",
+      "key_count": 3,
+      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "mod_id": "134186",
+      "name": "PostBox_0165ee91063c922c894d26389fa0e290",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 3,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "134506": {
+      "file": "134506_GaryPostOffice.json",
+      "key_count": 2,
+      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "mod_id": "134506",
+      "name": "GaryPostOffice_318164e01b20de62b8b4e442a484ee1f",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
     "134530": {
       "file": "134530_cskrstonefencewall2m.json",
       "key_count": 8,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "134530",
       "name": "cskrstonefencewall2m_6d3f5cc723823b229eb90c5835e6cc11",
       "sources": [
@@ -269,7 +382,7 @@
     "134562": {
       "file": "134562_Bench.json",
       "key_count": 42,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "134562",
       "name": "Bench_b91a9359ed01eaae5e19e28924f0fb69",
       "sources": [
@@ -283,7 +396,7 @@
     "134788": {
       "file": "134788_FKI_Head_Office_Building.json",
       "key_count": 12,
-      "last_extracted": "2026-12-04T21:51:48+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "134788",
       "name": "FKI Head Office Building_2d61a91d36a93ce0c8b424b75618d33e",
       "sources": [
@@ -297,7 +410,7 @@
     "135181": {
       "file": "135181_SoFi_Stand_Straight_Stack.json",
       "key_count": 28,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "135181",
       "name": "SoFi Stand Straight Stack_b963873389f42bb3c484e42ac0d2e0fd",
       "sources": [
@@ -312,7 +425,7 @@
     "136089": {
       "file": "136089_Yeouido_Park_Centre.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "136089",
       "name": "Yeouido Park Centre_f49d7f6ec8e920680c67b0aa7f8e1a69",
       "sources": [
@@ -326,7 +439,7 @@
     "136474": {
       "file": "136474_RusOffice.json",
       "key_count": 4,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "136474",
       "name": "RusOffice_027423e95d81e5ab9cbb0a1a735671aa",
       "sources": [
@@ -340,7 +453,7 @@
     "136910": {
       "file": "136910_KR_Apartment.json",
       "key_count": 8,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "136910",
       "name": "KR Apartment_567a9d691548fef82f50ad75dde0209c",
       "sources": [
@@ -354,7 +467,7 @@
     "137550": {
       "file": "137550_GT_Tower.json",
       "key_count": 3,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "137550",
       "name": "GT Tower_ec1d5f22a56b071086603ae327fd8d2e",
       "sources": [
@@ -368,7 +481,7 @@
     "137766": {
       "file": "137766_Panel.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "137766",
       "name": "Panel_270fd4e2379e5ac0720f97cd348da4cf",
       "sources": [
@@ -382,7 +495,7 @@
     "138071": {
       "file": "138071_CSDoanXiApt30.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "138071",
       "name": "CSDoanXiApt30_bf6ae971892c93dc4b6680751cfcb03f",
       "sources": [
@@ -396,7 +509,7 @@
     "138854": {
       "file": "138854_Auto.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:54+08:00",
       "mod_id": "138854",
       "name": "Auto_64a61f6ca70b3bc6ce1b2ec1c3224c40",
       "sources": [
@@ -410,7 +523,7 @@
     "138899": {
       "file": "138899_NA_BasicDetailingPack01.json",
       "key_count": 303,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "138899",
       "name": "NA_BasicDetailingPack01",
       "sources": [
@@ -425,7 +538,7 @@
     "139156": {
       "file": "139156_Panel9.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "139156",
       "name": "Panel9_f2ffb02b54310c0239c6c5d3eb75971c",
       "sources": [
@@ -439,7 +552,7 @@
     "139295": {
       "file": "139295_TheSharpA.json",
       "key_count": 20,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "139295",
       "name": "TheSharpA_31544c928a41be5f1cda028e11e08069",
       "sources": [
@@ -453,7 +566,7 @@
     "139319": {
       "file": "139319_a1101_logo.json",
       "key_count": 70,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "139319",
       "name": "a1101 logo_488a263528a19937c1efe422f7fd1473",
       "sources": [
@@ -467,7 +580,7 @@
     "139696": {
       "file": "139696_ResidentialPanel111Gray.json",
       "key_count": 6,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "139696",
       "name": "ResidentialPanel111Gray_0690eb958ea9f49e974720f23935f6d8",
       "sources": [
@@ -481,7 +594,7 @@
     "140031": {
       "file": "140031_Residential447Nine.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "140031",
       "name": "Residential447Nine_4a1b3fe594d4aba8b4bc0db47d0579c9",
       "sources": [
@@ -495,7 +608,7 @@
     "140142": {
       "file": "140142_Lenin_Statue_Prop.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "140142",
       "name": "Lenin Statue Prop_2008ad7ef230606e3b4a44196e895c37",
       "sources": [
@@ -509,7 +622,7 @@
     "140571": {
       "file": "140571_EurasiaTowers1.json",
       "key_count": 4,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "140571",
       "name": "EurasiaTowers1_dd12195c7d64666a5fe8ac502f32af28",
       "sources": [
@@ -523,7 +636,7 @@
     "140599": {
       "file": "140599_RoadPolice3.json",
       "key_count": 3,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "140599",
       "name": "RoadPolice3_cda7dec7139024a38d9505f9d0f8cc81",
       "sources": [
@@ -537,7 +650,7 @@
     "141043": {
       "file": "141043_CS_Starfield.json",
       "key_count": 5,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "141043",
       "name": "CS Starfield",
       "sources": [
@@ -551,7 +664,7 @@
     "141079": {
       "file": "141079_CommercialUniversam.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "141079",
       "name": "CommercialUniversam_8320c782b9bd30ba355d6538232cfa7f",
       "sources": [
@@ -565,7 +678,7 @@
     "141118": {
       "file": "141118_curbLargeCircle.json",
       "key_count": 32,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "141118",
       "name": "curbLargeCircle_916fcde4cc67563bcb7b6b94c591d52c",
       "sources": [
@@ -579,7 +692,7 @@
     "141427": {
       "file": "141427_UndergroundParking.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "141427",
       "name": "UndergroundParking_3cfa3deaa8f7503f5243483eda2da865",
       "sources": [
@@ -593,7 +706,7 @@
     "142195": {
       "file": "142195_ZealandStudios.json",
       "key_count": 4,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "142195",
       "name": "ZealandStudios_e444dab8d568fac6743c87f29e86e753",
       "sources": [
@@ -607,7 +720,7 @@
     "142253": {
       "file": "142253_EcoCity_Xi_A.json",
       "key_count": 48,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "142253",
       "name": "EcoCity Xi A_994bf0bf4a7f04524df40b4bdba9a172",
       "sources": [
@@ -621,7 +734,7 @@
     "142259": {
       "file": "142259_CSKRCurvedStreamParkFloor32m.json",
       "key_count": 10,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "142259",
       "name": "CSKRCurvedStreamParkFloor32m_0b3983ce9148893e31382455f49e3d53",
       "sources": [
@@ -635,7 +748,7 @@
     "143883": {
       "file": "143883_School_2C-02-08.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "143883",
       "name": "School 2C-02-08_475226c3634f43fce74473a4c7fa63b0",
       "sources": [
@@ -646,10 +759,38 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "144243": {
+      "file": "144243_TelecomTower01_(copy).json",
+      "key_count": 1,
+      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "mod_id": "144243",
+      "name": "TelecomTower01 (copy)",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "144338": {
+      "file": "144338_CanadaPostMailbox.json",
+      "key_count": 2,
+      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "mod_id": "144338",
+      "name": "CanadaPostMailbox",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "144643": {
       "file": "144643_ResidentialRentPlanterThree.json",
       "key_count": 6,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "144643",
       "name": "ResidentialRentPlanterThree_3a7c3d4e48bb539d3a32fb719c16419b",
       "sources": [
@@ -660,10 +801,24 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "145412": {
+      "file": "145412_wpsfix.json",
+      "key_count": 1,
+      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "mod_id": "145412",
+      "name": "wpsfix_8f7bbda63f5bfcbd07ed8bd1d8e81878",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "145679": {
       "file": "145679_ResidentialRentPlanterFive.json",
       "key_count": 6,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "145679",
       "name": "ResidentialRentPlanterFive_d7096b66810f34522fb1d62e1937ad02",
       "sources": [
@@ -677,7 +832,7 @@
     "146159": {
       "file": "146159_IFS.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "146159",
       "name": "IFS_fe2f74cc985fa62abb44dabd6636798e",
       "sources": [
@@ -691,7 +846,7 @@
     "146450": {
       "file": "146450_EcoCity_Xi_A_101.json",
       "key_count": 32,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "146450",
       "name": "EcoCity Xi A 101_c4cf7baabf187c51586902281c88094c",
       "sources": [
@@ -705,7 +860,7 @@
     "146530": {
       "file": "146530_JPfence01.json",
       "key_count": 6,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "146530",
       "name": "JPfence01_e96b3d7c26880ba6ed71d9a39840c0de",
       "sources": [
@@ -719,7 +874,7 @@
     "146849": {
       "file": "146849_Park1.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "146849",
       "name": "Park1_3f8cb0d83584e0372f1f4741f595e068",
       "sources": [
@@ -733,7 +888,7 @@
     "147164": {
       "file": "147164_BreusovHouse.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "147164",
       "name": "BreusovHouse_4c1300c9c738fc970c1739302a03759f",
       "sources": [
@@ -747,7 +902,7 @@
     "147821": {
       "file": "147821_booyoungB.json",
       "key_count": 14,
-      "last_extracted": "2026-12-04T21:51:49+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "147821",
       "name": "booyoungB_a4f148f3527f6d4cab91ca5fd1648d9f",
       "sources": [
@@ -758,10 +913,24 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "148239": {
+      "file": "148239_Sunbury_Post_Office.json",
+      "key_count": 2,
+      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "mod_id": "148239",
+      "name": "Sunbury Post Office_069e01cc757e038a78cfd6fde7d4a894",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "149013": {
       "file": "149013_CSKRIParkingPARCSSet.json",
       "key_count": 16,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "149013",
       "name": "CSKRIParkingPARCSSet",
       "sources": [
@@ -775,7 +944,7 @@
     "149016": {
       "file": "149016_CSKRFireStation.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "149016",
       "name": "CSKRFireStation_e59b9d22b0856ee789e7f7100db8ede4",
       "sources": [
@@ -789,7 +958,7 @@
     "149385": {
       "file": "149385_JPFence.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "149385",
       "name": "JPFence_6f268c3c7ce3887fed38563654cdc4b5",
       "sources": [
@@ -803,7 +972,7 @@
     "149558": {
       "file": "149558_CSKRParkingLotTiny2c.json",
       "key_count": 10,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "149558",
       "name": "CSKRParkingLotTiny2c",
       "sources": [
@@ -817,7 +986,7 @@
     "150122": {
       "file": "150122_KKICv0433.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "150122",
       "name": "KKICv0433_a241a0b405771e009a9e5320a1eac407",
       "sources": [
@@ -831,7 +1000,7 @@
     "150406": {
       "file": "150406_Fence1.json",
       "key_count": 4,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "150406",
       "name": "Fence1_3722acfcfb6d4bcd5a3311a3fe1a4f2a",
       "sources": [
@@ -845,7 +1014,7 @@
     "150833": {
       "file": "150833_CS2Import.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "150833",
       "name": "CS2Import_918d833a0397184b434db4e407fef3a1",
       "sources": [
@@ -859,7 +1028,7 @@
     "150862": {
       "file": "150862_DCHPFV0102.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "150862",
       "name": "DCHPFV0102_5c873c2ae70d7987fad99efd685315f8",
       "sources": [
@@ -873,7 +1042,7 @@
     "151010": {
       "file": "151010_SCBBV02.json",
       "key_count": 4,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "151010",
       "name": "SCBBV02_685122165565b2e049ff1b615b1607e2",
       "sources": [
@@ -887,7 +1056,7 @@
     "151145": {
       "file": "151145_JJBCKV06.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "151145",
       "name": "JJBCKV06_65877485778870e2283027be075fb2e9",
       "sources": [
@@ -901,7 +1070,7 @@
     "151533": {
       "file": "151533_BWHFMCV04.json",
       "key_count": 13,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "151533",
       "name": "BWHFMCV04_576dcc2585b8403379d5b42ef241fe2f",
       "sources": [
@@ -915,7 +1084,7 @@
     "151756": {
       "file": "151756_DaelimA.json",
       "key_count": 46,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "151756",
       "name": "DaelimA_bfd7d8a3ada40ed7fb30410c26fd53d9",
       "sources": [
@@ -929,7 +1098,7 @@
     "151824": {
       "file": "151824_FitBeeBicycleAssemblyPlantV006.json",
       "key_count": 8,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "151824",
       "name": "FitBeeBicycleAssemblyPlantV006_f6ea5d964a5194256a34cdcc2bdcf4dd",
       "sources": [
@@ -943,7 +1112,7 @@
     "152143": {
       "file": "152143_CPMCV04.json",
       "key_count": 7,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "152143",
       "name": "CPMCV04_2639f3433e38b4883f2f30a917629cac",
       "sources": [
@@ -957,7 +1126,7 @@
     "152402": {
       "file": "152402_CSKRSemiconductorFab.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "152402",
       "name": "CSKRSemiconductorFab_0399c92e1344d06263db55af892afe47",
       "sources": [
@@ -971,7 +1140,7 @@
     "152557": {
       "file": "152557_NoNameStandardHeadquartersV014.json",
       "key_count": 4,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "152557",
       "name": "NoNameStandardHeadquartersV014_2479aa6b3426cb639a7fb8b5a6ff8d83",
       "sources": [
@@ -985,7 +1154,7 @@
     "152635": {
       "file": "152635_MidoRiHeadquartersOfficeV02.json",
       "key_count": 15,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "152635",
       "name": "MidoRiHeadquartersOfficeV02_b436b1720caa3e943777768ae823c7b2",
       "sources": [
@@ -999,7 +1168,7 @@
     "152661": {
       "file": "152661_CSKRNHGasStation.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "152661",
       "name": "CSKRNHGasStation_4467993a5a634a0a555203210ebe65f6",
       "sources": [
@@ -1013,7 +1182,7 @@
     "152667": {
       "file": "152667_CSKRRuralOverpassNoEV.json",
       "key_count": 5,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "152667",
       "name": "CSKRRuralOverpassNoEV_17cb32c82d062cb712e71ba08d24b96a",
       "sources": [
@@ -1027,7 +1196,7 @@
     "152732": {
       "file": "152732_IndustrialPlantKitDistillationBlockBV02.json",
       "key_count": 25,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "152732",
       "name": "IndustrialPlantKitDistillationBlockBV02_f23133143be47a6abf257709fdf1e17d",
       "sources": [
@@ -1041,7 +1210,7 @@
     "152787": {
       "file": "152787_ReHuAMWaferManufacturing.json",
       "key_count": 17,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "152787",
       "name": "ReHuAMWaferManufacturing_0031fad69387f68645e3ca3a153ae2ab",
       "sources": [
@@ -1055,7 +1224,7 @@
     "153148": {
       "file": "153148_HiSUIRoboticsMainAssemblyHallV02.json",
       "key_count": 12,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "153148",
       "name": "HiSUIRoboticsMainAssemblyHallV02_8783c6cd34bf052f55d61dd13b22f76a",
       "sources": [
@@ -1069,7 +1238,7 @@
     "153632": {
       "file": "153632_HyojaJugongA.json",
       "key_count": 30,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "153632",
       "name": "HyojaJugongA_e02daeb9fe83596884fff7d6b25dd825",
       "sources": [
@@ -1083,7 +1252,7 @@
     "153644": {
       "file": "153644_MixedRentBrickTwo.json",
       "key_count": 6,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "153644",
       "name": "MixedRentBrickTwo_9a50853709e2894bea93090b4fd0a1ef",
       "sources": [
@@ -1094,10 +1263,24 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "153826": {
+      "file": "153826_Torre_de_TV_Digital_de_Brasília.json",
+      "key_count": 1,
+      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "mod_id": "153826",
+      "name": "Torre de TV Digital de Brasília",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
     "154597": {
       "file": "154597_ResidentialBrick1447С2.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:50+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "154597",
       "name": "ResidentialBrick1447С2_9617fb2eed6f45a6d244cac889d47c27",
       "sources": [
@@ -1111,7 +1294,7 @@
     "154836": {
       "file": "154836_PPF013IntegratedRollingDispatchComplexV002.json",
       "key_count": 14,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "154836",
       "name": "PPF013IntegratedRollingDispatchComplexV002_0ed7ccaafdcc0a594a62549500a62e32",
       "sources": [
@@ -1125,7 +1308,7 @@
     "154930": {
       "file": "154930_A359CLCF.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "154930",
       "name": "A359CLCF_e8c70419a5ba8b1837b558aacf7ce1ba",
       "sources": [
@@ -1139,7 +1322,7 @@
     "155214": {
       "file": "155214_NayoraMainManufacturingBuildingV09.json",
       "key_count": 15,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "155214",
       "name": "NayoraMainManufacturingBuildingV09_c2275d3cf7f14458890c42ee4255d463",
       "sources": [
@@ -1153,7 +1336,7 @@
     "155441": {
       "file": "155441_ResidentialRenovated1447С2.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "155441",
       "name": "ResidentialRenovated1447С2_fae9430e46763086dbffc947218fa7c9",
       "sources": [
@@ -1167,7 +1350,7 @@
     "155785": {
       "file": "155785_CSKRStreetCCTV.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "155785",
       "name": "CSKRStreetCCTV_dff2c35ae12311c016b3f8d25b35ef0f",
       "sources": [
@@ -1181,7 +1364,7 @@
     "155864": {
       "file": "155864_CSKRTrafficMirror.json",
       "key_count": 4,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "155864",
       "name": "CSKRTrafficMirror_e44bdce32b40218fcd666f776dd21bf6",
       "sources": [
@@ -1195,7 +1378,7 @@
     "155867": {
       "file": "155867_ResidentialHighxzs9.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "155867",
       "name": "ResidentialHighxzs9_6da270cba292a50322c574795061a9ae",
       "sources": [
@@ -1209,7 +1392,7 @@
     "155982": {
       "file": "155982_hotelcn5.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "155982",
       "name": "hotelcn5_2a226410b2f038da6b2a86eb39011dbc",
       "sources": [
@@ -1223,7 +1406,7 @@
     "156252": {
       "file": "156252_CITYGAL2TechFlexBlockBV005.json",
       "key_count": 12,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "156252",
       "name": "CITYGAL2TechFlexBlockBV005_7305453a3ed38f95e37349e0b56d2a7a",
       "sources": [
@@ -1237,7 +1420,7 @@
     "156262": {
       "file": "156262_ACRO_river_view_101.json",
       "key_count": 13,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "156262",
       "name": "ACRO river view 101_207ac78070335ece12eade64ac52fac9",
       "sources": [
@@ -1251,7 +1434,7 @@
     "156408": {
       "file": "156408_LOTTEMart_CommercialHigh.json",
       "key_count": 6,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "156408",
       "name": "LOTTEMart CommercialHigh_0df8f31cde627d14abd7c4bc0232783d",
       "sources": [
@@ -1265,9 +1448,23 @@
     "156427": {
       "file": "156427_Playground1.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "156427",
       "name": "Playground1_4baa78f25d6aea4d60feaa2d1d9f62b9",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "156672": {
+      "file": "156672_Canada_Post_Rural.json",
+      "key_count": 2,
+      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "mod_id": "156672",
+      "name": "Canada Post Rural",
       "sources": [
         "cok",
         "loc"
@@ -1279,7 +1476,7 @@
     "157210": {
       "file": "157210_MRM005VardhikaProcessHallLongV004.json",
       "key_count": 24,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "157210",
       "name": "MRM005VardhikaProcessHallLongV004_1aa71c9f21138384aad726fac9f2124d",
       "sources": [
@@ -1290,10 +1487,39 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "158084": {
+      "file": "158084_JP_Rspo11.json",
+      "key_count": 3,
+      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "mod_id": "158084",
+      "name": "JP_Rspo11_8ef317982c5d95239c63df8460e23ce2",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 3,
+      "upstream_has_zh": false,
+      "version": "11"
+    },
+    "158102": {
+      "file": "158102_W7ServiceRowPack.json",
+      "key_count": 30,
+      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "mod_id": "158102",
+      "name": "W7ServiceRowPack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 30,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "158570": {
       "file": "158570_CSKRMotorwayMedianFenceNetFence.json",
       "key_count": 3,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "158570",
       "name": "CSKRMotorwayMedianFenceNetFence_f193ac4f98eb5356aacc2e249e0184ef",
       "sources": [
@@ -1307,7 +1533,7 @@
     "159269": {
       "file": "159269_SeptemberCorner.json",
       "key_count": 4,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "159269",
       "name": "SeptemberCorner_a6a28acbf55766ff29431950238aeab7",
       "sources": [
@@ -1321,9 +1547,23 @@
     "159277": {
       "file": "159277_September.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:55+08:00",
       "mod_id": "159277",
       "name": "September_da698e5be96e62d3c6774b44d96b957d",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "159702": {
+      "file": "159702_UKPhoneBoxV2.json",
+      "key_count": 2,
+      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "mod_id": "159702",
+      "name": "UKPhoneBoxV2_341b47d68264f40092daa4242e1f2a69",
       "sources": [
         "cok",
         "loc"
@@ -1335,7 +1575,7 @@
     "160641": {
       "file": "160641_LineHigh.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "160641",
       "name": "LineHigh_4f506ed6bc38b44b2af404100ffbce54",
       "sources": [
@@ -1349,7 +1589,7 @@
     "160645": {
       "file": "160645_Line.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "160645",
       "name": "Line_c9e5b61783657e20093e8b4dd7e54119",
       "sources": [
@@ -1360,10 +1600,24 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "161512": {
+      "file": "161512_trist1322-nhobartpostoffice.json",
+      "key_count": 5,
+      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "mod_id": "161512",
+      "name": "trist1322-nhobartpostoffice_107455db54aa35a2fbb73fb7b3a30545",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 5,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "161786": {
       "file": "161786_Apt3C01B01V008.json",
       "key_count": 24,
-      "last_extracted": "2026-12-04T21:51:51+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "161786",
       "name": "Apt3C01B01V008_6bb06a2c8412a5fb4e63db65b2fff999",
       "sources": [
@@ -1377,7 +1631,7 @@
     "162324": {
       "file": "162324_ResidentialRenovatedTen.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "162324",
       "name": "ResidentialRenovatedTen_22e1c90c93c9ab5df4d2958b32fb8642",
       "sources": [
@@ -1391,7 +1645,7 @@
     "162335": {
       "file": "162335_School_214-2-22.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "162335",
       "name": "School 214-2-22_ed81369ca86090c816fec3b39980bb03",
       "sources": [
@@ -1405,7 +1659,7 @@
     "162965": {
       "file": "162965_KR_CommercialHigh01.json",
       "key_count": 12,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "162965",
       "name": "KR CommercialHigh01_74a4d89eb1cdec02209dd36e54b28688",
       "sources": [
@@ -1419,7 +1673,7 @@
     "163170": {
       "file": "163170_SovietMemorialPark1.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "163170",
       "name": "SovietMemorialPark1_4866821576252c31d23f62fd0edbe600",
       "sources": [
@@ -1433,7 +1687,7 @@
     "164525": {
       "file": "164525_FKI_Head_Office_Building.json",
       "key_count": 11,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "164525",
       "name": "FKI Head Office Building_2d61a91d36a93ce0c8b424b75618d33e",
       "sources": [
@@ -1447,7 +1701,7 @@
     "165049": {
       "file": "165049_APInvisibleRoadPack-0.1.3.json",
       "key_count": 30,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "165049",
       "name": "APInvisibleRoadPack-0.1.3",
       "sources": [
@@ -1462,7 +1716,7 @@
     "165424": {
       "file": "165424_SovietElevatedMetro.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "165424",
       "name": "SovietElevatedMetro_cdced0a5ccc9a07f7adfa248b095cfea",
       "sources": [
@@ -1476,7 +1730,7 @@
     "165820": {
       "file": "165820_PalletJack01.json",
       "key_count": 36,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "165820",
       "name": "PalletJack01_ed0482eecfefc9147764d3d7622cf681",
       "sources": [
@@ -1490,7 +1744,7 @@
     "166187": {
       "file": "166187_Apgujeong_Hyundai_Apt.json",
       "key_count": 7,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "166187",
       "name": "Apgujeong Hyundai Apt_e407c792c2cc094e2b299f2c7721d3bb",
       "sources": [
@@ -1504,7 +1758,7 @@
     "166488": {
       "file": "166488_zhyGlazedCraneGraphite.json",
       "key_count": 15,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "166488",
       "name": "zhyGlazedCraneGraphite_f7f77c1da5cfe570239acaa8922507ef",
       "sources": [
@@ -1518,7 +1772,7 @@
     "166996": {
       "file": "166996_NA_DuluthCentralHighSchool.json",
       "key_count": 4,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "166996",
       "name": "NA_DuluthCentralHighSchool_e4d84303ecf3a2880fdcf10b0f2b675a",
       "sources": [
@@ -1532,7 +1786,7 @@
     "167206": {
       "file": "167206_LiangpingPeoplesHospitalV11.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "167206",
       "name": "LiangpingPeoplesHospitalV11_4bb9d16c935650f380228e6903e93dbe",
       "sources": [
@@ -1546,7 +1800,7 @@
     "167252": {
       "file": "167252_ResidentialBrick1447C1.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:52+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "167252",
       "name": "ResidentialBrick1447C1_4079b2ae0d4532a043301467bb101ba6",
       "sources": [
@@ -1560,7 +1814,7 @@
     "167716": {
       "file": "167716_corsa24EU01VGSH.json",
       "key_count": 4,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "167716",
       "name": "corsa24EU01VGSH",
       "sources": [
@@ -1571,10 +1825,38 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "167941": {
+      "file": "167941_DHLLogistikzentrum.json",
+      "key_count": 1,
+      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "mod_id": "167941",
+      "name": "DHLLogistikzentrum_8765fb261c04dd78881ff3417a14a2b0",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
+    "168016": {
+      "file": "168016_MarocTelecomHQ_10x10.json",
+      "key_count": 2,
+      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "mod_id": "168016",
+      "name": "MarocTelecomHQ_10x10_9a4823425a86995f774683f32ba8e94a",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "168063": {
       "file": "168063_TGV2N2RameMotrice.json",
       "key_count": 3,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "168063",
       "name": "TGV2N2RameMotrice",
       "sources": [
@@ -1588,7 +1870,7 @@
     "168096": {
       "file": "168096_VotourV5.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "168096",
       "name": "VotourV5_a0734406f7e84d446914c019f8169310",
       "sources": [
@@ -1602,7 +1884,7 @@
     "168167": {
       "file": "168167_Vare_Junior_Highschool.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "168167",
       "name": "Vare Junior Highschool",
       "sources": [
@@ -1613,10 +1895,38 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "168334": {
+      "file": "168334_CNTower.json",
+      "key_count": 2,
+      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "mod_id": "168334",
+      "name": "CNTower_eb13c0149bc350969335fd5e1943d037",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "168385": {
+      "file": "168385_Lattice5G.json",
+      "key_count": 2,
+      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "mod_id": "168385",
+      "name": "Lattice5G_3f4f862152377cdbba4e0fed2062eb93",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "168392": {
       "file": "168392_LiangpingNo1DormitoryV25.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "168392",
       "name": "LiangpingNo1DormitoryV25_4d6a22746803d2ebb1a2ccf06609eefc",
       "sources": [
@@ -1630,7 +1940,7 @@
     "168419": {
       "file": "168419_CST_Citta_Studi_Pack.json",
       "key_count": 56,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "168419",
       "name": "CST Citta Studi Pack",
       "sources": [
@@ -1645,7 +1955,7 @@
     "168902": {
       "file": "168902_DLH100NYKDAIFA.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "168902",
       "name": "DLH100NYKDAIFA_af9e351bca04dae174cb5f10e59b1a78",
       "sources": [
@@ -1659,7 +1969,7 @@
     "169452": {
       "file": "169452_LadaAzimut.json",
       "key_count": 5,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "169452",
       "name": "LadaAzimut_d49cec22f09faeb5ec8f80ed8e2ef995",
       "sources": [
@@ -1673,7 +1983,7 @@
     "169531": {
       "file": "169531_McDonalds.json",
       "key_count": 3,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "169531",
       "name": "McDonalds",
       "sources": [
@@ -1687,7 +1997,7 @@
     "170054": {
       "file": "170054_GLPFictionalLogisticsCenter.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "170054",
       "name": "GLPFictionalLogisticsCenter_a907054b95aa75056ad3dea0dc829b4c",
       "sources": [
@@ -1698,10 +2008,38 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "170258": {
+      "file": "170258_MiamiBeachPostOffice.json",
+      "key_count": 1,
+      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "mod_id": "170258",
+      "name": "MiamiBeachPostOffice_c8b7a94b66cf0d4d70cffbc31ccfd7b5",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "170319": {
+      "file": "170319_RZitaposte-C.json",
+      "key_count": 4,
+      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "mod_id": "170319",
+      "name": "RZitaposte-C_65920674a3d934601ba9dbb64520d8f1",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "170522": {
       "file": "170522_LadaVesta.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "170522",
       "name": "LadaVesta_0e538306de0865f35370b825e01767a5",
       "sources": [
@@ -1715,7 +2053,7 @@
     "170523": {
       "file": "170523_LadaAura.json",
       "key_count": 1,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "170523",
       "name": "LadaAura_8ecd8438e39ae5726bd893b173827738",
       "sources": [
@@ -1729,7 +2067,7 @@
     "170526": {
       "file": "170526_Moskvich3.json",
       "key_count": 2,
-      "last_extracted": "2026-12-04T21:51:53+08:00",
+      "last_extracted": "2026-12-05T00:19:56+08:00",
       "mod_id": "170526",
       "name": "Moskvich3_8d07ee8c383ab1772c78175fdc2dcc80",
       "sources": [
@@ -1743,7 +2081,7 @@
     "81336": {
       "file": "081336_ParkingLotsByDomeAssetPack.json",
       "key_count": 54,
-      "last_extracted": "2026-12-04T21:51:56+08:00",
+      "last_extracted": "2026-12-05T00:19:57+08:00",
       "mod_id": "81336",
       "name": "ParkingLotsByDomeAssetPack",
       "sources": [
@@ -1757,7 +2095,7 @@
     "84644": {
       "file": "084644_SubwayFreedomAssetPack.json",
       "key_count": 9,
-      "last_extracted": "2026-12-04T21:51:57+08:00",
+      "last_extracted": "2026-12-05T00:19:57+08:00",
       "mod_id": "84644",
       "name": "SubwayFreedomAssetPack",
       "sources": [
@@ -1771,7 +2109,7 @@
     "90896": {
       "file": "090896_G87_Piccana_Tarumi_IC_Pack.json",
       "key_count": 72,
-      "last_extracted": "2026-12-04T21:51:57+08:00",
+      "last_extracted": "2026-12-05T00:19:57+08:00",
       "mod_id": "90896",
       "name": "G87 Piccana Tarumi IC Pack",
       "sources": [
@@ -1784,7 +2122,7 @@
     "92245": {
       "file": "092245_BridgeExpansionAssetPack.json",
       "key_count": 172,
-      "last_extracted": "2026-12-04T21:51:57+08:00",
+      "last_extracted": "2026-12-05T00:19:58+08:00",
       "mod_id": "92245",
       "name": "BridgeExpansionAssetPack",
       "sources": [
@@ -1798,7 +2136,7 @@
     "94265": {
       "file": "094265_VibrantFoliageAssetPack.json",
       "key_count": 63,
-      "last_extracted": "2026-12-04T21:51:58+08:00",
+      "last_extracted": "2026-12-05T00:19:58+08:00",
       "mod_id": "94265",
       "name": "VibrantFoliageAssetPack",
       "sources": [
@@ -1812,7 +2150,7 @@
     "97145": {
       "file": "097145_G87_Vanilla_Asphalt.json",
       "key_count": 68,
-      "last_extracted": "2026-12-04T21:51:58+08:00",
+      "last_extracted": "2026-12-05T00:19:58+08:00",
       "mod_id": "97145",
       "name": "G87 Vanilla Asphalt",
       "sources": [
@@ -1825,7 +2163,7 @@
     "97828": {
       "file": "097828_G87_UK_Road_Markings.json",
       "key_count": 204,
-      "last_extracted": "2026-12-04T21:52:00+08:00",
+      "last_extracted": "2026-12-05T00:19:58+08:00",
       "mod_id": "97828",
       "name": "G87 UK Road Markings",
       "sources": [
@@ -1838,7 +2176,7 @@
     "98624": {
       "file": "098624_G87_Road_Markings_SC.json",
       "key_count": 84,
-      "last_extracted": "2026-12-04T21:52:02+08:00",
+      "last_extracted": "2026-12-05T00:19:58+08:00",
       "mod_id": "98624",
       "name": "G87 Road Markings SC",
       "sources": [
@@ -1851,7 +2189,7 @@
     "99062": {
       "file": "099062_G87_Vanilla_Curb.json",
       "key_count": 10,
-      "last_extracted": "2026-12-04T21:52:02+08:00",
+      "last_extracted": "2026-12-05T00:19:58+08:00",
       "mod_id": "99062",
       "name": "G87 Vanilla Curb",
       "sources": [
@@ -1864,7 +2202,7 @@
     "99292": {
       "file": "099292_G87_Vanilla_DG.json",
       "key_count": 24,
-      "last_extracted": "2026-12-04T21:52:04+08:00",
+      "last_extracted": "2026-12-05T00:19:58+08:00",
       "mod_id": "99292",
       "name": "G87 Vanilla DG",
       "sources": [
@@ -1877,7 +2215,7 @@
     "99944": {
       "file": "099944_G87_Vanilla_PVM.json",
       "key_count": 46,
-      "last_extracted": "2026-12-04T21:52:04+08:00",
+      "last_extracted": "2026-12-05T00:19:58+08:00",
       "mod_id": "99944",
       "name": "G87 Vanilla PVM",
       "sources": [
@@ -1888,5 +2226,5 @@
       "version": "4"
     }
   },
-  "updated_at": "2026-12-04T23:22:23+08:00"
+  "updated_at": "2026-12-05T00:22:53+08:00"
 }

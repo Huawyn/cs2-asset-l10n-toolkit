@@ -10,7 +10,7 @@
   "todo_path": "work/todo_translate.json",
   "baseline_en_path": "work/vanilla_en.json",
   "dump_en_path": "work/all_en.json",
-  "dist_dir": "dist",
+  "release_notes_path": "work/RELEASE_NOTES.md",
   "target_locale": "zh-HANS",
   "source_locales": [
     "en-US",

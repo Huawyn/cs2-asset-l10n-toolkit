@@ -1,10 +1,10 @@
 # 已覆盖外文资产模组本地化清单
 
-- 更新时间：`2026-12-04T23:22:23+08:00`
+- 更新时间：`2026-12-05T00:57:57+08:00`
 - 构建模式：`bilingual-desc`
-- 已支持语种：`zh-HANS` (2277 条)
-- 总覆盖模组数：**135** 个
-- 主语种（`zh-HANS`）词条进度：**2332 / 2332** (100.0%)
+- 已支持语种：`zh-HANS` (2736 条)
+- 总覆盖模组数：**159** 个
+- 主语种（`zh-HANS`）词条进度：**2791 / 2791** (100.0%)
 
 | Mod ID | 模组名称 | 词典文件 | 版本 | 已翻/总计 | 完成度 |
 | :--- | :--- | :--- | :---: | :---: | :---: |
@@ -19,6 +19,7 @@
 | [99062](https://mods.paradoxplaza.com/mods/99062/Windows) | G87 Vanilla Curb | [`099062_G87_Vanilla_Curb.json`](./Localization/zh-HANS/Asset/099062_G87_Vanilla_Curb.json) | v2 | 10/10 | 100.0% |
 | [99292](https://mods.paradoxplaza.com/mods/99292/Windows) | G87 Vanilla DG | [`099292_G87_Vanilla_DG.json`](./Localization/zh-HANS/Asset/099292_G87_Vanilla_DG.json) | v1 | 24/24 | 100.0% |
 | [99944](https://mods.paradoxplaza.com/mods/99944/Windows) | G87 Vanilla PVM | [`099944_G87_Vanilla_PVM.json`](./Localization/zh-HANS/Asset/099944_G87_Vanilla_PVM.json) | v4 | 46/46 | 100.0% |
+| [100454](https://mods.paradoxplaza.com/mods/100454/Windows) | China Pack (官方中国区域包 Find It 建筑补全) | [`100454_China_Pack.json`](./Localization/zh-HANS/Asset/100454_China_Pack.json) | v1 | 363/363 | 100.0% |
 | [112128](https://mods.paradoxplaza.com/mods/112128/Windows) | Street-Lights | [`112128_Street-Lights.json`](./Localization/zh-HANS/Asset/112128_Street-Lights.json) | v1 | 10/10 | 100.0% |
 | [114483](https://mods.paradoxplaza.com/mods/114483/Windows) | Taller Trees | [`114483_Taller_Trees.json`](./Localization/zh-HANS/Asset/114483_Taller_Trees.json) | v1 | 15/15 | 100.0% |
 | [115132](https://mods.paradoxplaza.com/mods/115132/Windows) | Fences | [`115132_Fences.json`](./Localization/zh-HANS/Asset/115132_Fences.json) | v1 | 43/43 | 100.0% |
@@ -27,16 +28,23 @@
 | [126709](https://mods.paradoxplaza.com/mods/126709/Windows) | G87 Concrete Surface 01 | [`126709_G87_Concrete_Surface_01.json`](./Localization/zh-HANS/Asset/126709_G87_Concrete_Surface_01.json) | v3 | 2/2 | 100.0% |
 | [126751](https://mods.paradoxplaza.com/mods/126751/Windows) | G87 Vanilla Asphalt Surface UM | [`126751_G87_Vanilla_Asphalt_Surface_UM.json`](./Localization/zh-HANS/Asset/126751_G87_Vanilla_Asphalt_Surface_UM.json) | v1 | 2/2 | 100.0% |
 | [126838](https://mods.paradoxplaza.com/mods/126838/Windows) | Laclassy2_ae658dc520bd0a7219270292e5cefa0d | [`126838_Laclassy2.json`](./Localization/zh-HANS/Asset/126838_Laclassy2.json) | v13 | 2/2 | 100.0% |
+| [127244](https://mods.paradoxplaza.com/mods/127244/Windows) | SECCellTower01_c7c20d1f17d41f20a67211749c53032e | [`127244_SECCellTower01.json`](./Localization/zh-HANS/Asset/127244_SECCellTower01.json) | v1 | 2/2 | 100.0% |
 | [127313](https://mods.paradoxplaza.com/mods/127313/Windows) | Subway Underpass Crossing Entrance | [`127313_Subway_Underpass_Crossing_Entrance.json`](./Localization/zh-HANS/Asset/127313_Subway_Underpass_Crossing_Entrance.json) | v1 | 1/1 | 100.0% |
 | [128073](https://mods.paradoxplaza.com/mods/128073/Windows) | StairLanding2x1m_405eeb2e02de1dede20043a768713dd5 | [`128073_StairLanding2x1m.json`](./Localization/zh-HANS/Asset/128073_StairLanding2x1m.json) | v1 | 16/16 | 100.0% |
 | [128337](https://mods.paradoxplaza.com/mods/128337/Windows) | TheContinent1_f9941405c8a43895f9d71d466ad5682b | [`128337_TheContinent1.json`](./Localization/zh-HANS/Asset/128337_TheContinent1.json) | v4 | 4/4 | 100.0% |
+| [128453](https://mods.paradoxplaza.com/mods/128453/Windows) | PHONEBOOTH_6022191726bd446a6287d6e2a51e4c30 | [`128453_PHONEBOOTH.json`](./Localization/zh-HANS/Asset/128453_PHONEBOOTH.json) | v1 | 2/2 | 100.0% |
+| [128615](https://mods.paradoxplaza.com/mods/128615/Windows) | UKPostbox_82e995bb1a3679f00ba6a970f7412b3c | [`128615_UKPostbox.json`](./Localization/zh-HANS/Asset/128615_UKPostbox.json) | v5 | 2/2 | 100.0% |
 | [129958](https://mods.paradoxplaza.com/mods/129958/Windows) | guardrailConcrete1m_8998b4c25222fca81b7f3036bbf1d5b4 | [`129958_guardrailConcrete1m.json`](./Localization/zh-HANS/Asset/129958_guardrailConcrete1m.json) | v1 | 54/54 | 100.0% |
+| [130320](https://mods.paradoxplaza.com/mods/130320/Windows) | UK Newsagents | [`130320_UK_Newsagents.json`](./Localization/zh-HANS/Asset/130320_UK_Newsagents.json) | v8 | 6/6 | 100.0% |
 | [130495](https://mods.paradoxplaza.com/mods/130495/Windows) | raisedPlanter1x1_f4a68f19df7d7dab0da774ed3bc954d2 | [`130495_raisedPlanter1x1.json`](./Localization/zh-HANS/Asset/130495_raisedPlanter1x1.json) | v1 | 32/32 | 100.0% |
 | [130868](https://mods.paradoxplaza.com/mods/130868/Windows) | CSKRPilotiVillaABCD | [`130868_CSKRPilotiVillaABCD.json`](./Localization/zh-HANS/Asset/130868_CSKRPilotiVillaABCD.json) | v5 | 8/8 | 100.0% |
 | [132517](https://mods.paradoxplaza.com/mods/132517/Windows) | csemart_8316e7b11fe52a42850ca96c2af2cc34 | [`132517_csemart.json`](./Localization/zh-HANS/Asset/132517_csemart.json) | v1 | 2/2 | 100.0% |
 | [133209](https://mods.paradoxplaza.com/mods/133209/Windows) | Yeouido XI_6cc80a99a38b010ad513a0303017ffd5 | [`133209_Yeouido_XI.json`](./Localization/zh-HANS/Asset/133209_Yeouido_XI.json) | v3 | 2/2 | 100.0% |
+| [133512](https://mods.paradoxplaza.com/mods/133512/Windows) | USPS Post Office | [`133512_USPS_Post_Office.json`](./Localization/zh-HANS/Asset/133512_USPS_Post_Office.json) | v2 | 18/18 | 100.0% |
 | [133606](https://mods.paradoxplaza.com/mods/133606/Windows) | csstarbucksdt_8907ae6ccca9450b893145ed3650ff9f | [`133606_csstarbucksdt.json`](./Localization/zh-HANS/Asset/133606_csstarbucksdt.json) | v2 | 2/2 | 100.0% |
 | [134038](https://mods.paradoxplaza.com/mods/134038/Windows) | Volchoria Map Theme 2K test | [`134038_Volchoria_Map_Theme_2K_test.json`](./Localization/zh-HANS/Asset/134038_Volchoria_Map_Theme_2K_test.json) | v1 | 1/1 | 100.0% |
+| [134186](https://mods.paradoxplaza.com/mods/134186/Windows) | PostBox_0165ee91063c922c894d26389fa0e290 | [`134186_PostBox.json`](./Localization/zh-HANS/Asset/134186_PostBox.json) | v3 | 3/3 | 100.0% |
+| [134506](https://mods.paradoxplaza.com/mods/134506/Windows) | GaryPostOffice_318164e01b20de62b8b4e442a484ee1f | [`134506_GaryPostOffice.json`](./Localization/zh-HANS/Asset/134506_GaryPostOffice.json) | v3 | 2/2 | 100.0% |
 | [134530](https://mods.paradoxplaza.com/mods/134530/Windows) | cskrstonefencewall2m_6d3f5cc723823b229eb90c5835e6cc11 | [`134530_cskrstonefencewall2m.json`](./Localization/zh-HANS/Asset/134530_cskrstonefencewall2m.json) | v1 | 8/8 | 100.0% |
 | [134562](https://mods.paradoxplaza.com/mods/134562/Windows) | Bench_b91a9359ed01eaae5e19e28924f0fb69 | [`134562_Bench.json`](./Localization/zh-HANS/Asset/134562_Bench.json) | v8 | 42/42 | 100.0% |
 | [134788](https://mods.paradoxplaza.com/mods/134788/Windows) | FKI Head Office Building_2d61a91d36a93ce0c8b424b75618d33e | [`134788_FKI_Head_Office_Building.json`](./Localization/zh-HANS/Asset/134788_FKI_Head_Office_Building.json) | v2 | 12/12 | 100.0% |
@@ -65,7 +73,10 @@
 | [142253](https://mods.paradoxplaza.com/mods/142253/Windows) | EcoCity Xi A_994bf0bf4a7f04524df40b4bdba9a172 | [`142253_EcoCity_Xi_A.json`](./Localization/zh-HANS/Asset/142253_EcoCity_Xi_A.json) | v1 | 48/48 | 100.0% |
 | [142259](https://mods.paradoxplaza.com/mods/142259/Windows) | CSKRCurvedStreamParkFloor32m_0b3983ce9148893e31382455f49e3d53 | [`142259_CSKRCurvedStreamParkFloor32m.json`](./Localization/zh-HANS/Asset/142259_CSKRCurvedStreamParkFloor32m.json) | v2 | 10/10 | 100.0% |
 | [143883](https://mods.paradoxplaza.com/mods/143883/Windows) | School 2C-02-08_475226c3634f43fce74473a4c7fa63b0 | [`143883_School_2C-02-08.json`](./Localization/zh-HANS/Asset/143883_School_2C-02-08.json) | v2 | 2/2 | 100.0% |
+| [144243](https://mods.paradoxplaza.com/mods/144243/Windows) | TelecomTower01 (copy) | [`144243_TelecomTower01_(copy).json`](./Localization/zh-HANS/Asset/144243_TelecomTower01_(copy).json) | v1 | 1/1 | 100.0% |
+| [144338](https://mods.paradoxplaza.com/mods/144338/Windows) | CanadaPostMailbox | [`144338_CanadaPostMailbox.json`](./Localization/zh-HANS/Asset/144338_CanadaPostMailbox.json) | v1 | 2/2 | 100.0% |
 | [144643](https://mods.paradoxplaza.com/mods/144643/Windows) | ResidentialRentPlanterThree_3a7c3d4e48bb539d3a32fb719c16419b | [`144643_ResidentialRentPlanterThree.json`](./Localization/zh-HANS/Asset/144643_ResidentialRentPlanterThree.json) | v1 | 6/6 | 100.0% |
+| [145412](https://mods.paradoxplaza.com/mods/145412/Windows) | wpsfix_8f7bbda63f5bfcbd07ed8bd1d8e81878 | [`145412_wpsfix.json`](./Localization/zh-HANS/Asset/145412_wpsfix.json) | v1 | 1/1 | 100.0% |
 | [145679](https://mods.paradoxplaza.com/mods/145679/Windows) | ResidentialRentPlanterFive_d7096b66810f34522fb1d62e1937ad02 | [`145679_ResidentialRentPlanterFive.json`](./Localization/zh-HANS/Asset/145679_ResidentialRentPlanterFive.json) | v2 | 6/6 | 100.0% |
 | [146159](https://mods.paradoxplaza.com/mods/146159/Windows) | IFS_fe2f74cc985fa62abb44dabd6636798e | [`146159_IFS.json`](./Localization/zh-HANS/Asset/146159_IFS.json) | v5 | 1/1 | 100.0% |
 | [146450](https://mods.paradoxplaza.com/mods/146450/Windows) | EcoCity Xi A 101_c4cf7baabf187c51586902281c88094c | [`146450_EcoCity_Xi_A_101.json`](./Localization/zh-HANS/Asset/146450_EcoCity_Xi_A_101.json) | v1 | 32/32 | 100.0% |
@@ -73,6 +84,7 @@
 | [146849](https://mods.paradoxplaza.com/mods/146849/Windows) | Park1_3f8cb0d83584e0372f1f4741f595e068 | [`146849_Park1.json`](./Localization/zh-HANS/Asset/146849_Park1.json) | v1 | 1/1 | 100.0% |
 | [147164](https://mods.paradoxplaza.com/mods/147164/Windows) | BreusovHouse_4c1300c9c738fc970c1739302a03759f | [`147164_BreusovHouse.json`](./Localization/zh-HANS/Asset/147164_BreusovHouse.json) | v2 | 2/2 | 100.0% |
 | [147821](https://mods.paradoxplaza.com/mods/147821/Windows) | booyoungB_a4f148f3527f6d4cab91ca5fd1648d9f | [`147821_booyoungB.json`](./Localization/zh-HANS/Asset/147821_booyoungB.json) | v2 | 14/14 | 100.0% |
+| [148239](https://mods.paradoxplaza.com/mods/148239/Windows) | Sunbury Post Office_069e01cc757e038a78cfd6fde7d4a894 | [`148239_Sunbury_Post_Office.json`](./Localization/zh-HANS/Asset/148239_Sunbury_Post_Office.json) | v1 | 2/2 | 100.0% |
 | [149013](https://mods.paradoxplaza.com/mods/149013/Windows) | CSKRIParkingPARCSSet | [`149013_CSKRIParkingPARCSSet.json`](./Localization/zh-HANS/Asset/149013_CSKRIParkingPARCSSet.json) | v3 | 16/16 | 100.0% |
 | [149016](https://mods.paradoxplaza.com/mods/149016/Windows) | CSKRFireStation_e59b9d22b0856ee789e7f7100db8ede4 | [`149016_CSKRFireStation.json`](./Localization/zh-HANS/Asset/149016_CSKRFireStation.json) | v1 | 2/2 | 100.0% |
 | [149385](https://mods.paradoxplaza.com/mods/149385/Windows) | JPFence_6f268c3c7ce3887fed38563654cdc4b5 | [`149385_JPFence.json`](./Localization/zh-HANS/Asset/149385_JPFence.json) | v1 | 1/1 | 100.0% |
@@ -97,6 +109,7 @@
 | [153148](https://mods.paradoxplaza.com/mods/153148/Windows) | HiSUIRoboticsMainAssemblyHallV02_8783c6cd34bf052f55d61dd13b22f76a | [`153148_HiSUIRoboticsMainAssemblyHallV02.json`](./Localization/zh-HANS/Asset/153148_HiSUIRoboticsMainAssemblyHallV02.json) | v5 | 12/12 | 100.0% |
 | [153632](https://mods.paradoxplaza.com/mods/153632/Windows) | HyojaJugongA_e02daeb9fe83596884fff7d6b25dd825 | [`153632_HyojaJugongA.json`](./Localization/zh-HANS/Asset/153632_HyojaJugongA.json) | v1 | 30/30 | 100.0% |
 | [153644](https://mods.paradoxplaza.com/mods/153644/Windows) | MixedRentBrickTwo_9a50853709e2894bea93090b4fd0a1ef | [`153644_MixedRentBrickTwo.json`](./Localization/zh-HANS/Asset/153644_MixedRentBrickTwo.json) | v1 | 6/6 | 100.0% |
+| [153826](https://mods.paradoxplaza.com/mods/153826/Windows) | Torre de TV Digital de Brasília | [`153826_Torre_de_TV_Digital_de_Brasília.json`](./Localization/zh-HANS/Asset/153826_Torre_de_TV_Digital_de_Brasília.json) | v3 | 1/1 | 100.0% |
 | [154597](https://mods.paradoxplaza.com/mods/154597/Windows) | ResidentialBrick1447С2_9617fb2eed6f45a6d244cac889d47c27 | [`154597_ResidentialBrick1447С2.json`](./Localization/zh-HANS/Asset/154597_ResidentialBrick1447С2.json) | v1 | 2/2 | 100.0% |
 | [154836](https://mods.paradoxplaza.com/mods/154836/Windows) | PPF013IntegratedRollingDispatchComplexV002_0ed7ccaafdcc0a594a62549500a62e32 | [`154836_PPF013IntegratedRollingDispatchComplexV002.json`](./Localization/zh-HANS/Asset/154836_PPF013IntegratedRollingDispatchComplexV002.json) | v2 | 14/14 | 100.0% |
 | [154930](https://mods.paradoxplaza.com/mods/154930/Windows) | A359CLCF_e8c70419a5ba8b1837b558aacf7ce1ba | [`154930_A359CLCF.json`](./Localization/zh-HANS/Asset/154930_A359CLCF.json) | v3 | 1/1 | 100.0% |
@@ -110,12 +123,17 @@
 | [156262](https://mods.paradoxplaza.com/mods/156262/Windows) | ACRO river view 101_207ac78070335ece12eade64ac52fac9 | [`156262_ACRO_river_view_101.json`](./Localization/zh-HANS/Asset/156262_ACRO_river_view_101.json) | v1 | 13/13 | 100.0% |
 | [156408](https://mods.paradoxplaza.com/mods/156408/Windows) | LOTTEMart CommercialHigh_0df8f31cde627d14abd7c4bc0232783d | [`156408_LOTTEMart_CommercialHigh.json`](./Localization/zh-HANS/Asset/156408_LOTTEMart_CommercialHigh.json) | v1 | 6/6 | 100.0% |
 | [156427](https://mods.paradoxplaza.com/mods/156427/Windows) | Playground1_4baa78f25d6aea4d60feaa2d1d9f62b9 | [`156427_Playground1.json`](./Localization/zh-HANS/Asset/156427_Playground1.json) | v1 | 2/2 | 100.0% |
+| [156672](https://mods.paradoxplaza.com/mods/156672/Windows) | Canada Post Rural | [`156672_Canada_Post_Rural.json`](./Localization/zh-HANS/Asset/156672_Canada_Post_Rural.json) | v1 | 2/2 | 100.0% |
 | [157210](https://mods.paradoxplaza.com/mods/157210/Windows) | MRM005VardhikaProcessHallLongV004_1aa71c9f21138384aad726fac9f2124d | [`157210_MRM005VardhikaProcessHallLongV004.json`](./Localization/zh-HANS/Asset/157210_MRM005VardhikaProcessHallLongV004.json) | v1 | 24/24 | 100.0% |
+| [158084](https://mods.paradoxplaza.com/mods/158084/Windows) | JP_Rspo11_8ef317982c5d95239c63df8460e23ce2 | [`158084_JP_Rspo11.json`](./Localization/zh-HANS/Asset/158084_JP_Rspo11.json) | v11 | 3/3 | 100.0% |
+| [158102](https://mods.paradoxplaza.com/mods/158102/Windows) | W7ServiceRowPack | [`158102_W7ServiceRowPack.json`](./Localization/zh-HANS/Asset/158102_W7ServiceRowPack.json) | v1 | 30/30 | 100.0% |
 | [158570](https://mods.paradoxplaza.com/mods/158570/Windows) | CSKRMotorwayMedianFenceNetFence_f193ac4f98eb5356aacc2e249e0184ef | [`158570_CSKRMotorwayMedianFenceNetFence.json`](./Localization/zh-HANS/Asset/158570_CSKRMotorwayMedianFenceNetFence.json) | v4 | 3/3 | 100.0% |
 | [159269](https://mods.paradoxplaza.com/mods/159269/Windows) | SeptemberCorner_a6a28acbf55766ff29431950238aeab7 | [`159269_SeptemberCorner.json`](./Localization/zh-HANS/Asset/159269_SeptemberCorner.json) | v2 | 4/4 | 100.0% |
 | [159277](https://mods.paradoxplaza.com/mods/159277/Windows) | September_da698e5be96e62d3c6774b44d96b957d | [`159277_September.json`](./Localization/zh-HANS/Asset/159277_September.json) | v1 | 2/2 | 100.0% |
+| [159702](https://mods.paradoxplaza.com/mods/159702/Windows) | UKPhoneBoxV2_341b47d68264f40092daa4242e1f2a69 | [`159702_UKPhoneBoxV2.json`](./Localization/zh-HANS/Asset/159702_UKPhoneBoxV2.json) | v1 | 2/2 | 100.0% |
 | [160641](https://mods.paradoxplaza.com/mods/160641/Windows) | LineHigh_4f506ed6bc38b44b2af404100ffbce54 | [`160641_LineHigh.json`](./Localization/zh-HANS/Asset/160641_LineHigh.json) | v1 | 2/2 | 100.0% |
 | [160645](https://mods.paradoxplaza.com/mods/160645/Windows) | Line_c9e5b61783657e20093e8b4dd7e54119 | [`160645_Line.json`](./Localization/zh-HANS/Asset/160645_Line.json) | v1 | 1/1 | 100.0% |
+| [161512](https://mods.paradoxplaza.com/mods/161512/Windows) | trist1322-nhobartpostoffice_107455db54aa35a2fbb73fb7b3a30545 | [`161512_trist1322-nhobartpostoffice.json`](./Localization/zh-HANS/Asset/161512_trist1322-nhobartpostoffice.json) | v1 | 5/5 | 100.0% |
 | [161786](https://mods.paradoxplaza.com/mods/161786/Windows) | Apt3C01B01V008_6bb06a2c8412a5fb4e63db65b2fff999 | [`161786_Apt3C01B01V008.json`](./Localization/zh-HANS/Asset/161786_Apt3C01B01V008.json) | v1 | 24/24 | 100.0% |
 | [162324](https://mods.paradoxplaza.com/mods/162324/Windows) | ResidentialRenovatedTen_22e1c90c93c9ab5df4d2958b32fb8642 | [`162324_ResidentialRenovatedTen.json`](./Localization/zh-HANS/Asset/162324_ResidentialRenovatedTen.json) | v1 | 1/1 | 100.0% |
 | [162335](https://mods.paradoxplaza.com/mods/162335/Windows) | School 214-2-22_ed81369ca86090c816fec3b39980bb03 | [`162335_School_214-2-22.json`](./Localization/zh-HANS/Asset/162335_School_214-2-22.json) | v1 | 2/2 | 100.0% |
@@ -131,15 +149,21 @@
 | [167206](https://mods.paradoxplaza.com/mods/167206/Windows) | LiangpingPeoplesHospitalV11_4bb9d16c935650f380228e6903e93dbe | [`167206_LiangpingPeoplesHospitalV11.json`](./Localization/zh-HANS/Asset/167206_LiangpingPeoplesHospitalV11.json) | v1 | 1/1 | 100.0% |
 | [167252](https://mods.paradoxplaza.com/mods/167252/Windows) | ResidentialBrick1447C1_4079b2ae0d4532a043301467bb101ba6 | [`167252_ResidentialBrick1447C1.json`](./Localization/zh-HANS/Asset/167252_ResidentialBrick1447C1.json) | v1 | 2/2 | 100.0% |
 | [167716](https://mods.paradoxplaza.com/mods/167716/Windows) | corsa24EU01VGSH | [`167716_corsa24EU01VGSH.json`](./Localization/zh-HANS/Asset/167716_corsa24EU01VGSH.json) | v2 | 4/4 | 100.0% |
+| [167941](https://mods.paradoxplaza.com/mods/167941/Windows) | DHLLogistikzentrum_8765fb261c04dd78881ff3417a14a2b0 | [`167941_DHLLogistikzentrum.json`](./Localization/zh-HANS/Asset/167941_DHLLogistikzentrum.json) | v4 | 1/1 | 100.0% |
+| [168016](https://mods.paradoxplaza.com/mods/168016/Windows) | MarocTelecomHQ_10x10_9a4823425a86995f774683f32ba8e94a | [`168016_MarocTelecomHQ_10x10.json`](./Localization/zh-HANS/Asset/168016_MarocTelecomHQ_10x10.json) | v2 | 2/2 | 100.0% |
 | [168063](https://mods.paradoxplaza.com/mods/168063/Windows) | TGV2N2RameMotrice | [`168063_TGV2N2RameMotrice.json`](./Localization/zh-HANS/Asset/168063_TGV2N2RameMotrice.json) | v2 | 3/3 | 100.0% |
 | [168096](https://mods.paradoxplaza.com/mods/168096/Windows) | VotourV5_a0734406f7e84d446914c019f8169310 | [`168096_VotourV5.json`](./Localization/zh-HANS/Asset/168096_VotourV5.json) | v1 | 1/1 | 100.0% |
 | [168167](https://mods.paradoxplaza.com/mods/168167/Windows) | Vare Junior Highschool | [`168167_Vare_Junior_Highschool.json`](./Localization/zh-HANS/Asset/168167_Vare_Junior_Highschool.json) | v1 | 1/1 | 100.0% |
+| [168334](https://mods.paradoxplaza.com/mods/168334/Windows) | CNTower_eb13c0149bc350969335fd5e1943d037 | [`168334_CNTower.json`](./Localization/zh-HANS/Asset/168334_CNTower.json) | v2 | 2/2 | 100.0% |
+| [168385](https://mods.paradoxplaza.com/mods/168385/Windows) | Lattice5G_3f4f862152377cdbba4e0fed2062eb93 | [`168385_Lattice5G.json`](./Localization/zh-HANS/Asset/168385_Lattice5G.json) | v1 | 2/2 | 100.0% |
 | [168392](https://mods.paradoxplaza.com/mods/168392/Windows) | LiangpingNo1DormitoryV25_4d6a22746803d2ebb1a2ccf06609eefc | [`168392_LiangpingNo1DormitoryV25.json`](./Localization/zh-HANS/Asset/168392_LiangpingNo1DormitoryV25.json) | v1 | 1/1 | 100.0% |
 | [168419](https://mods.paradoxplaza.com/mods/168419/Windows) | CST Citta Studi Pack | [`168419_CST_Citta_Studi_Pack.json`](./Localization/zh-HANS/Asset/168419_CST_Citta_Studi_Pack.json) | v2 | 56/56 | 100.0% |
 | [168902](https://mods.paradoxplaza.com/mods/168902/Windows) | DLH100NYKDAIFA_af9e351bca04dae174cb5f10e59b1a78 | [`168902_DLH100NYKDAIFA.json`](./Localization/zh-HANS/Asset/168902_DLH100NYKDAIFA.json) | v1 | 2/2 | 100.0% |
 | [169452](https://mods.paradoxplaza.com/mods/169452/Windows) | LadaAzimut_d49cec22f09faeb5ec8f80ed8e2ef995 | [`169452_LadaAzimut.json`](./Localization/zh-HANS/Asset/169452_LadaAzimut.json) | v9 | 5/5 | 100.0% |
 | [169531](https://mods.paradoxplaza.com/mods/169531/Windows) | McDonalds | [`169531_McDonalds.json`](./Localization/zh-HANS/Asset/169531_McDonalds.json) | v1 | 3/3 | 100.0% |
 | [170054](https://mods.paradoxplaza.com/mods/170054/Windows) | GLPFictionalLogisticsCenter_a907054b95aa75056ad3dea0dc829b4c | [`170054_GLPFictionalLogisticsCenter.json`](./Localization/zh-HANS/Asset/170054_GLPFictionalLogisticsCenter.json) | v1 | 2/2 | 100.0% |
+| [170258](https://mods.paradoxplaza.com/mods/170258/Windows) | MiamiBeachPostOffice_c8b7a94b66cf0d4d70cffbc31ccfd7b5 | [`170258_MiamiBeachPostOffice.json`](./Localization/zh-HANS/Asset/170258_MiamiBeachPostOffice.json) | v1 | 1/1 | 100.0% |
+| [170319](https://mods.paradoxplaza.com/mods/170319/Windows) | RZitaposte-C_65920674a3d934601ba9dbb64520d8f1 | [`170319_RZitaposte-C.json`](./Localization/zh-HANS/Asset/170319_RZitaposte-C.json) | v1 | 4/4 | 100.0% |
 | [170522](https://mods.paradoxplaza.com/mods/170522/Windows) | LadaVesta_0e538306de0865f35370b825e01767a5 | [`170522_LadaVesta.json`](./Localization/zh-HANS/Asset/170522_LadaVesta.json) | v4 | 2/2 | 100.0% |
 | [170523](https://mods.paradoxplaza.com/mods/170523/Windows) | LadaAura_8ecd8438e39ae5726bd893b173827738 | [`170523_LadaAura.json`](./Localization/zh-HANS/Asset/170523_LadaAura.json) | v3 | 1/1 | 100.0% |
 | [170526](https://mods.paradoxplaza.com/mods/170526/Windows) | Moskvich3_8d07ee8c383ab1772c78175fdc2dcc80 | [`170526_Moskvich3.json`](./Localization/zh-HANS/Asset/170526_Moskvich3.json) | v3 | 2/2 | 100.0% |

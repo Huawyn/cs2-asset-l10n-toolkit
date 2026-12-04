@@ -1,16 +1,13 @@
-"""Step 6: Merge all per-mod translation files into distributable CS2 language packs.
+"""Step 6: Merge all per-mod translation files directly into mod/lang/<locale>.json and COVERAGE.md.
 
-Builds every target locale under Localization/<locale>/Asset/*.json (e.g. zh-HANS, zh-HANT, ...)
-into:
-  - dist/lang/<locale>.json
-  - mod/lang/<locale>.json (when --deploy is enabled)
-  - dist/COVERAGE.md & ./COVERAGE.md (GitHub public coverage table)
+Eliminates redundant intermediate dist/ copies:
+  - Writes merged language packs directly to mod/lang/<locale>.json (or --deploy-dir)
+  - Writes coverage table directly to ./COVERAGE.md
 """
 
 from __future__ import annotations
 
 import argparse
-import shutil
 import sys
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -69,9 +66,16 @@ def run_build(
     cfg = load_config(config_path)
     paths = cfg["_paths"]
     manifest_path: Path = paths["manifest_path"]
-    dist_dir: Path = dist_dir_override or paths["dist_dir"]
-    local_mod_output: Optional[Path] = deploy_dir_override or paths["local_mod_output_dir"]
+    project_root: Path = paths["project_root"]
     default_locale: str = cfg.get("target_locale", "zh-HANS")
+
+    # Output directly to deploy_dir_override / dist_dir_override / local_mod_output_dir (mod/)
+    output_root: Path = (
+        deploy_dir_override
+        or dist_dir_override
+        or paths["local_mod_output_dir"]
+        or (project_root / "mod")
+    )
 
     src_files = list_source_files(cfg)
     locales = [locale_override] if locale_override else list_target_locales(cfg)
@@ -132,19 +136,8 @@ def run_build(
                 }
             )
 
-        lang_out = dist_dir / "lang" / f"{locale}.json"
+        lang_out = output_root / "lang" / f"{locale}.json"
         write_json(lang_out, merged, sort_keys=True)
-
-        deployed_to: Optional[Path] = None
-        if deploy or deploy_dir_override is not None:
-            if local_mod_output is None:
-                raise ValueError(
-                    "已启用 --deploy，但未配置 config.json 的 local_mod_output_dir，也未传入 --deploy-dir。"
-                )
-            target_lang_dir = local_mod_output / "lang"
-            target_lang_dir.mkdir(parents=True, exist_ok=True)
-            deployed_to = target_lang_dir / f"{locale}.json"
-            shutil.copy2(lang_out, deployed_to)
 
         locale_outputs[locale] = {
             "output_file": str(lang_out),
@@ -153,7 +146,7 @@ def run_build(
             "conflict_count": len(conflicts),
             "translated": total_translated,
             "total": total_keys,
-            "deployed_to": str(deployed_to) if deployed_to else None,
+            "deployed_to": str(lang_out),
         }
 
         if locale == default_locale or not primary_rows:
@@ -163,10 +156,9 @@ def run_build(
 
         print(
             f"[{locale}] 构建完成 (模式={mode}): {lang_out} ({len(merged)} 条词条，冲突 {len(conflicts)})"
-            + (f" -> 已同步至 {deployed_to}" if deployed_to else "")
         )
 
-    # Generate COVERAGE.md (multi-language summary + per-mod table sorted by Mod ID)
+    # Generate COVERAGE.md directly in repository root
     overall_pct = (primary_total_translated / primary_total_keys * 100.0) if primary_total_keys else 0.0
     lang_summary_parts = [
         f"`{loc}` ({info['entry_count']} 条)" for loc, info in locale_outputs.items()
@@ -196,13 +188,8 @@ def run_build(
             f"{row['translated']}/{row['total']} | {row['pct']:.1f}% |"
         )
 
-    coverage_content = "\n".join(md_lines) + "\n"
-    coverage_path = dist_dir / "COVERAGE.md"
-    coverage_path.parent.mkdir(parents=True, exist_ok=True)
-    coverage_path.write_text(coverage_content, encoding="utf-8", newline="\n")
-
-    root_coverage_path = paths["project_root"] / "COVERAGE.md"
-    root_coverage_path.write_text(coverage_content, encoding="utf-8", newline="\n")
+    coverage_path = project_root / "COVERAGE.md"
+    coverage_path.write_text("\n".join(md_lines) + "\n", encoding="utf-8", newline="\n")
 
     primary_info = locale_outputs.get(default_locale) or next(iter(locale_outputs.values()))
     return {
@@ -218,7 +205,7 @@ def run_build(
 
 def main() -> None:
     setup_console_utf8()
-    parser = argparse.ArgumentParser(description="合并所有语种资产词典，输出 lang/<locale>.json 与 COVERAGE.md")
+    parser = argparse.ArgumentParser(description="合并所有语种资产词典到 mod/lang/<locale>.json 与 COVERAGE.md")
     parser.add_argument("--config", type=Path, default=None, help="自定义 config.json 路径")
     parser.add_argument("--locale", default=None, help="仅构建指定语种（默认构建全部语种）")
     parser.add_argument(
@@ -227,9 +214,9 @@ def main() -> None:
         default="normal",
         help="输出模式: normal=纯译文, bilingual-desc=描述附原名, bilingual-name=名称双语",
     )
-    parser.add_argument("--dist-dir", type=Path, default=None, help="自定义输出目录")
-    parser.add_argument("--deploy", action="store_true", help="构建后同步到 local_mod_output_dir/lang/")
-    parser.add_argument("--deploy-dir", type=Path, default=None, help="构建后复制到指定本地 Mod 根目录")
+    parser.add_argument("--dist-dir", type=Path, default=None, help="兼容参数：自定义输出根目录")
+    parser.add_argument("--deploy", action="store_true", help="兼容参数（现默认直接输出至 mod/lang/）")
+    parser.add_argument("--deploy-dir", type=Path, default=None, help="自定义输出本地 Mod 根目录")
     args = parser.parse_args()
     run_build(
         config_path=args.config,

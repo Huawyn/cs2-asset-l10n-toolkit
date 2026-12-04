@@ -1,17 +1,17 @@
 {
-  "Assets.NAME[zhyGlazedCraneGraphite]": "釉面起重机 石墨色",
-  "Assets.NAME[zhyGlazedCraneRed]": "釉面起重机 红色",
-  "Assets.NAME[zhyGlazedCraneWhite]": "釉面起重机 白色",
-  "Assets.NAME[zhyGlazedCraneYellow]": "釉面起重机 黄色",
-  "Assets.NAME[zhySiteBrickPalletMixed]": "工地砖托板 混色",
-  "Assets.NAME[zhySiteBrickPalletRed]": "工地砖托板 红色",
+  "Assets.NAME[zhyGlazedCraneGraphite]": "釉面起重机石墨色",
+  "Assets.NAME[zhyGlazedCraneRed]": "釉面起重机红色",
+  "Assets.NAME[zhyGlazedCraneWhite]": "釉面起重机白色",
+  "Assets.NAME[zhyGlazedCraneYellow]": "釉面起重机黄色",
+  "Assets.NAME[zhySiteBrickPalletMixed]": "工地砖托板混色",
+  "Assets.NAME[zhySiteBrickPalletRed]": "工地砖托板红色",
   "Assets.NAME[zhySiteCementPallet]": "工地水泥托板",
-  "Assets.NAME[zhySiteGeneratorOrange]": "工地发电机 橙色",
+  "Assets.NAME[zhySiteGeneratorOrange]": "工地发电机橙色",
   "Assets.NAME[zhySiteLightingTrailer]": "工地照明拖车",
   "Assets.NAME[zhySiteOfficeTwoDeckFixed]": "工地双层办公室",
   "Assets.NAME[zhySitePipeFittings]": "工地管道配件",
   "Assets.NAME[zhySitePortableToilet]": "工地移动厕所",
   "Assets.NAME[zhySiteShortPipes]": "工地短管",
-  "Assets.NAME[zhySiteSkipLight]": "工地垃圾箱 空载",
-  "Assets.NAME[zhySiteSkipLoaded]": "工地垃圾箱 满载"
+  "Assets.NAME[zhySiteSkipLight]": "工地垃圾箱空载",
+  "Assets.NAME[zhySiteSkipLoaded]": "工地垃圾箱满载"
 }

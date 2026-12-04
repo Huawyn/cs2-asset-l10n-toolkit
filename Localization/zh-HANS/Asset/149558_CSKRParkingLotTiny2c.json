@@ -5,8 +5,8 @@
   "Assets.NAME[CSKRIParkingPARCSMainBox]": "停车场道闸主机",
   "Assets.NAME[CSKRIParkingPARCSPayBox]": "停车场缴费机",
   "Assets.NAME[CSKRIParkingPARCSSet]": "停车场道闸套装",
-  "Assets.NAME[CSKRParkingLotSmall5c]": "小型停车场 (5c) (2x1)",
-  "Assets.NAME[CSKRParkingLotSmallFull5cVertical]": "小型停车场 满位 纵向 (5c) (2x3)",
-  "Assets.NAME[CSKRParkingLotSmallFull5c]": "小型停车场 满位 (5c) (3x2)",
-  "Assets.NAME[CSKRParkingLotTiny2c]": "微型停车场 (2c) (1x1)"
+  "Assets.NAME[CSKRParkingLotSmall5c]": "小型停车场（5c）（2x1）",
+  "Assets.NAME[CSKRParkingLotSmallFull5cVertical]": "小型停车场满位纵向（5c）（2x3）",
+  "Assets.NAME[CSKRParkingLotSmallFull5c]": "小型停车场满位（5c）（3x2）",
+  "Assets.NAME[CSKRParkingLotTiny2c]": "微型停车场（2c）（1x1）"
 }

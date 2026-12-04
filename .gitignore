@@ -1,6 +1,7 @@
 # 编译与中间产物（不上传到 GitHub）
 mod/bin/
 mod/obj/
+mod/lang/
 dist/
 work/
 

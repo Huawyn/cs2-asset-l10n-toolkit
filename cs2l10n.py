@@ -128,6 +128,12 @@ def main() -> None:
     p_status = sub.add_parser("status", help="查看所有资产包的翻译进度统计")
     p_status.add_argument("--locale", default=None)
 
+    # 8. release-notes
+    p_rn = sub.add_parser("release-notes", help="自动对比上版快照生成更新概览，并可写入 PublishConfiguration.xml")
+    p_rn.add_argument("--version", default=None)
+    p_rn.add_argument("--apply-xml", action="store_true")
+    p_rn.add_argument("--mark-released", action="store_true")
+
     args = parser.parse_args()
 
     if args.command == "extract":
@@ -190,6 +196,14 @@ def main() -> None:
         )
     elif args.command == "status":
         cmd_status(args.config, args.locale)
+    elif args.command == "release-notes":
+        mod = importlib.import_module("scripts.07_release_notes")
+        mod.run_release_notes(
+            config_path=args.config,
+            version_override=args.version,
+            apply_xml=args.apply_xml,
+            mark_released=args.mark_released,
+        )
 
 
 if __name__ == "__main__":

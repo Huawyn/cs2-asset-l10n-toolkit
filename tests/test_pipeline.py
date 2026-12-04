@@ -22,6 +22,7 @@ mod_todo = importlib.import_module("scripts.03_sync_todo")
 mod_translate = importlib.import_module("scripts.04_ai_translate")
 mod_lint = importlib.import_module("scripts.05_lint")
 mod_build = importlib.import_module("scripts.06_build_pack")
+mod_notes = importlib.import_module("scripts.07_release_notes")
 
 
 def _encode_7bit_int(value: int) -> bytes:
@@ -114,7 +115,7 @@ class PipelineEndToEndTest(unittest.TestCase):
                     "todo_path": "work/todo_translate.json",
                     "baseline_en_path": "work/vanilla_en.json",
                     "dump_en_path": "work/all_en.json",
-                    "dist_dir": "dist",
+                    "release_notes_path": "work/RELEASE_NOTES.md",
                     "target_locale": "zh-HANS",
                     "source_locales": ["en-US", "en"],
                     "asset_key_prefixes": ["Assets.NAME[", "Assets.DESCRIPTION["],
@@ -212,6 +213,44 @@ class PipelineEndToEndTest(unittest.TestCase):
             errors, _warnings = mod_lint.run_lint(config_path=cfg_path)
             self.assertTrue(any("占位符不匹配" in e for e in errors))
             self.assertTrue(any("跨包冲突" in e for e in errors))
+
+    def test_release_notes_diff_apply_and_mark(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cfg_path = root / "config.json"
+            write_json(
+                cfg_path,
+                {
+                    "localization_dir": "Localization",
+                    "category_dir": "Asset",
+                    "manifest_path": "manifest.json",
+                    "release_notes_path": "work/RELEASE_NOTES.md",
+                    "target_locale": "zh-HANS",
+                },
+            )
+            xml_path = root / "mod" / "Properties" / "PublishConfiguration.xml"
+            xml_path.parent.mkdir(parents=True, exist_ok=True)
+            xml_path.write_text(
+                '<Publish>\n  <ModVersion Value="1.0.0" />\n  <ChangeLog>\n- init\n  </ChangeLog>\n</Publish>\n',
+                encoding="utf-8",
+            )
+            write_json(root / "Localization" / "en-US" / "Asset" / "001001_A.json", {"Assets.NAME[A]": "A"})
+            write_json(root / "Localization" / "zh-HANS" / "Asset" / "001001_A.json", {"Assets.NAME[A]": "甲"})
+
+            # Mark 1.0.0 as baseline
+            mod_notes.run_release_notes(config_path=cfg_path, mark_released=True)
+
+            # Add second pack
+            write_json(root / "Localization" / "en-US" / "Asset" / "001002_B.json", {"Assets.NAME[B]": "B"})
+            write_json(root / "Localization" / "zh-HANS" / "Asset" / "001002_B.json", {"Assets.NAME[B]": "乙"})
+
+            res = mod_notes.run_release_notes(config_path=cfg_path, apply_xml=True)
+            self.assertEqual(res["next_version"], "1.0.1")
+            self.assertEqual(res["added_count"], 1)
+            self.assertEqual(res["net_entry_delta"], 1)
+            xml_text = xml_path.read_text(encoding="utf-8")
+            self.assertIn('<ModVersion Value="1.0.1" />', xml_text)
+            self.assertIn("新增 1 个资产包", xml_text)
 
 
 if __name__ == "__main__":
