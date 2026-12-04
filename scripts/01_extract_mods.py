@@ -1,11 +1,9 @@
-"""Step 1: Scan CS2 mods_subscribed and extract asset localization keys per mod.
+"""Step 1: Scan CS2 pdx_mods / mods_subscribed and extract asset localization files.
 
-Supports:
-  - Standard JSON locales (lang/en-US.json, Localization/en-US.json, etc.)
-  - CSV localization tables (l10n.csv / *.csv with Key + en-US/en columns)
-  - Binary or JSON .loc files (Colossal Order LocaleAsset)
-  - .Prefab files (JSON-serialized CS2 prefabs with name/localization fields)
-  - .cok archives (ZIP containers bundling .loc/.json/.Prefab files)
+Writes source English JSONs to:
+  Localization/en-US/Asset/<6-digit-ModID>_<CleanName>.json
+and initializes empty target locale JSONs (without overwriting existing translations) at:
+  Localization/<target_locale>/Asset/<6-digit-ModID>_<CleanName>.json
 """
 
 from __future__ import annotations
@@ -26,18 +24,22 @@ if __package__ in (None, ""):
 
 from scripts.common import (
     filter_asset_entries,
+    format_pack_filename,
+    get_locale_asset_dir,
     load_config,
     load_manifest,
     now_iso,
     parse_mod_folder_name,
     read_json,
-    sanitize_slug,
     save_manifest,
     setup_console_utf8,
     write_json,
 )
 
 LOCALE_CODE_RE = re.compile(r"^[a-z]{2}(?:-[A-Za-z0-9]{2,8})*$")
+CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+JP_KANA_RE = re.compile(r"[\u3040-\u30ff]")
+KR_RE = re.compile(r"[\uac00-\ud7af]")
 
 
 def _read_7bit_int(stream: io.BytesIO) -> int:
@@ -92,10 +94,6 @@ def parse_loc_bytes(raw: bytes) -> Optional[Tuple[str, Dict[str, str]]]:
         except Exception:
             pass
 
-    # Try known Colossal Order LocaleAsset binary header layouts:
-    # Layout A (CS2 official .loc): uint16 version, string systemLang, string localeId, string localizedName, uint32 count, [key, value]...
-    # Layout B (older 2-str header): uint16 version, string localizedName, string localeId, uint32 count, [key, value]...
-    # Layout C (minimal 1-str header): uint16 version, string localeId, uint32 count, [key, value]...
     for layout in ("cs2_3str", "legacy_2str", "legacy_1str"):
         stream = io.BytesIO(raw)
         try:
@@ -143,7 +141,6 @@ def parse_json_locale_bytes(raw: bytes) -> Dict[str, str]:
         return {}
     if not isinstance(data, dict):
         return {}
-    # Handle nested {"entries": {...}} or flat {"Key": "Value"}
     source = data["entries"] if isinstance(data.get("entries"), dict) else data
     return {
         k: v
@@ -155,7 +152,6 @@ def parse_json_locale_bytes(raw: bytes) -> Dict[str, str]:
 def parse_csv_locale_bytes(
     raw: bytes, source_locales: Iterable[str], target_locale: str
 ) -> Tuple[Dict[str, str], bool]:
-    """Parse l10n.csv returning (source_entries, has_target_locale)."""
     try:
         text = raw.decode("utf-8-sig")
     except UnicodeDecodeError:
@@ -198,7 +194,6 @@ def parse_csv_locale_bytes(
 
 
 def parse_prefab_bytes(raw: bytes) -> Dict[str, str]:
-    """Extract fallback Assets.NAME[...] keys from JSON-serialized CS2 .Prefab files."""
     if not raw.lstrip().startswith(b"{"):
         return {}
     try:
@@ -214,7 +209,6 @@ def parse_prefab_bytes(raw: bytes) -> Dict[str, str]:
         clean_name = prefab_name.strip()
         entries.setdefault(f"Assets.NAME[{clean_name}]", clean_name)
 
-    # Check common localization/UI components embedded inside prefab JSON
     components = data.get("components")
     if isinstance(components, list):
         for comp in components:
@@ -235,7 +229,6 @@ def _is_source_locale_filename(filename: str, source_locales: Set[str]) -> bool:
     stem = Path(filename).stem.lower()
     if stem in source_locales:
         return True
-    # Also match patterns like "MyMod.en-US.json" or "locale_en-US.json"
     for loc in source_locales:
         if stem.endswith(f".{loc}") or stem.endswith(f"_{loc}"):
             return True
@@ -248,8 +241,17 @@ def _is_target_locale_filename(filename: str, target_locale: str) -> bool:
     return stem == tl or stem.endswith(f".{tl}") or stem.endswith(f"_{tl}")
 
 
+def _is_native_chinese_entries(entries: Dict[str, str]) -> bool:
+    vals = list(entries.values())
+    if not vals:
+        return False
+    has_cjk = any(CJK_RE.search(v) for v in vals)
+    has_jp = any(JP_KANA_RE.search(v) for v in vals)
+    has_kr = any(KR_RE.search(v) for v in vals)
+    return has_cjk and not has_jp and not has_kr
+
+
 def _guess_mod_display_name(mod_dir: Path, mod_id: str) -> str:
-    """Try to infer a human-readable mod name from metadata/dll/cok files."""
     for meta_name in ("ModInfo.json", "mod.json", "manifest.json", "PublishConfiguration.xml"):
         meta_path = mod_dir / meta_name
         if meta_path.exists():
@@ -261,13 +263,12 @@ def _guess_mod_display_name(mod_dir: Path, mod_id: str) -> str:
                         if isinstance(obj.get(k), str) and obj[k].strip():
                             return obj[k].strip()
                 else:
-                    match = re.search(r"<DisplayName\s+Value=\"([^\"]+)\"", text)
+                    match = re.search(r'<DisplayName\s+Value="([^"]+)"', text)
                     if match:
                         return match.group(1).strip()
             except Exception:
                 pass
 
-    # Fallback: use the first .cok or .dll filename stem
     for ext in ("*.cok", "*.dll"):
         matches = sorted(mod_dir.glob(ext))
         if matches:
@@ -283,7 +284,6 @@ def extract_from_mod_dir(
     asset_prefixes: List[str],
     include_all_keys: bool = False,
 ) -> Tuple[Dict[str, str], bool, List[str]]:
-    """Return (extracted_entries, already_has_target_locale, sources_used)."""
     src_set = {loc.lower() for loc in source_locales}
     explicit_entries: Dict[str, str] = {}
     prefab_fallback_entries: Dict[str, str] = {}
@@ -301,7 +301,10 @@ def extract_from_mod_dir(
                     has_target_locale = True
                 return
             if _is_source_locale_filename(lower_name, src_set) or (
-                any(seg in lower_name for seg in ("/lang/", "\\lang\\", "/localization/", "\\localization\\", "/locales/", "\\locales\\"))
+                any(
+                    seg in lower_name
+                    for seg in ("/lang/", "\\lang\\", "/localization/", "\\localization\\", "/locales/", "\\locales\\")
+                )
                 and "en" in Path(lower_name).stem
             ):
                 parsed = parse_json_locale_bytes(raw)
@@ -350,9 +353,7 @@ def extract_from_mod_dir(
                             inner_suffix = Path(info.filename).suffix.lower()
                             if inner_suffix in (".json", ".csv", ".loc", ".prefab"):
                                 try:
-                                    process_file_bytes(
-                                        f"{rel}!/{info.filename}", zf.read(info)
-                                    )
+                                    process_file_bytes(f"{rel}!/{info.filename}", zf.read(info))
                                     sources_used.add("cok")
                                 except Exception:
                                     continue
@@ -364,7 +365,6 @@ def extract_from_mod_dir(
             except Exception:
                 continue
 
-    # Explicit localization entries override fallback prefab names
     merged = dict(prefab_fallback_entries)
     merged.update(explicit_entries)
     return merged, has_target_locale, sorted(sources_used)
@@ -380,7 +380,6 @@ def run_extract(
     cfg = load_config(config_path)
     paths = cfg["_paths"]
     mods_dir = mods_dir_override or paths["mods_subscribed_dir"]
-    packs_dir: Path = paths["packs_dir"]
     manifest_path: Path = paths["manifest_path"]
     source_locales: List[str] = cfg.get("source_locales", ["en-US", "en"])
     target_locale: str = cfg.get("target_locale", "zh-HANS")
@@ -389,15 +388,18 @@ def run_extract(
 
     if not mods_dir.exists():
         raise FileNotFoundError(
-            f"未找到 mods_subscribed 目录: {mods_dir}\n"
+            f"未找到模组缓存目录: {mods_dir}\n"
             f"请检查 config.json 中的 cs2_appdata_dir 或使用 --mods-dir 指定路径。"
         )
 
+    en_asset_dir = get_locale_asset_dir(cfg, "en-US")
+    target_asset_dir = get_locale_asset_dir(cfg, target_locale)
+    en_asset_dir.mkdir(parents=True, exist_ok=True)
+    target_asset_dir.mkdir(parents=True, exist_ok=True)
+
     manifest = load_manifest(manifest_path)
     mods_meta: Dict[str, Any] = manifest["mods"]
-    packs_dir.mkdir(parents=True, exist_ok=True)
 
-    # Group folders by mod_id and pick the highest numeric version if duplicates exist
     latest_mod_dirs: Dict[str, Tuple[int, str, Path]] = {}
     for entry in sorted(mods_dir.iterdir()):
         if not entry.is_dir():
@@ -441,17 +443,16 @@ def run_extract(
             stats["skipped_no_keys"] += 1
             continue
 
-        if skip_existing_zh and has_zh:
+        if skip_existing_zh and (has_zh or _is_native_chinese_entries(entries)):
             stats["skipped_has_zh"] += 1
-            print(f"[跳过] {mod_id}_v{ver_str}: 原模组已自带 {target_locale}")
+            print(f"[跳过] {mod_id}_v{ver_str}: 原模组已含中文")
             continue
 
         existing_meta = mods_meta.get(mod_id, {})
         display_name = existing_meta.get("name") or _guess_mod_display_name(mod_dir, mod_id)
-        pack_folder_name = existing_meta.get("pack_dir") or f"{mod_id}_{sanitize_slug(display_name)}"
-        pack_dir = packs_dir / pack_folder_name
-        en_path = pack_dir / "en-US.json"
-        zh_path = pack_dir / f"{target_locale}.json"
+        filename = existing_meta.get("file") or format_pack_filename(mod_id, display_name)
+        en_path = en_asset_dir / filename
+        zh_path = target_asset_dir / filename
 
         is_new = not en_path.exists()
         old_en = read_json(en_path) if en_path.exists() else {}
@@ -460,7 +461,6 @@ def run_extract(
             if not is_new:
                 stats["updated"] += 1
 
-        # Create empty target json if it does not exist yet (never overwrite existing translations)
         if not zh_path.exists():
             write_json(zh_path, {}, sort_keys=True)
 
@@ -471,7 +471,7 @@ def run_extract(
             "mod_id": mod_id,
             "name": display_name,
             "version": ver_str,
-            "pack_dir": pack_folder_name,
+            "file": filename,
             "sources": sources,
             "upstream_has_zh": has_zh,
             "key_count": len(entries),
@@ -484,7 +484,7 @@ def run_extract(
         tag = "新增" if is_new else "同步"
         zh_flag = " (原包已有中文)" if has_zh else ""
         print(
-            f"[{tag}] {pack_folder_name} (v{ver_str}) -> "
+            f"[{tag}] {filename} (v{ver_str}) -> "
             f"{len(entries)} 条词条 [{','.join(sources)}]{zh_flag}"
         )
 
@@ -498,25 +498,12 @@ def run_extract(
 
 def main() -> None:
     setup_console_utf8()
-    parser = argparse.ArgumentParser(description="扫描 CS2 mods_subscribed 并提取外文资产本地化词条")
+    parser = argparse.ArgumentParser(description="扫描 CS2 模组缓存并提取外文资产本地化词条")
     parser.add_argument("--config", type=Path, default=None, help="自定义 config.json 路径")
-    parser.add_argument("--mods-dir", type=Path, default=None, help="手动指定 mods_subscribed 路径")
-    parser.add_argument(
-        "--include-all-keys",
-        action="store_true",
-        help="提取全部本地化 Key（默认仅提取 config.json 中的资产命名空间）",
-    )
-    parser.add_argument(
-        "--skip-existing-zh",
-        action="store_true",
-        help="若原模组已自带目标语言（如 zh-HANS）则跳过",
-    )
-    parser.add_argument(
-        "--mod-ids",
-        nargs="+",
-        default=None,
-        help="只扫描指定的 ModID 列表，如 --mod-ids 84123 89012",
-    )
+    parser.add_argument("--mods-dir", type=Path, default=None, help="手动指定 pdx_mods / mods_subscribed 路径")
+    parser.add_argument("--include-all-keys", action="store_true", help="提取全部本地化 Key")
+    parser.add_argument("--skip-existing-zh", action="store_true", help="跳过自带目标语言或原生中文的模组")
+    parser.add_argument("--mod-ids", nargs="+", default=None, help="只扫描指定的 ModID 列表")
     args = parser.parse_args()
     run_extract(
         config_path=args.config,

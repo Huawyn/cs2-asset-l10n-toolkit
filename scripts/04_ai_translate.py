@@ -1,11 +1,8 @@
 """Step 4: Batch AI translator using any OpenAI-compatible Chat Completions API.
 
-Zero external dependencies (uses urllib.request).
-Features:
-  - Injects glossary.json terms & style rules into the system prompt
-  - Batches by pack so the model has full asset-pack context
-  - Validates returned JSON, key fidelity, and placeholder/tag parity before saving
-  - Crash-resumable: flushes pack zh-HANS.json & .source_snapshot.json after every batch
+Reads work/todo_translate.json (automatically picking up its target_locale) and writes
+translated JSONs directly into Localization/<locale>/Asset/<filename>.json and
+work/snapshots/<locale>/<filename>.json after every batch.
 """
 
 from __future__ import annotations
@@ -27,13 +24,14 @@ if __package__ in (None, ""):
 from scripts.common import (
     extract_placeholders,
     extract_tags,
+    get_locale_asset_dir,
+    get_snapshot_path,
     load_config,
     read_json,
     setup_console_utf8,
     write_json,
 )
 
-SNAPSHOT_FILENAME = ".source_snapshot.json"
 CODE_FENCE_RE = re.compile(r"^```(?:json)?\s*|\s*```$", re.IGNORECASE)
 
 
@@ -46,11 +44,11 @@ def build_system_prompt(glossary: Dict[str, Any], target_locale: str) -> str:
 
     return (
         f"你是《都市：天际线 2》（Cities: Skylines II）资深本地化译者。\n"
-        f"任务：将用户提供的资产模组本地化条目翻译为地道、简洁的中文（目标语言：{target_locale}）。\n\n"
+        f"任务：将用户提供的资产模组本地化条目翻译为地道、简洁的目标语言（目标语言代码：{target_locale}）。\n\n"
         f"【硬性要求】\n"
         f"1. 必须仅输出合法的 JSON 对象，Key 必须与输入完全一致，严禁增删或改动任何 Key。\n"
         f"2. 严禁修改、删除或翻译花括号占位符（如 {{0}}、{{VALUE}}）及富文本标签（如 <br>、<b>）。\n"
-        f"3. 同一资产包内的系列建筑/摆件命名风格必须保持统一。\n"
+        f"3. 同一资产包内的系列建筑/道具命名风格必须保持统一。\n"
         f"{rules_lines}\n\n"
         f"【术语表】\n{terms_lines}\n"
     )
@@ -65,7 +63,7 @@ def build_user_prompt(mod_name: str, batch_items: List[Dict[str, str]]) -> str:
         if item.get("status") == "changed" and item.get("previous_translation"):
             hints[key] = {
                 "old_source": item.get("previous_source", ""),
-                "old_zh": item.get("previous_translation", ""),
+                "old_translation": item.get("previous_translation", ""),
             }
 
     parts = [
@@ -150,6 +148,7 @@ def validate_translated_pair(source: str, translated: str) -> Optional[str]:
 
 def run_ai_translate(
     config_path: Optional[Path] = None,
+    locale_override: Optional[str] = None,
     todo_path_override: Optional[Path] = None,
     api_base_override: Optional[str] = None,
     model_override: Optional[str] = None,
@@ -161,10 +160,8 @@ def run_ai_translate(
 ) -> Dict[str, int]:
     cfg = load_config(config_path)
     paths = cfg["_paths"]
-    packs_dir: Path = paths["packs_dir"]
     todo_path: Path = todo_path_override or paths["todo_path"]
     glossary_path: Path = paths["glossary_path"]
-    target_locale: str = cfg.get("target_locale", "zh-HANS")
 
     ai_cfg = cfg.get("ai", {})
     api_base = api_base_override or ai_cfg.get("api_base", "https://api.openai.com/v1")
@@ -175,9 +172,12 @@ def run_ai_translate(
     timeout_seconds = int(ai_cfg.get("timeout_seconds", 120))
 
     if not todo_path.exists():
-        raise FileNotFoundError(f"未找到待翻译清单 {todo_path}，请先运行 todo 步骤（03_sync_todo.py）。")
+        raise FileNotFoundError(f"未找到待翻译清单 {todo_path}，请先运行 todo 步骤。")
 
     todo_data = read_json(todo_path)
+    target_locale: str = locale_override or todo_data.get("target_locale") or cfg.get("target_locale", "zh-HANS")
+    target_asset_dir = get_locale_asset_dir(cfg, target_locale)
+
     glossary = read_json(glossary_path) if glossary_path.exists() else {}
     system_prompt = build_system_prompt(glossary, target_locale)
 
@@ -185,32 +185,32 @@ def run_ai_translate(
     if not dry_run and translator_fn is None and not api_key:
         raise EnvironmentError(
             f"未检测到环境变量 {api_key_env}。\n"
-            f"请在 PowerShell 中先设置: $env:{api_key_env}=\"你的API密钥\"（或使用 --dry-run 预览批次）。"
+            f"请先设置密钥（CMD: set {api_key_env}=你的密钥；PowerShell: $env:{api_key_env}=\"你的密钥\"）。"
         )
 
     stats = {"batches": 0, "accepted": 0, "rejected": 0, "skipped_packs": 0}
 
     for pack_entry in todo_data.get("packs", []):
-        pack_dir_name = pack_entry["pack_dir"]
-        if only_packs and pack_dir_name not in only_packs:
+        filename = pack_entry.get("file") or f"{pack_entry.get('pack_dir', '')}.json"
+        stem = Path(filename).stem
+        if only_packs and filename not in only_packs and stem not in only_packs:
             stats["skipped_packs"] += 1
             continue
 
-        mod_name = pack_entry.get("mod_name", pack_dir_name)
+        mod_name = pack_entry.get("mod_name", stem)
         items = pack_entry.get("items", [])
         if only_new:
             items = [it for it in items if it.get("status") == "new"]
         if not items:
             continue
 
-        pack_path = packs_dir / pack_dir_name
-        zh_path = pack_path / f"{target_locale}.json"
-        snap_path = pack_path / SNAPSHOT_FILENAME
+        tr_path = target_asset_dir / filename
+        snap_path = get_snapshot_path(cfg, target_locale, filename)
 
-        zh_data: Dict[str, str] = read_json(zh_path) if zh_path.exists() else {}
+        tr_data: Dict[str, str] = read_json(tr_path) if tr_path.exists() else {}
         snap_data: Dict[str, str] = read_json(snap_path) if snap_path.exists() else {}
 
-        print(f"\n处理资产包: {pack_dir_name} ({mod_name}) — 待翻 {len(items)} 条")
+        print(f"\n[{target_locale}] 处理资产包: {filename} ({mod_name}) — 待翻 {len(items)} 条")
 
         for start in range(0, len(items), batch_size):
             batch = items[start : start + batch_size]
@@ -252,12 +252,11 @@ def run_ai_translate(
                     print(f"  [拒绝] {k}: {err}")
                     batch_rejected += 1
                     continue
-                zh_data[k] = val
+                tr_data[k] = val
                 snap_data[k] = src
                 batch_accepted += 1
 
-            # Flush immediately after every batch so progress is never lost
-            write_json(zh_path, zh_data, sort_keys=True)
+            write_json(tr_path, tr_data, sort_keys=True)
             write_json(snap_path, snap_data, sort_keys=True)
             stats["accepted"] += batch_accepted
             stats["rejected"] += batch_rejected
@@ -276,16 +275,18 @@ def main() -> None:
     setup_console_utf8()
     parser = argparse.ArgumentParser(description="批量调用 OpenAI 兼容 API 翻译 todo_translate.json")
     parser.add_argument("--config", type=Path, default=None, help="自定义 config.json 路径")
+    parser.add_argument("--locale", default=None, help="覆盖目标语言代码")
     parser.add_argument("--todo-path", type=Path, default=None, help="自定义 todo_translate.json 路径")
-    parser.add_argument("--api-base", default=None, help="覆盖 API Base URL（如 DeepSeek / Ollama 地址）")
+    parser.add_argument("--api-base", default=None, help="覆盖 API Base URL")
     parser.add_argument("--model", default=None, help="覆盖模型名称")
-    parser.add_argument("--batch-size", type=int, default=None, help="每批翻译条数（默认 30）")
-    parser.add_argument("--only-new", action="store_true", help="只翻新增条目，跳过原文变动条目以便人工复核")
-    parser.add_argument("--packs", nargs="+", default=None, help="仅翻译指定的包目录名")
-    parser.add_argument("--dry-run", action="store_true", help="仅预览批次，不发送实际 API 请求")
+    parser.add_argument("--batch-size", type=int, default=None, help="每批翻译条数")
+    parser.add_argument("--only-new", action="store_true", help="只翻新增条目")
+    parser.add_argument("--packs", nargs="+", default=None, help="仅翻译指定文件名或前缀")
+    parser.add_argument("--dry-run", action="store_true", help="仅预览批次，不发送请求")
     args = parser.parse_args()
     run_ai_translate(
         config_path=args.config,
+        locale_override=args.locale,
         todo_path_override=args.todo_path,
         api_base_override=args.api_base,
         model_override=args.model,

@@ -5,7 +5,7 @@ on:
     branches: [main]
   pull_request:
     paths:
-      - "packs/**"
+      - "Localization/**"
       - "scripts/**"
       - "config.json"
 

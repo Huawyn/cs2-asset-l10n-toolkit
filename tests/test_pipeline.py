@@ -1,4 +1,4 @@
-"""End-to-end tests for the CS2 Asset Localization Toolkit (zero external deps)."""
+"""End-to-end tests for the CS2 Asset Localization Toolkit (multi-language Localization/<locale>/Asset layout)."""
 
 from __future__ import annotations
 
@@ -56,16 +56,13 @@ class PipelineEndToEndTest(unittest.TestCase):
     def test_full_pipeline_extract_diff_todo_translate_lint_build(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            mods_dir = root / "mods_subscribed"
+            mods_dir = root / "pdx_mods"
             mods_dir.mkdir()
 
             # 1) Mod with JSON locale + non-asset key that should be filtered out
             m1 = mods_dir / "81001_2"
             (m1 / "lang").mkdir(parents=True)
-            write_json(
-                m1 / "ModInfo.json",
-                {"displayName": "UK Terraced Houses"},
-            )
+            write_json(m1 / "ModInfo.json", {"displayName": "UK Terraced Houses"})
             write_json(
                 m1 / "lang" / "en-US.json",
                 {
@@ -99,19 +96,19 @@ class PipelineEndToEndTest(unittest.TestCase):
             m3 = mods_dir / "83003_1"
             m3.mkdir()
             (m3 / "l10n.csv").write_text(
-                "Key,en-US,zh-HANS\n"
-                "Assets.NAME[CN_Arch],Chinese Arch,中式牌坊\n",
+                "Key,en-US,zh-HANS\nAssets.NAME[CN_Arch],Chinese Arch,中式牌坊\n",
                 encoding="utf-8",
             )
 
-            # Project config inside temp dir
             cfg_path = root / "config.json"
             write_json(
                 cfg_path,
                 {
                     "cs2_appdata_dir": str(root),
                     "mods_subscribed_dir": str(mods_dir),
-                    "packs_dir": "packs",
+                    "localization_dir": "Localization",
+                    "category_dir": "Asset",
+                    "snapshots_dir": "work/snapshots",
                     "manifest_path": "manifest.json",
                     "glossary_path": "glossary.json",
                     "todo_path": "work/todo_translate.json",
@@ -132,8 +129,9 @@ class PipelineEndToEndTest(unittest.TestCase):
             self.assertEqual(ext_stats["extracted"], 2)
             self.assertEqual(ext_stats["skipped_has_zh"], 1)
             self.assertEqual(ext_stats["total_keys"], 5)
+            self.assertTrue((root / "Localization" / "en-US" / "Asset" / "081001_UK_Terraced_Houses.json").exists())
 
-            # Step 2: Diff in-game dump (adds 1 uncategorized key + enriches prefab name)
+            # Step 2: Diff in-game dump
             write_json(root / "work" / "vanilla_en.json", {"Assets.NAME[Vanilla_Tree]": "Oak Tree"})
             write_json(
                 root / "work" / "all_en.json",
@@ -165,19 +163,16 @@ class PipelineEndToEndTest(unittest.TestCase):
             def fake_llm(_sys: str, _usr: str) -> dict[str, str]:
                 return mock_zh
 
-            tr_stats = mod_translate.run_ai_translate(
-                config_path=cfg_path,
-                translator_fn=fake_llm,
-            )
+            tr_stats = mod_translate.run_ai_translate(config_path=cfg_path, translator_fn=fake_llm)
             self.assertEqual(tr_stats["accepted"], 6)
             self.assertEqual(tr_stats["rejected"], 0)
 
-            # Re-run TODO: should be 0 remaining
+            # Re-run TODO: 0 remaining
             todo2 = mod_todo.run_sync_todo(config_path=cfg_path)
             self.assertEqual(todo2["summary"]["new_todo"], 0)
             self.assertEqual(todo2["summary"]["translated_total"], 6)
 
-            # Step 5: Lint (must pass cleanly with 0 errors, 0 warnings)
+            # Step 5: Lint
             errors, warnings = mod_lint.run_lint(config_path=cfg_path)
             self.assertEqual(errors, [])
             self.assertEqual(warnings, [])
@@ -199,13 +194,20 @@ class PipelineEndToEndTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             cfg_path = root / "config.json"
-            write_json(cfg_path, {"packs_dir": "packs", "target_locale": "zh-HANS"})
+            write_json(
+                cfg_path,
+                {
+                    "localization_dir": "Localization",
+                    "category_dir": "Asset",
+                    "target_locale": "zh-HANS",
+                },
+            )
 
-            write_json(root / "packs" / "1001_A" / "en-US.json", {"Assets.NAME[X]": "Test {0}"})
-            write_json(root / "packs" / "1001_A" / "zh-HANS.json", {"Assets.NAME[X]": "测试 丢了占位符"})
+            write_json(root / "Localization" / "en-US" / "Asset" / "001001_A.json", {"Assets.NAME[X]": "Test {0}"})
+            write_json(root / "Localization" / "zh-HANS" / "Asset" / "001001_A.json", {"Assets.NAME[X]": "测试 丢了占位符"})
 
-            write_json(root / "packs" / "1002_B" / "en-US.json", {"Assets.NAME[X]": "Test {0}"})
-            write_json(root / "packs" / "1002_B" / "zh-HANS.json", {"Assets.NAME[X]": "测试 {0}"})
+            write_json(root / "Localization" / "en-US" / "Asset" / "001002_B.json", {"Assets.NAME[X]": "Test {0}"})
+            write_json(root / "Localization" / "zh-HANS" / "Asset" / "001002_B.json", {"Assets.NAME[X]": "测试 {0}"})
 
             errors, _warnings = mod_lint.run_lint(config_path=cfg_path)
             self.assertTrue(any("占位符不匹配" in e for e in errors))

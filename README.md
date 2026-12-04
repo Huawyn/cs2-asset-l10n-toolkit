@@ -5,7 +5,7 @@
 * **官方模组订阅页面**：[点击订阅（模组编号：170667）](https://mods.paradoxplaza.com/mods/170667/Windows)
 * **官方论坛讨论与许愿帖**：[前往 Paradox 官方论坛讨论区](https://forum.paradoxplaza.com/forum/threads/mod-asset-packs-multi-language-localization-collection-id-170667.1953150/)
 * **完整已覆盖外文资产清单**：[查看全部 135 个已收录资产包（COVERAGE.md）](./COVERAGE.md)
-* **所有分包词典源码目录**：[`packs/`](./packs)
+* **所有分语种词典源码目录**：[`Localization/`](./Localization)（按 `语言代码/Asset/模组编号_名称.json` 有序归档）
 
 ---
 
@@ -29,7 +29,7 @@
 ## 缺失资产许愿 & 翻译纠错
 
 * **想补充某个热门外文资产或投票新语种？** 可直接在 [Paradox 官方论坛帖](https://forum.paradoxplaza.com/forum/threads/mod-asset-packs-multi-language-localization-collection-id-170667.1953150/) 回复，或点击本仓库上方 **Issues → New Issue** 选择 **“许愿补充新外文资产汉化”**，贴出模组链接或数字编号即可！
-* **发现错别字或更好的译法？** 欢迎提交 **“翻译纠错或术语建议”**，或者直接修改 [`packs/`](./packs) 对应资产包下的译文文件发起 Pull Request（每次提交会自动运行格式与占位符校验）。
+* **发现错别字或更好的译法？** 欢迎提交 **“翻译纠错或术语建议”**，或者直接修改 [`Localization/`](./Localization) 下对应语种和资产包的 `.json` 文件发起 Pull Request（每次提交会自动运行格式与占位符校验）。
 
 ---
 
@@ -46,7 +46,7 @@
 ## 仓库目录说明
 
 * [`COVERAGE.md`](./COVERAGE.md)：自动生成的已覆盖资产模组清单与翻译进度表
-* [`packs/`](./packs)：按模组数字编号拆分的独立词典目录（每个资产包独立管理）
+* [`Localization/`](./Localization)：按 `语言代码 / Asset / 模组ID_名称.json` 分级归档的多语言词典目录（如 `Localization/en-US/Asset/`、`Localization/zh-HANS/Asset/`，后续扩展 `zh-HANT/`、`ja-JP/` 等）
 * [`glossary.json`](./glossary.json)：依据《都市：天际线 2》本体官方词典整理的术语对照表
 * [`mod/`](./mod)：基于 I18n EveryWhere 的极简语言包发布工程
 * [`scripts/`](./scripts)：自动化提取、增量比对、批量初翻、质检与合并脚本（使用文档见 [`TOOLKIT_GUIDE.md`](./TOOLKIT_GUIDE.md)）

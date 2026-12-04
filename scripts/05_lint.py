@@ -1,12 +1,13 @@
-"""Step 5: Automated translation quality linter (CI-ready).
+"""Step 5: Automated multi-language translation quality linter (CI-ready).
 
-Checks:
+Checks every target locale under Localization/<locale>/Asset/*.json against
+Localization/en-US/Asset/*.json:
   1. UTF-8 without BOM & valid JSON dictionary
   2. No empty/whitespace-only translations
   3. Exact placeholder parity ({0}, {VALUE}, %s, etc.)
   4. Exact rich-text tag parity (<br>, <b>, etc.)
-  5. Cross-pack duplicate Key conflict detection (same Key with conflicting Chinese values)
-  6. Warnings for untranslated (identical to English) entries and orphan keys
+  5. Cross-pack duplicate Key conflict detection within each locale
+  6. Warnings for untranslated entries and orphan keys
 """
 
 from __future__ import annotations
@@ -23,8 +24,10 @@ if __package__ in (None, ""):
 from scripts.common import (
     extract_placeholders,
     extract_tags,
+    get_locale_asset_dir,
     has_utf8_bom,
-    list_pack_dirs,
+    list_source_files,
+    list_target_locales,
     load_config,
     read_json,
     setup_console_utf8,
@@ -35,91 +38,94 @@ LATIN_LETTERS_RE = re.compile(r"[A-Za-z]{4,}")
 
 def run_lint(
     config_path: Optional[Path] = None,
+    locale_override: Optional[str] = None,
     strict: bool = False,
 ) -> Tuple[List[str], List[str]]:
     cfg = load_config(config_path)
-    paths = cfg["_paths"]
-    packs_dir: Path = paths["packs_dir"]
-    target_locale: str = cfg.get("target_locale", "zh-HANS")
+    src_files = list_source_files(cfg)
+    locales = [locale_override] if locale_override else list_target_locales(cfg)
+    if not locales:
+        locales = [cfg.get("target_locale", "zh-HANS")]
 
     errors: List[str] = []
     warnings: List[str] = []
 
-    # key -> (pack_name, translation)
-    seen_keys: Dict[str, Tuple[str, str]] = {}
-    pack_dirs = list_pack_dirs(packs_dir)
-
-    for pack_dir in pack_dirs:
-        en_path = pack_dir / "en-US.json"
-        zh_path = pack_dir / f"{target_locale}.json"
-        pack_label = pack_dir.name
-
+    en_cache: Dict[str, Dict[str, str]] = {}
+    for sf in src_files:
         try:
-            en_data = read_json(en_path)
+            en_cache[sf.name] = read_json(sf)
         except Exception as exc:
-            errors.append(f"[{pack_label}] en-US.json 无法解析: {exc}")
-            continue
+            errors.append(f"[en-US/{sf.name}] 无法解析: {exc}")
 
-        if not zh_path.exists():
-            warnings.append(f"[{pack_label}] 缺少 {target_locale}.json")
-            continue
+    for locale in locales:
+        target_dir = get_locale_asset_dir(cfg, locale)
+        seen_keys: Dict[str, Tuple[str, str]] = {}
 
-        if has_utf8_bom(zh_path):
-            errors.append(f"[{pack_label}] {target_locale}.json 包含 UTF-8 BOM，请保存为无 BOM 格式")
-
-        try:
-            zh_data = read_json(zh_path)
-        except Exception as exc:
-            errors.append(f"[{pack_label}] {target_locale}.json JSON 语法错误: {exc}")
-            continue
-
-        if not isinstance(zh_data, dict):
-            errors.append(f"[{pack_label}] {target_locale}.json 根节点必须是对象字典")
-            continue
-
-        for k, zh_val in zh_data.items():
-            if not isinstance(k, str) or not isinstance(zh_val, str):
-                errors.append(f"[{pack_label}] 非法键值对类型: {k!r}")
+        for sf in src_files:
+            fname = sf.name
+            en_data = en_cache.get(fname)
+            if en_data is None:
                 continue
 
-            if not zh_val.strip():
-                errors.append(f"[{pack_label}] 译文为空字符串: {k}")
+            tr_path = target_dir / fname
+            label = f"{locale}/{fname}"
+
+            if not tr_path.exists():
+                warnings.append(f"[{label}] 缺少译文文件")
                 continue
 
-            if k not in en_data:
-                warnings.append(f"[{pack_label}] 孤儿词条（en-US.json 中已不存在）: {k}")
+            if has_utf8_bom(tr_path):
+                errors.append(f"[{label}] 包含 UTF-8 BOM，请保存为无 BOM 格式")
+
+            try:
+                tr_data = read_json(tr_path)
+            except Exception as exc:
+                errors.append(f"[{label}] JSON 语法错误: {exc}")
                 continue
 
-            en_val = en_data[k]
-            en_ph = extract_placeholders(en_val)
-            zh_ph = extract_placeholders(zh_val)
-            if en_ph != zh_ph:
-                errors.append(
-                    f"[{pack_label}] 占位符不匹配 {k}: 原文={en_ph}, 译文={zh_ph}"
-                )
+            if not isinstance(tr_data, dict):
+                errors.append(f"[{label}] 根节点必须是对象字典")
+                continue
 
-            en_tags = extract_tags(en_val)
-            zh_tags = extract_tags(zh_val)
-            if en_tags != zh_tags:
-                errors.append(
-                    f"[{pack_label}] 富文本标签不匹配 {k}: 原文={en_tags}, 译文={zh_tags}"
-                )
+            for k, tr_val in tr_data.items():
+                if not isinstance(k, str) or not isinstance(tr_val, str):
+                    errors.append(f"[{label}] 非法键值对类型: {k!r}")
+                    continue
 
-            if zh_val.strip() == en_val.strip() and LATIN_LETTERS_RE.search(en_val):
-                warnings.append(f"[{pack_label}] 疑似未翻译（与英文原文完全一致）: {k} = {zh_val!r}")
+                if not tr_val.strip():
+                    errors.append(f"[{label}] 译文为空字符串: {k}")
+                    continue
 
-            prev = seen_keys.get(k)
-            if prev is not None and prev[1] != zh_val:
-                errors.append(
-                    f"[跨包冲突] Key={k} 在 {prev[0]} ({prev[1]!r}) 与 {pack_label} ({zh_val!r}) 中译文不一致"
-                )
-            else:
-                seen_keys[k] = (pack_label, zh_val)
+                if k not in en_data:
+                    warnings.append(f"[{label}] 孤儿词条（en-US 中已不存在）: {k}")
+                    continue
+
+                en_val = en_data[k]
+                en_ph = extract_placeholders(en_val)
+                tr_ph = extract_placeholders(tr_val)
+                if en_ph != tr_ph:
+                    errors.append(f"[{label}] 占位符不匹配 {k}: 原文={en_ph}, 译文={tr_ph}")
+
+                en_tags = extract_tags(en_val)
+                tr_tags = extract_tags(tr_val)
+                if en_tags != tr_tags:
+                    errors.append(f"[{label}] 富文本标签不匹配 {k}: 原文={en_tags}, 译文={tr_tags}")
+
+                if tr_val.strip() == en_val.strip() and LATIN_LETTERS_RE.search(en_val):
+                    warnings.append(f"[{label}] 疑似未翻译（与英文原文完全一致）: {k} = {tr_val!r}")
+
+                prev = seen_keys.get(k)
+                if prev is not None and prev[1] != tr_val:
+                    errors.append(
+                        f"[{locale} 跨包冲突] Key={k} 在 {prev[0]} ({prev[1]!r}) 与 {fname} ({tr_val!r}) 中译文不一致"
+                    )
+                else:
+                    seen_keys[k] = (fname, tr_val)
+
+        print(f"[{locale}] 质检扫描: {len(src_files)} 个资产包，{len(seen_keys)} 条唯一已翻词条。")
 
     print(
-        f"质检完成: 共检查 {len(pack_dirs)} 个资产包，{len(seen_keys)} 条唯一已翻词条。\n"
-        f"  - 错误 (Errors): {len(errors)}\n"
-        f"  - 警告 (Warnings): {len(warnings)}"
+        f"质检汇总: 错误 (Errors)={len(errors)}，警告 (Warnings)={len(warnings)}"
     )
     if errors:
         print("\n=== 错误列表 ===")
@@ -139,11 +145,16 @@ def run_lint(
 
 def main() -> None:
     setup_console_utf8()
-    parser = argparse.ArgumentParser(description="检查所有资产包翻译质量与跨包冲突（支持 CI）")
+    parser = argparse.ArgumentParser(description="检查所有语种与资产包的翻译质量及跨包冲突（支持 CI）")
     parser.add_argument("--config", type=Path, default=None, help="自定义 config.json 路径")
-    parser.add_argument("--strict", action="store_true", help="将 Warning 也视为失败（返回非 0 退出码）")
+    parser.add_argument("--locale", default=None, help="仅检查指定语种（默认检查 Localization/ 下所有目标语种）")
+    parser.add_argument("--strict", action="store_true", help="将 Warning 也视为失败")
     args = parser.parse_args()
-    errors, _warnings = run_lint(config_path=args.config, strict=args.strict)
+    errors, _warnings = run_lint(
+        config_path=args.config,
+        locale_override=args.locale,
+        strict=args.strict,
+    )
     if errors:
         sys.exit(1)
 

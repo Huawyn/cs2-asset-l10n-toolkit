@@ -1,4 +1,23 @@
-"""Shared configuration, path resolution, JSON I/O, and localization helpers."""
+"""Shared configuration, path resolution, JSON I/O, and localization helpers.
+
+Directory layout (multi-language I18n EveryWhere style):
+  Localization/
+    en-US/
+      Asset/
+        084644_SubwayFreedomAssetPack.json
+        112128_Street-Lights.json
+    zh-HANS/
+      Asset/
+        084644_SubwayFreedomAssetPack.json
+        112128_Street-Lights.json
+    zh-HANT/
+      Asset/
+        ...
+  work/
+    snapshots/
+      zh-HANS/
+        112128_Street-Lights.json
+"""
 
 from __future__ import annotations
 
@@ -21,6 +40,7 @@ TAG_RE = re.compile(
 )
 MOD_FOLDER_RE = re.compile(r"^(\d+)_(\d+)$")
 INVALID_FILENAME_CHARS_RE = re.compile(r'[<>:"/\\|?*\x00-\x1f]')
+TRAILING_HEX_HASH_RE = re.compile(r"_[0-9a-fA-F]{12,}$")
 
 
 def setup_console_utf8() -> None:
@@ -67,15 +87,22 @@ def load_config(config_path: Optional[Path] = None) -> Dict[str, Any]:
         pdx_mods_dir = cs2_appdata / ".cache" / "Mods" / "pdx_mods"
         legacy_mods_dir = cs2_appdata / ".cache" / "Mods" / "mods_subscribed"
         mods_subscribed = pdx_mods_dir if pdx_mods_dir.exists() else legacy_mods_dir
+
     local_mod_raw = data.get("local_mod_output_dir") or ""
     local_mod_output = expand_path(local_mod_raw, base_dir) if local_mod_raw else None
+
+    localization_dir = expand_path(data.get("localization_dir", "Localization"), base_dir)
+    category_dir = str(data.get("category_dir", "Asset"))
+    snapshots_dir = expand_path(data.get("snapshots_dir", "work/snapshots"), base_dir)
 
     data["_paths"] = {
         "project_root": base_dir,
         "cs2_appdata_dir": cs2_appdata,
         "mods_subscribed_dir": mods_subscribed,
         "local_mod_output_dir": local_mod_output,
-        "packs_dir": expand_path(data.get("packs_dir", "packs"), base_dir),
+        "localization_dir": localization_dir,
+        "category_dir": category_dir,
+        "snapshots_dir": snapshots_dir,
         "manifest_path": expand_path(data.get("manifest_path", "manifest.json"), base_dir),
         "glossary_path": expand_path(data.get("glossary_path", "glossary.json"), base_dir),
         "todo_path": expand_path(data.get("todo_path", "work/todo_translate.json"), base_dir),
@@ -90,7 +117,6 @@ def load_config(config_path: Optional[Path] = None) -> Dict[str, Any]:
 
 def read_json(path: Path) -> Any:
     raw_bytes = path.read_bytes()
-    # Accept UTF-8 with or without BOM when reading third-party mod files
     text = raw_bytes.decode("utf-8-sig")
     return json.loads(text)
 
@@ -105,10 +131,6 @@ def write_json(path: Path, data: Any, sort_keys: bool = True) -> None:
 def has_utf8_bom(path: Path) -> bool:
     with path.open("rb") as f:
         return f.read(3) == b"\xef\xbb\xbf"
-
-
-def is_asset_key(key: str, prefixes: Iterable[str]) -> bool:
-    return any(key.startswith(prefix) for prefix in prefixes)
 
 
 def filter_asset_entries(
@@ -132,13 +154,21 @@ def extract_tags(text: str) -> List[str]:
     return sorted(TAG_RE.findall(text))
 
 
-def sanitize_slug(name: str, max_len: int = 48) -> str:
+def sanitize_slug(name: str, max_len: int = 44) -> str:
     cleaned = INVALID_FILENAME_CHARS_RE.sub("_", name).strip(" ._-")
     cleaned = re.sub(r"\s+", "_", cleaned)
     cleaned = re.sub(r"_+", "_", cleaned)
+    cleaned = TRAILING_HEX_HASH_RE.sub("", cleaned)
     if not cleaned:
         return "unnamed"
     return cleaned[:max_len].rstrip("_")
+
+
+def format_pack_filename(mod_id: str, display_name: str) -> str:
+    """Format zero-padded mod_id + clean slug so files sort strictly by numeric Mod ID."""
+    prefix = f"{int(mod_id):06d}" if str(mod_id).isdigit() else sanitize_slug(str(mod_id), 16)
+    slug = sanitize_slug(display_name)
+    return f"{prefix}_{slug}.json"
 
 
 def parse_mod_folder_name(folder_name: str) -> Optional[Tuple[str, str]]:
@@ -162,9 +192,29 @@ def save_manifest(manifest_path: Path, manifest: Dict[str, Any]) -> None:
     write_json(manifest_path, manifest, sort_keys=True)
 
 
-def list_pack_dirs(packs_dir: Path) -> List[Path]:
-    if not packs_dir.exists():
+def get_locale_asset_dir(cfg: Dict[str, Any], locale: str) -> Path:
+    paths = cfg["_paths"]
+    return paths["localization_dir"] / locale / paths["category_dir"]
+
+
+def get_snapshot_path(cfg: Dict[str, Any], locale: str, filename: str) -> Path:
+    return cfg["_paths"]["snapshots_dir"] / locale / filename
+
+
+def list_source_files(cfg: Dict[str, Any], source_locale: str = "en-US") -> List[Path]:
+    src_dir = get_locale_asset_dir(cfg, source_locale)
+    if not src_dir.exists():
         return []
-    return sorted(
-        p for p in packs_dir.iterdir() if p.is_dir() and (p / "en-US.json").exists()
-    )
+    return sorted(p for p in src_dir.iterdir() if p.is_file() and p.suffix.lower() == ".json")
+
+
+def list_target_locales(cfg: Dict[str, Any], source_locale: str = "en-US") -> List[str]:
+    loc_dir: Path = cfg["_paths"]["localization_dir"]
+    cat_dir: str = cfg["_paths"]["category_dir"]
+    if not loc_dir.exists():
+        return []
+    locales = []
+    for entry in sorted(loc_dir.iterdir()):
+        if entry.is_dir() and entry.name != source_locale and (entry / cat_dir).is_dir():
+            locales.append(entry.name)
+    return locales
