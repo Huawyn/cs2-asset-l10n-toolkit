@@ -340,14 +340,118 @@ def extract_dll_embedded_jsons(raw: bytes) -> Tuple[Dict[str, str], bool]:
     return merged, has_working_zh
 
 
+def _decode_il_instructions(il: bytes) -> List[Tuple[int, int, Optional[int]]]:
+    """Decode ECMA-335 IL bytecodes into (offset, opcode, operand_int) tuples.
+
+    Supports all standard 1-byte and 0xFE 2-byte opcodes so token scanning never
+    misaligns on operand bytes.
+    """
+    # Inline operand byte widths for 1-byte opcodes (default 0 for unlisted single-byte ops)
+    # 1-byte operand: short branch, short var/arg, ldc.i4.s
+    ops_1b = {
+        0x0E, 0x0F, 0x10, 0x11, 0x12, 0x13, 0x1F,
+        0x2B, 0x2C, 0x2D, 0x2E, 0x2F, 0x30, 0x31, 0x32, 0x33, 0x34, 0x35, 0x36, 0x37,
+        0xDE,
+    }
+    # 4-byte operand: i4, r4, branch, call, callvirt, ldstr, tokens, etc.
+    ops_4b = {
+        0x20, 0x22, 0x27, 0x28, 0x29,
+        0x38, 0x39, 0x3A, 0x3B, 0x3C, 0x3D, 0x3E, 0x3F, 0x40, 0x41, 0x42, 0x43, 0x44,
+        0x6F, 0x70, 0x71, 0x72, 0x73, 0x74, 0x75, 0x79, 0x7B, 0x7C, 0x7D, 0x7E, 0x7F,
+        0x80, 0x81, 0x8C, 0x8D, 0x8F, 0xA3, 0xA4, 0xA5, 0xC2, 0xC6, 0xD0, 0xDD,
+    }
+    # 8-byte operand: ldc.i8, ldc.r8
+    ops_8b = {0x21, 0x23}
+    # 2-byte 0xFE opcodes
+    fe_ops_2b = {0x09, 0x0A, 0x0B, 0x0C, 0x0D, 0x0E}
+    fe_ops_4b = {0x06, 0x07, 0x15, 0x16, 0x1C}
+    fe_ops_1b = {0x12, 0x19}
+
+    out: List[Tuple[int, int, Optional[int]]] = []
+    i = 0
+    n = len(il)
+    while i < n:
+        op = il[i]
+        off = i
+        i += 1
+        if op == 0xFE and i < n:
+            op2 = il[i]
+            i += 1
+            full_op = 0xFE00 | op2
+            if op2 in fe_ops_1b and i + 1 <= n:
+                out.append((off, full_op, il[i]))
+                i += 1
+            elif op2 in fe_ops_2b and i + 2 <= n:
+                out.append((off, full_op, struct.unpack_from("<H", il, i)[0]))
+                i += 2
+            elif op2 in fe_ops_4b and i + 4 <= n:
+                out.append((off, full_op, struct.unpack_from("<I", il, i)[0]))
+                i += 4
+            else:
+                out.append((off, full_op, None))
+        elif op == 0x45 and i + 4 <= n:  # switch
+            cnt = struct.unpack_from("<I", il, i)[0]
+            out.append((off, op, cnt))
+            i += 4 + cnt * 4
+        elif op in ops_1b and i + 1 <= n:
+            val = struct.unpack_from("<b", il, i)[0] if op == 0x1F else il[i]
+            out.append((off, op, val))
+            i += 1
+        elif op in ops_4b and i + 4 <= n:
+            out.append((off, op, struct.unpack_from("<I", il, i)[0]))
+            i += 4
+        elif op in ops_8b and i + 8 <= n:
+            out.append((off, op, None))
+            i += 8
+        else:
+            out.append((off, op, None))
+    return out
+
+
+def _fnv1a_32_utf16(text: str) -> int:
+    h = 0x811C9DC5
+    for ch in text:
+        h = ((h ^ ord(ch)) * 0x01000193) & 0xFFFFFFFF
+    return h
+
+
 def extract_dll_options_locale(dll_path: Path, raw: bytes) -> Dict[str, str]:
-    """Extract CS2 ModSetting Options.* localization keys directly from .NET IL (LocaleEN)."""
+    """Extract CS2 ModSetting Options.* / Assets.* localization keys directly from .NET IL.
+
+    Supports:
+      - Direct ModSetting calls: GetSettingsLocaleID, GetOptionTabLocaleID,
+        GetOptionGroupLocaleID, GetOptionLabelLocaleID, GetOptionDescLocaleID,
+        GetOptionWarningLocaleID, GetBindingMapLocaleID, GetBindingKeyLocaleID,
+        GetEnumValueLocaleID<TEnum>
+      - C# local helper methods in LocaleEN (e.g. <ReadEntries>g__Tab / Group / Option / Asset)
+      - Literal string.Concat descriptions & direct dict.Add(literalKey, literalVal)
+      - FNV-1a Curbside.Text[xxxxxxxx] Localized(...) strings when present
+    """
     bsjb = raw.find(b"BSJB")
     if bsjb < 0 or bsjb + 20 > len(raw):
         return {}
     try:
+        # Parse PE sections so MethodDef RVAs map accurately to file offsets
+        pe_off = struct.unpack_from("<I", raw, 0x3C)[0]
+        num_sec = struct.unpack_from("<H", raw, pe_off + 6)[0]
+        opt_sz = struct.unpack_from("<H", raw, pe_off + 20)[0]
+        sec_off = pe_off + 24 + opt_sz
+        sections: List[Tuple[int, int, int]] = []
+        for s_i in range(num_sec):
+            o = sec_off + s_i * 40
+            vsize, va, rsize, rptr = struct.unpack_from("<IIII", raw, o + 8)
+            sections.append((va, max(vsize, rsize), rptr))
+
+        def rva_to_off(rva: int) -> Optional[int]:
+            if rva == 0:
+                return None
+            for va, sz, rp in sections:
+                if va <= rva < va + sz:
+                    return rp + (rva - va)
+            return None
+
         ver_len = struct.unpack_from("<I", raw, bsjb + 12)[0]
-        pos = bsjb + 16 + ver_len
+        pos = (bsjb + 16 + ver_len + 3) & ~3
         _, num_streams = struct.unpack_from("<HH", raw, pos)
         pos += 4
         streams: Dict[str, Tuple[int, int]] = {}
@@ -359,39 +463,47 @@ def extract_dll_options_locale(dll_path: Path, raw: bytes) -> Dict[str, str]:
             pos = (end + 4) & ~3
             streams[name] = (bsjb + off, sz)
 
-        if "#~" not in streams or "#Strings" not in streams or "#US" not in streams:
+        if "#~" not in streams or "#Strings" not in streams or "#US" not in streams or "#Blob" not in streams:
             return {}
 
         st_off, _ = streams["#Strings"]
         us_off, us_sz = streams["#US"]
+        blob_off, blob_sz = streams["#Blob"]
 
         def get_str(idx: int) -> str:
             end = raw.index(b"\x00", st_off + idx)
             return raw[st_off + idx : end].decode("utf-8", errors="replace")
 
+        def read_compressed_uint(buf_off: int) -> Tuple[int, int]:
+            b0 = raw[buf_off]
+            if (b0 & 0x80) == 0:
+                return b0, buf_off + 1
+            if (b0 & 0xC0) == 0x80:
+                return ((b0 & 0x3F) << 8) | raw[buf_off + 1], buf_off + 2
+            val = (
+                ((b0 & 0x1F) << 24)
+                | (raw[buf_off + 1] << 16)
+                | (raw[buf_off + 2] << 8)
+                | raw[buf_off + 3]
+            )
+            return val, buf_off + 4
+
         def read_us(token: int) -> Optional[str]:
             idx = token & 0x00FFFFFF
             i = us_off + idx
-            if i >= us_off + us_sz:
+            if idx <= 0 or i >= us_off + us_sz:
                 return None
-            b0 = raw[i]
-            if (b0 & 0x80) == 0:
-                slen = b0
-                i += 1
-            elif (b0 & 0xC0) == 0x80:
-                slen = ((b0 & 0x3F) << 8) | raw[i + 1]
-                i += 2
-            else:
-                slen = (
-                    ((b0 & 0x1F) << 24)
-                    | (raw[i + 1] << 16)
-                    | (raw[i + 2] << 8)
-                    | raw[i + 3]
-                )
-                i += 4
-            if slen <= 1 or i + slen - 1 > us_off + us_sz:
+            slen, data_start = read_compressed_uint(i)
+            if slen <= 1 or data_start + slen - 1 > us_off + us_sz:
                 return ""
-            return raw[i : i + slen - 1].decode("utf-16le", errors="replace")
+            return raw[data_start : data_start + slen - 1].decode("utf-16le", errors="replace")
+
+        def read_blob(idx: int) -> bytes:
+            i = blob_off + idx
+            if idx <= 0 or i >= blob_off + blob_sz:
+                return b""
+            blen, data_start = read_compressed_uint(i)
+            return raw[data_start : data_start + blen]
 
         t_off, _ = streams["#~"]
         heap_sizes = raw[t_off + 6]
@@ -405,11 +517,10 @@ def extract_dll_options_locale(dll_path: Path, raw: bytes) -> Dict[str, str]:
 
         str_sz = 4 if (heap_sizes & 1) else 2
         guid_sz = 4 if (heap_sizes & 2) else 2
-        blob_sz = 4 if (heap_sizes & 4) else 2
+        blob_sz_w = 4 if (heap_sizes & 4) else 2
 
-        def ridx(off: int, sz: int) -> Tuple[int, int]:
-            val = struct.unpack_from("<I", raw, off)[0] if sz == 4 else struct.unpack_from("<H", raw, off)[0]
-            return val, off + sz
+        def rd(off: int, sz: int) -> int:
+            return struct.unpack_from("<I", raw, off)[0] if sz == 4 else struct.unpack_from("<H", raw, off)[0]
 
         def cidx_sz(tables: List[int], bits: int) -> int:
             return 4 if max(rc.get(t, 0) for t in tables) >= (1 << (16 - bits)) else 2
@@ -417,113 +528,477 @@ def extract_dll_options_locale(dll_path: Path, raw: bytes) -> Dict[str, str]:
         def tidx_sz(t: int) -> int:
             return 4 if rc.get(t, 0) >= 65536 else 2
 
-        p += rc.get(0, 0) * (2 + str_sz + guid_sz * 3)
-        rs_sz = cidx_sz([0, 0x1A, 0x23, 1], 2)
-        type_refs: List[Tuple[str, str]] = []
-        for _ in range(rc.get(1, 0)):
-            p += rs_sz
-            ni, p = ridx(p, str_sz)
-            nsi, p = ridx(p, str_sz)
-            type_refs.append((get_str(nsi), get_str(ni)))
-
-        tdor_sz = cidx_sz([2, 1, 0x1B], 2)
-        type_defs: List[Tuple[str, str, str]] = []
-        for _ in range(rc.get(2, 0)):
-            p += 4
-            ni, p = ridx(p, str_sz)
-            nsi, p = ridx(p, str_sz)
-            ext, p = ridx(p, tdor_sz)
-            p += tidx_sz(4) + tidx_sz(6)
-            ext_tag = ext & 3
-            ext_row = ext >> 2
-            base_name = type_refs[ext_row - 1][1] if (ext_tag == 1 and 1 <= ext_row <= len(type_refs)) else ""
-            type_defs.append((get_str(nsi), get_str(ni), base_name))
-
-        p += rc.get(3, 0) * tidx_sz(4)
-        p += rc.get(4, 0) * (2 + str_sz + blob_sz)
-        p += rc.get(5, 0) * tidx_sz(6)
-        p += rc.get(6, 0) * (4 + 2 + 2 + str_sz + blob_sz + tidx_sz(8))
-        p += rc.get(7, 0) * tidx_sz(8)
-        p += rc.get(8, 0) * (2 + 2 + str_sz)
-
-        ifaces: List[Tuple[int, str]] = []
-        for _ in range(rc.get(9, 0)):
-            cls, p = ridx(p, tidx_sz(2))
-            ifc, p = ridx(p, tdor_sz)
-            tag = ifc & 3
-            row = ifc >> 2
-            iname = type_refs[row - 1][1] if (tag == 1 and 1 <= row <= len(type_refs)) else ""
-            ifaces.append((cls, iname))
-
-        mrp_sz = cidx_sz([2, 1, 0x1A, 6, 0x1B], 3)
-        target_methods = {
-            "GetSettingsLocaleID",
-            "GetOptionTabLocaleID",
-            "GetOptionGroupLocaleID",
-            "GetOptionLabelLocaleID",
-            "GetOptionDescLocaleID",
+        row_sizes = {
+            0x00: 2 + str_sz + guid_sz * 3,
+            0x01: cidx_sz([0x00, 0x1A, 0x23, 0x01], 2) + str_sz * 2,
+            0x02: 4 + str_sz * 2 + cidx_sz([0x02, 0x01, 0x1B], 2) + tidx_sz(0x04) + tidx_sz(0x06),
+            0x03: tidx_sz(0x04),
+            0x04: 2 + str_sz + blob_sz_w,
+            0x05: tidx_sz(0x06),
+            0x06: 4 + 2 + 2 + str_sz + blob_sz_w + tidx_sz(0x08),
+            0x07: tidx_sz(0x08),
+            0x08: 2 + 2 + str_sz,
+            0x09: tidx_sz(0x02) + cidx_sz([0x02, 0x01, 0x1B], 2),
+            0x0A: cidx_sz([0x02, 0x01, 0x1A, 0x06, 0x1B], 3) + str_sz + blob_sz_w,
+            0x0B: 2 + cidx_sz([0x04, 0x08, 0x17], 2) + blob_sz_w,
+            0x0C: cidx_sz(
+                [0x06, 0x04, 0x01, 0x02, 0x08, 0x09, 0x0A, 0x00, 0x0E, 0x17, 0x14, 0x11, 0x1A, 0x1B, 0x20, 0x23, 0x26, 0x27, 0x28, 0x2A, 0x2C, 0x2B],
+                5,
+            )
+            + cidx_sz([0x06, 0x0A], 3)
+            + blob_sz_w,
+            0x0D: cidx_sz([0x04, 0x08], 1) + blob_sz_w,
+            0x0E: 2 + cidx_sz([0x02, 0x06, 0x20], 2) + blob_sz_w,
+            0x0F: 2 + 4 + tidx_sz(0x02),
+            0x10: 4 + tidx_sz(0x04),
+            0x11: blob_sz_w,
+            0x12: tidx_sz(0x02) + tidx_sz(0x14),
+            0x13: tidx_sz(0x14),
+            0x14: 2 + str_sz + cidx_sz([0x02, 0x01, 0x1B], 2),
+            0x15: tidx_sz(0x02) + tidx_sz(0x17),
+            0x16: tidx_sz(0x17),
+            0x17: 2 + str_sz + blob_sz_w,
+            0x18: 2 + tidx_sz(0x06) + cidx_sz([0x14, 0x17], 1),
+            0x19: tidx_sz(0x02) + cidx_sz([0x06, 0x0A], 1) + cidx_sz([0x06, 0x0A], 1),
+            0x1A: str_sz,
+            0x1B: blob_sz_w,
+            0x1C: 2 + cidx_sz([0x04, 0x06], 1) + str_sz + tidx_sz(0x1A),
+            0x1D: 4 + tidx_sz(0x04),
+            0x20: 4 + 8 + 4 + blob_sz_w + str_sz * 2,
+            0x21: 4,
+            0x22: 4 + 4 + 4,
+            0x23: 8 + 4 + blob_sz_w + str_sz * 2 + blob_sz_w,
+            0x24: 4 + tidx_sz(0x23),
+            0x25: 4 + 4 + 4 + tidx_sz(0x23),
+            0x26: 4 + str_sz + blob_sz_w,
+            0x27: 4 + 4 + str_sz * 2 + cidx_sz([0x26, 0x23, 0x27], 2),
+            0x28: 4 + 4 + str_sz + cidx_sz([0x26, 0x23, 0x27], 2),
+            0x29: tidx_sz(0x02) * 2,
+            0x2A: 2 + 2 + cidx_sz([0x02, 0x06], 1) + str_sz,
+            0x2B: cidx_sz([0x06, 0x0A], 1) + blob_sz_w,
         }
-        member_ref_tokens: Dict[int, str] = {}
-        for row_i in range(1, rc.get(10, 0) + 1):
-            p += mrp_sz
-            ni, p = ridx(p, str_sz)
-            p += blob_sz
-            mname = get_str(ni)
-            if mname in target_methods:
-                member_ref_tokens[0x0A000000 | row_i] = mname
+        offs: Dict[int, int] = {}
+        cur = p
+        for tid in range(0x2C):
+            if tid in rc:
+                offs[tid] = cur
+                cur += rc[tid] * row_sizes[tid]
 
-        if not member_ref_tokens:
-            return {}
+        # TypeRef (0x01)
+        type_refs: List[Tuple[str, str]] = []
+        if 0x01 in offs:
+            rs_sz = cidx_sz([0x00, 0x1A, 0x23, 0x01], 2)
+            for i in range(rc[0x01]):
+                o = offs[0x01] + i * row_sizes[0x01]
+                ni = rd(o + rs_sz, str_sz)
+                nsi = rd(o + rs_sz + str_sz, str_sz)
+                type_refs.append((get_str(nsi), get_str(ni)))
+
+        # Field (0x04)
+        field_names: Dict[int, str] = {}
+        if 0x04 in offs:
+            for i in range(1, rc[0x04] + 1):
+                o = offs[0x04] + (i - 1) * row_sizes[0x04]
+                field_names[i] = get_str(rd(o + 2, str_sz))
+
+        # Constant (0x0B) -> Field row -> int/str value
+        field_constants: Dict[int, Any] = {}
+        if 0x0B in offs:
+            p_sz = cidx_sz([0x04, 0x08, 0x17], 2)
+            for i in range(rc[0x0B]):
+                o = offs[0x0B] + i * row_sizes[0x0B]
+                ctype = raw[o]
+                parent = rd(o + 2, p_sz)
+                bidx = rd(o + 2 + p_sz, blob_sz_w)
+                if (parent & 3) == 0:  # Field
+                    frow = parent >> 2
+                    bval = read_blob(bidx)
+                    if ctype == 0x0E:  # STRING
+                        field_constants[frow] = bval.decode("utf-16le", errors="replace")
+                    elif ctype == 0x08 and len(bval) == 4:  # I4
+                        field_constants[frow] = struct.unpack("<i", bval)[0]
+                    elif ctype == 0x05 and len(bval) == 1:  # U1
+                        field_constants[frow] = bval[0]
+                    elif ctype == 0x06 and len(bval) == 2:  # I2
+                        field_constants[frow] = struct.unpack("<h", bval)[0]
+
+        # TypeDef (0x02)
+        tdor_sz = cidx_sz([0x02, 0x01, 0x1B], 2)
+        type_defs: List[Tuple[str, str, str, int, int, int, int]] = []
+        if 0x02 in offs:
+            n_td = rc[0x02]
+            for i in range(n_td):
+                o = offs[0x02] + i * row_sizes[0x02]
+                ni = rd(o + 4, str_sz)
+                nsi = rd(o + 4 + str_sz, str_sz)
+                ext = rd(o + 4 + str_sz * 2, tdor_sz)
+                f_idx = rd(o + 4 + str_sz * 2 + tdor_sz, tidx_sz(0x04))
+                m_idx = rd(o + 4 + str_sz * 2 + tdor_sz + tidx_sz(0x04), tidx_sz(0x06))
+                if i + 1 < n_td:
+                    o2 = offs[0x02] + (i + 1) * row_sizes[0x02]
+                    f_end = rd(o2 + 4 + str_sz * 2 + tdor_sz, tidx_sz(0x04))
+                    m_end = rd(o2 + 4 + str_sz * 2 + tdor_sz + tidx_sz(0x04), tidx_sz(0x06))
+                else:
+                    f_end = rc.get(0x04, 0) + 1
+                    m_end = rc.get(0x06, 0) + 1
+                ext_tag = ext & 3
+                ext_row = ext >> 2
+                base_name = type_refs[ext_row - 1][1] if (ext_tag == 1 and 1 <= ext_row <= len(type_refs)) else ""
+                type_defs.append((get_str(nsi), get_str(ni), base_name, f_idx, f_end, m_idx, m_end))
+
+        # Enum maps: TypeDef 1-based row -> (enum_name, {int_val: member_name})
+        enum_maps: Dict[int, Tuple[str, Dict[int, str]]] = {}
+        for td_row, (_ns, tn, base, f_idx, f_end, _m0, _m1) in enumerate(type_defs, start=1):
+            if base == "Enum":
+                val_map: Dict[int, str] = {}
+                seq = 0
+                for fi in range(f_idx, f_end):
+                    fname = field_names.get(fi, "")
+                    if not fname or fname == "value__":
+                        continue
+                    v = field_constants.get(fi, seq)
+                    if isinstance(v, int):
+                        val_map[v] = fname
+                        seq = v + 1
+                enum_maps[td_row] = (tn, val_map)
+
+        # MethodDef (0x06)
+        mdef_names: Dict[int, str] = {}
+        mdef_rvas: Dict[int, int] = {}
+        if 0x06 in offs:
+            for i in range(1, rc[0x06] + 1):
+                o = offs[0x06] + (i - 1) * row_sizes[0x06]
+                mdef_rvas[i] = rd(o, 4)
+                mdef_names[0x06000000 | i] = get_str(rd(o + 8, str_sz))
+
+        # InterfaceImpl (0x09)
+        ifaces: List[Tuple[int, str]] = []
+        if 0x09 in offs:
+            for i in range(rc[0x09]):
+                o = offs[0x09] + i * row_sizes[0x09]
+                cls = rd(o, tidx_sz(0x02))
+                ifc = rd(o + tidx_sz(0x02), tdor_sz)
+                tag = ifc & 3
+                row = ifc >> 2
+                iname = type_refs[row - 1][1] if (tag == 1 and 1 <= row <= len(type_refs)) else ""
+                ifaces.append((cls, iname))
+
+        # MemberRef (0x0A)
+        mref_names: Dict[int, str] = {}
+        if 0x0A in offs:
+            mrp_sz = cidx_sz([0x02, 0x01, 0x1A, 0x06, 0x1B], 3)
+            for i in range(1, rc[0x0A] + 1):
+                o = offs[0x0A] + (i - 1) * row_sizes[0x0A]
+                mref_names[0x0A000000 | i] = get_str(rd(o + mrp_sz, str_sz))
+
+        # MethodSpec (0x2B): map generic method calls like GetEnumValueLocaleID<LogLevel>
+        mspec_enum_info: Dict[int, Tuple[str, int]] = {}
+        if 0x2B in offs:
+            ms_sz = cidx_sz([0x06, 0x0A], 1)
+            for i in range(1, rc[0x2B] + 1):
+                o = offs[0x2B] + (i - 1) * row_sizes[0x2B]
+                coded = rd(o, ms_sz)
+                bidx = rd(o + ms_sz, blob_sz_w)
+                mtok = (0x06000000 if (coded & 1) == 0 else 0x0A000000) | (coded >> 1)
+                mname = mdef_names.get(mtok) or mref_names.get(mtok) or ""
+                if mname == "GetEnumValueLocaleID":
+                    sig = read_blob(bidx)
+                    # GenericInstMethod sig: 0x0A, arity(1), ELEMENT_TYPE_VALUETYPE(0x11), TypeDefOrRefEncoded
+                    if len(sig) >= 4 and sig[0] == 0x0A and sig[2] == 0x11:
+                        # Decode compressed uint at sig[3:]
+                        s3 = sig[3]
+                        if (s3 & 0x80) == 0:
+                            tdor = s3
+                        elif (s3 & 0xC0) == 0x80 and len(sig) >= 5:
+                            tdor = ((s3 & 0x3F) << 8) | sig[4]
+                        else:
+                            tdor = 0
+                        if (tdor & 3) == 0:  # TypeDef
+                            mspec_enum_info[0x2B000000 | i] = (mname, tdor >> 2)
+
+        all_call_names: Dict[int, str] = {**mdef_names, **mref_names}
 
         asm_name = dll_path.stem
         mod_full: Optional[str] = None
         setting_name: Optional[str] = None
         for cls_idx, iname in ifaces:
             if iname == "IMod" and 1 <= cls_idx <= len(type_defs):
-                ns, tn, _ = type_defs[cls_idx - 1]
+                ns, tn = type_defs[cls_idx - 1][0], type_defs[cls_idx - 1][1]
                 mod_full = f"{ns}.{tn}" if ns else tn
-        for _ns, tn, base in type_defs:
+        for _ns, tn, base, *_ in type_defs:
             if base == "ModSetting":
                 setting_name = tn
         if not mod_full or not setting_name:
             return {}
 
         mod_id_str = f"{asm_name}.{mod_full}"
+
+        def get_method_il(m_row: int) -> Optional[bytes]:
+            rva = mdef_rvas.get(m_row, 0)
+            off = rva_to_off(rva)
+            if off is None or off >= len(raw):
+                return None
+            b0 = raw[off]
+            if (b0 & 3) == 2:
+                il_off = off + 1
+                il_sz = b0 >> 2
+            elif (b0 & 3) == 3:
+                hdr_sz = (raw[off + 1] >> 4) * 4
+                il_sz = struct.unpack_from("<I", raw, off + 4)[0]
+                il_off = off + hdr_sz
+            else:
+                return None
+            if il_off + il_sz > len(raw):
+                return None
+            return raw[il_off : il_off + il_sz]
+
+        # Detect C# local helper functions in LocaleEN (e.g. <ReadEntries>g__Tab|2_0)
+        helper_kinds: Dict[int, str] = {}
+        for mtok, mname in mdef_names.items():
+            if "g__" not in mname:
+                continue
+            il_bytes = get_method_il(mtok & 0xFFFFFF)
+            if not il_bytes:
+                continue
+            insns = _decode_il_instructions(il_bytes)
+            h_calls = {
+                all_call_names.get(opnd, "")
+                for _, op, opnd in insns
+                if op in (0x28, 0x6F) and opnd is not None
+            }
+            h_strs = {
+                read_us(opnd) or ""
+                for _, op, opnd in insns
+                if op == 0x72 and opnd is not None and (opnd >> 24) == 0x70
+            }
+            if "GetOptionLabelLocaleID" in h_calls and "GetOptionDescLocaleID" in h_calls:
+                helper_kinds[mtok] = "option_pair"
+            elif "GetOptionTabLocaleID" in h_calls:
+                helper_kinds[mtok] = "tab"
+            elif "GetOptionGroupLocaleID" in h_calls:
+                helper_kinds[mtok] = "group"
+            elif "Assets.NAME[" in h_strs and "Assets.DESCRIPTION[" in h_strs:
+                helper_kinds[mtok] = "asset_pair"
+
         options: Dict[str, str] = {}
-        q = 0
-        while q < bsjb - 10:
-            if raw[q] == 0x6F:  # callvirt
-                tok = struct.unpack_from("<I", raw, q + 1)[0]
-                mname = member_ref_tokens.get(tok)
-                if mname:
-                    val: Optional[str] = None
-                    val_pos = -1
-                    for fwd in range(5, 16):
-                        if q + fwd + 5 <= bsjb and raw[q + fwd] == 0x72 and raw[q + fwd + 4] == 0x70:
-                            val = read_us(struct.unpack_from("<I", raw, q + fwd + 1)[0])
-                            val_pos = q + fwd
-                            break
-                    # Skip dynamic concatenated values (e.g. "Output Folder:\n" + Path.Combine(...))
-                    if val is not None and val.endswith("\n"):
-                        q += 1
+
+        # Inspect every ReadEntries method body using exact IL decoding + lightweight value tracking
+        for mtok, mname in mdef_names.items():
+            if mname != "ReadEntries":
+                continue
+            il_bytes = get_method_il(mtok & 0xFFFFFF)
+            if not il_bytes or len(il_bytes) < 12:
+                continue
+            insns = _decode_il_instructions(il_bytes)
+
+            # Track recent pushed values + locals for string.Concat resolution
+            locals_str: Dict[int, str] = {}
+            val_stack: List[Any] = []
+            # Track a small array buffer when C# compiles string.Concat(new string[] { ... })
+            arr_items: List[Optional[str]] = []
+            pending_key: Optional[str] = None
+
+            def pop_n(cnt: int) -> List[Any]:
+                if cnt <= 0:
+                    return []
+                res = val_stack[-cnt:] if len(val_stack) >= cnt else [None] * (cnt - len(val_stack)) + val_stack[:]
+                del val_stack[-cnt:]
+                return res
+
+            def last_str() -> Optional[str]:
+                for x in reversed(val_stack):
+                    if isinstance(x, str):
+                        return x
+                return None
+
+            for idx_i, (_off, op, opnd) in enumerate(insns):
+                if op == 0x72 and opnd is not None and (opnd >> 24) == 0x70:  # ldstr
+                    s = read_us(opnd)
+                    val_stack.append(s)
+                elif 0x16 <= op <= 0x1E:  # ldc.i4.0 .. ldc.i4.8
+                    val_stack.append(op - 0x16)
+                elif op == 0x15:  # ldc.i4.m1
+                    val_stack.append(-1)
+                elif op in (0x1F, 0x20) and opnd is not None:  # ldc.i4.s / ldc.i4
+                    val_stack.append(opnd)
+                elif op == 0x0A:  # stloc.0
+                    locals_str[0] = val_stack.pop() if val_stack else ""
+                elif op == 0x0B:  # stloc.1
+                    locals_str[1] = val_stack.pop() if val_stack else ""
+                elif op == 0x0C:  # stloc.2
+                    locals_str[2] = val_stack.pop() if val_stack else ""
+                elif op == 0x0D:  # stloc.3
+                    locals_str[3] = val_stack.pop() if val_stack else ""
+                elif op == 0x13 and opnd is not None:  # stloc.s
+                    locals_str[opnd] = val_stack.pop() if val_stack else ""
+                elif op == 0x06:  # ldloc.0
+                    val_stack.append(locals_str.get(0))
+                elif op == 0x07:  # ldloc.1
+                    val_stack.append(locals_str.get(1))
+                elif op == 0x08:  # ldloc.2
+                    val_stack.append(locals_str.get(2))
+                elif op == 0x09:  # ldloc.3
+                    val_stack.append(locals_str.get(3))
+                elif op == 0x11 and opnd is not None:  # ldloc.s
+                    val_stack.append(locals_str.get(opnd))
+                elif op == 0x8D:  # newarr
+                    sz = val_stack.pop() if val_stack else 0
+                    arr_items = [None] * (sz if isinstance(sz, int) and 0 < sz <= 32 else 0)
+                    val_stack.append(("ARRAY", arr_items))
+                elif op == 0xA2:  # stelem.ref
+                    elem = val_stack.pop() if val_stack else None
+                    aidx = val_stack.pop() if val_stack else None
+                    arr = val_stack.pop() if val_stack else None
+                    if isinstance(arr, tuple) and arr[0] == "ARRAY" and isinstance(aidx, int) and 0 <= aidx < len(arr[1]):
+                        arr[1][aidx] = elem if isinstance(elem, str) else None
+                elif op == 0x25:  # dup
+                    if val_stack:
+                        val_stack.append(val_stack[-1])
+                elif op == 0x73 and opnd is not None:  # newobj
+                    cname = all_call_names.get(opnd, "")
+                    if cname == ".ctor" and len(val_stack) >= 2 and isinstance(val_stack[-1], int) and isinstance(val_stack[-2], int):
+                        cnt_val = val_stack.pop()
+                        ch_val = val_stack.pop()
+                        if ch_val in (10, 13):
+                            val_stack.append("\n")
+                        elif 32 <= ch_val <= 126 and 0 < cnt_val <= 16:
+                            val_stack.append(chr(ch_val) * cnt_val)
+                        else:
+                            val_stack.append("\n")
+                elif op in (0x28, 0x6F) and opnd is not None:  # call / callvirt
+                    cname = all_call_names.get(opnd, "")
+                    if opnd in mspec_enum_info:
+                        _mn, enum_td_row = mspec_enum_info[opnd]
+                        eval_int = None
+                        while val_stack:
+                            top = val_stack.pop()
+                            if isinstance(top, int):
+                                eval_int = top
+                                break
+                        if enum_td_row in enum_maps and eval_int is not None:
+                            ename, emap = enum_maps[enum_td_row]
+                            member = emap.get(eval_int)
+                            if member:
+                                pending_key = f"Options.{mod_id_str}.{ename.upper()}[{member}]"
+                                val_stack.append(("KEY", pending_key))
                         continue
-                    if mname == "GetSettingsLocaleID" and val:
-                        options[f"Options.SECTION[{mod_id_str}]"] = val
-                    elif val is not None and val_pos > 0:
-                        if q >= 5 and raw[q - 5] == 0x72 and raw[q - 1] == 0x70:
-                            arg = read_us(struct.unpack_from("<I", raw, q - 4)[0]) or ""
-                            if not arg:
-                                q += 1
-                                continue
-                            if mname == "GetOptionTabLocaleID":
-                                options[f"Options.TAB[{mod_id_str}.{arg}]"] = val
-                            elif mname == "GetOptionGroupLocaleID":
-                                options[f"Options.GROUP[{mod_id_str}.{arg}]"] = val
-                            elif mname == "GetOptionLabelLocaleID":
-                                options[f"Options.OPTION[{mod_id_str}.{setting_name}.{arg}]"] = val
-                            elif mname == "GetOptionDescLocaleID":
-                                options[f"Options.OPTION_DESCRIPTION[{mod_id_str}.{setting_name}.{arg}]"] = val
-            q += 1
+
+                    if opnd in helper_kinds:
+                        hkind = helper_kinds[opnd]
+                        if hkind == "tab":
+                            strs = [x for x in val_stack if isinstance(x, str)]
+                            if len(strs) >= 2:
+                                options[f"Options.TAB[{mod_id_str}.{strs[-2]}]"] = strs[-1]
+                            val_stack.clear()
+                        elif hkind == "group":
+                            strs = [x for x in val_stack if isinstance(x, str)]
+                            if len(strs) >= 2:
+                                options[f"Options.GROUP[{mod_id_str}.{strs[-2]}]"] = strs[-1]
+                            val_stack.clear()
+                        elif hkind == "option_pair":
+                            strs = [x for x in val_stack if isinstance(x, str)]
+                            if len(strs) >= 3:
+                                prop, lbl, desc = strs[-3], strs[-2], strs[-1]
+                                options[f"Options.OPTION[{mod_id_str}.{setting_name}.{prop}]"] = lbl
+                                options[f"Options.OPTION_DESCRIPTION[{mod_id_str}.{setting_name}.{prop}]"] = desc
+                            val_stack.clear()
+                        elif hkind == "asset_pair":
+                            strs = [x for x in val_stack if isinstance(x, str)]
+                            if len(strs) >= 3:
+                                aid, aname, adesc = strs[-3], strs[-2], strs[-1]
+                                options[f"Assets.NAME[{aid}]"] = aname
+                                options[f"Assets.DESCRIPTION[{aid}]"] = adesc
+                            val_stack.clear()
+                        continue
+
+                    if cname == "get_NewLine":
+                        val_stack.append("\n")
+                    elif cname == "Concat":
+                        if val_stack and isinstance(val_stack[-1], tuple) and val_stack[-1][0] == "ARRAY":
+                            items = val_stack.pop()[1]
+                            if items and all(isinstance(x, str) for x in items):
+                                val_stack.append("".join(items))
+                            else:
+                                val_stack.append(None)
+                        else:
+                            # Join trailing literal strings pushed for Concat(a, b[, c[, d]])
+                            parts: List[str] = []
+                            while val_stack and isinstance(val_stack[-1], str) and len(parts) < 4:
+                                parts.append(val_stack.pop())
+                            if len(parts) >= 2:
+                                val_stack.append("".join(reversed(parts)))
+                            else:
+                                val_stack.append(None)
+                    elif cname == "GetSettingsLocaleID":
+                        pending_key = f"Options.SECTION[{mod_id_str}]"
+                        val_stack.append(("KEY", pending_key))
+                    elif cname == "GetBindingMapLocaleID":
+                        pending_key = f"Options.INPUT_MAP[{mod_id_str}]"
+                        val_stack.append(("KEY", pending_key))
+                    elif cname == "GetOptionTabLocaleID":
+                        arg = val_stack.pop() if val_stack and isinstance(val_stack[-1], str) else None
+                        if arg:
+                            pending_key = f"Options.TAB[{mod_id_str}.{arg}]"
+                            val_stack.append(("KEY", pending_key))
+                    elif cname == "GetOptionGroupLocaleID":
+                        arg = val_stack.pop() if val_stack and isinstance(val_stack[-1], str) else None
+                        if arg:
+                            pending_key = f"Options.GROUP[{mod_id_str}.{arg}]"
+                            val_stack.append(("KEY", pending_key))
+                    elif cname == "GetOptionLabelLocaleID":
+                        arg = val_stack.pop() if val_stack and isinstance(val_stack[-1], str) else None
+                        if arg:
+                            pending_key = f"Options.OPTION[{mod_id_str}.{setting_name}.{arg}]"
+                            val_stack.append(("KEY", pending_key))
+                    elif cname == "GetOptionDescLocaleID":
+                        arg = val_stack.pop() if val_stack and isinstance(val_stack[-1], str) else None
+                        if arg:
+                            pending_key = f"Options.OPTION_DESCRIPTION[{mod_id_str}.{setting_name}.{arg}]"
+                            val_stack.append(("KEY", pending_key))
+                    elif cname == "GetOptionWarningLocaleID":
+                        arg = val_stack.pop() if val_stack and isinstance(val_stack[-1], str) else None
+                        if arg:
+                            pending_key = f"Options.WARNING[{mod_id_str}.{setting_name}.{arg}]"
+                            val_stack.append(("KEY", pending_key))
+                    elif cname == "GetBindingKeyLocaleID":
+                        arg = val_stack.pop() if val_stack and isinstance(val_stack[-1], str) else None
+                        if arg:
+                            pending_key = f"Options.OPTION[{mod_id_str}/{arg}/binding]"
+                            val_stack.append(("KEY", pending_key))
+                    elif cname in ("Add", "set_Item"):
+                        val = val_stack.pop() if val_stack else None
+                        key_obj = val_stack.pop() if val_stack else None
+                        if isinstance(key_obj, tuple) and key_obj[0] == "KEY" and isinstance(val, str):
+                            if not val.endswith("\n") and val.strip():
+                                options[key_obj[1]] = val
+                        elif isinstance(key_obj, str) and isinstance(val, str):
+                            if (
+                                ("." in key_obj or "[" in key_obj)
+                                and not key_obj.startswith(" ")
+                                and val.strip()
+                                and not val.endswith("\n")
+                            ):
+                                options[key_obj] = val
+                        pending_key = None
+                        val_stack.clear()
+
+        # Also extract Curbside.Text[xxxxxxxx] FNV-1a keys when a DLL uses Curbside's Localized(...)
+        if "Curbside.Text[".encode("utf-16le") in raw:
+            loc_tokens = {tok for tok, nm in mdef_names.items() if nm == "Localized"}
+            if loc_tokens:
+                for mtok in mdef_names:
+                    il_bytes = get_method_il(mtok & 0xFFFFFF)
+                    if not il_bytes:
+                        continue
+                    insns = _decode_il_instructions(il_bytes)
+                    for idx_i in range(1, len(insns)):
+                        _, op, opnd = insns[idx_i]
+                        _, p_op, p_opnd = insns[idx_i - 1]
+                        if op in (0x28, 0x6F) and opnd in loc_tokens and p_op == 0x72 and p_opnd is not None and (p_opnd >> 24) == 0x70:
+                            s = read_us(p_opnd)
+                            if s and s.strip():
+                                options[f"Curbside.Text[{_fnv1a_32_utf16(s):08x}]"] = s
+
         return options
     except Exception:
         return {}

@@ -33,15 +33,15 @@
       "category": "Mod",
       "file": "104781_VehicleController.json",
       "i18n_builtin_covered": 0,
-      "key_count": 87,
-      "last_extracted": "2026-12-05T02:55:10+08:00",
+      "key_count": 116,
+      "last_extracted": "2026-12-05T03:46:47+08:00",
       "mod_id": "104781",
       "name": "VehicleController",
       "sources": [
         "dll",
         "dll_options"
       ],
-      "translated_count": 87,
+      "translated_count": 116,
       "upstream_has_zh": false,
       "version": "5"
     },
@@ -1794,15 +1794,15 @@
       "category": "Mod",
       "file": "165355_MedianGrassReplacement.json",
       "i18n_builtin_covered": 0,
-      "key_count": 540,
-      "last_extracted": "2026-12-05T02:54:30+08:00",
+      "key_count": 758,
+      "last_extracted": "2026-12-05T03:46:47+08:00",
       "mod_id": "165355",
       "name": "MedianGrassReplacement",
       "sources": [
         "dll",
         "dll_options"
       ],
-      "translated_count": 540,
+      "translated_count": 758,
       "upstream_has_zh": true,
       "version": "19"
     },
@@ -2175,15 +2175,15 @@
       "category": "Mod",
       "file": "075249_BrushSizeUnlimiter.json",
       "i18n_builtin_covered": 0,
-      "key_count": 7,
-      "last_extracted": "2026-12-05T02:50:29+08:00",
+      "key_count": 9,
+      "last_extracted": "2026-12-05T03:46:47+08:00",
       "mod_id": "75249",
       "name": "BrushSizeUnlimiter",
       "sources": [
         "dll",
         "dll_options"
       ],
-      "translated_count": 7,
+      "translated_count": 9,
       "upstream_has_zh": false,
       "version": "9"
     },
@@ -2191,15 +2191,15 @@
       "category": "Mod",
       "file": "076050_MapTextureReplacer.json",
       "i18n_builtin_covered": 0,
-      "key_count": 18,
-      "last_extracted": "2026-12-05T02:53:09+08:00",
+      "key_count": 19,
+      "last_extracted": "2026-12-05T03:46:47+08:00",
       "mod_id": "76050",
       "name": "MapTextureReplacer",
       "sources": [
         "dll",
         "dll_options"
       ],
-      "translated_count": 18,
+      "translated_count": 19,
       "upstream_has_zh": false,
       "version": "17"
     },
@@ -2222,15 +2222,15 @@
       "category": "Mod",
       "file": "080931_ToggleableOverlays.json",
       "i18n_builtin_covered": 0,
-      "key_count": 21,
-      "last_extracted": "2026-12-05T02:54:49+08:00",
+      "key_count": 27,
+      "last_extracted": "2026-12-05T03:46:47+08:00",
       "mod_id": "80931",
       "name": "ToggleableOverlays",
       "sources": [
         "dll",
         "dll_options"
       ],
-      "translated_count": 21,
+      "translated_count": 27,
       "upstream_has_zh": false,
       "version": "11"
     },
@@ -2322,15 +2322,15 @@
       "category": "Mod",
       "file": "095437_RegionFlagIcons.json",
       "i18n_builtin_covered": 0,
-      "key_count": 29,
-      "last_extracted": "2026-12-05T02:54:01+08:00",
+      "key_count": 32,
+      "last_extracted": "2026-12-05T03:46:47+08:00",
       "mod_id": "95437",
       "name": "RegionFlagIcons",
       "sources": [
         "dll",
         "dll_options"
       ],
-      "translated_count": 29,
+      "translated_count": 32,
       "upstream_has_zh": false,
       "version": "15"
     },
@@ -2429,5 +2429,5 @@
       "version": "4"
     }
   },
-  "updated_at": "2026-12-05T03:00:26+08:00"
+  "updated_at": "2026-12-05T04:03:29+08:00"
 }

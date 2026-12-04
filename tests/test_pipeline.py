@@ -268,6 +268,10 @@ class PipelineEndToEndTest(unittest.TestCase):
                     "release_notes_path": "work/RELEASE_NOTES.md",
                     "local_mod_output_dir": "mod",
                     "target_locale": "zh-HANS",
+                    "mod_section_max_width": 24.0,
+                    "mod_section_abbreviations": {
+                        "Extra Assets Importer": "EAI",
+                    },
                 },
             )
             write_json(
@@ -280,11 +284,21 @@ class PipelineEndToEndTest(unittest.TestCase):
             )
             write_json(
                 root / "Localization" / "en-US" / "Mod" / "091433_InfoLoom.json",
-                {"Options.OPTION[InfoLoom.Hide]": "Hide Section"},
+                {
+                    "Options.SECTION[InfoLoom.Mod]": "Info Loom",
+                    "Options.SECTION[EAI.Mod]": "Extra Assets Importer",
+                    "Options.SECTION[PO2.Mod]": "Procedural Objects 2",
+                    "Options.OPTION[InfoLoom.Hide]": "Hide Section",
+                },
             )
             write_json(
                 root / "Localization" / "zh-HANS" / "Mod" / "091433_InfoLoom.json",
-                {"Options.OPTION[InfoLoom.Hide]": "隐藏分区"},
+                {
+                    "Options.SECTION[InfoLoom.Mod]": "信息织机",
+                    "Options.SECTION[EAI.Mod]": "额外资产导入器",
+                    "Options.SECTION[PO2.Mod]": "程序化物件2",
+                    "Options.OPTION[InfoLoom.Hide]": "隐藏分区",
+                },
             )
 
             todo = mod_todo.run_sync_todo(config_path=cfg_path)
@@ -297,11 +311,18 @@ class PipelineEndToEndTest(unittest.TestCase):
 
             built = mod_build.run_build(config_path=cfg_path, mode="bilingual-desc")
             self.assertEqual(built["pack_count"], 2)
-            self.assertEqual(built["entry_count"], 3)
+            self.assertEqual(built["entry_count"], 6)
             merged = read_json(Path(built["output_file"]))
-            # Asset description gets [原名: ...], Mod UI stays clean
+            # Asset description gets [原名: ...], Mod options stay clean, Mod SECTION gets 中文｜英文/缩写
             self.assertIn("[原名: House A]", merged["Assets.DESCRIPTION[HouseA]"])
             self.assertEqual(merged["Options.OPTION[InfoLoom.Hide]"], "隐藏分区")
+            self.assertEqual(merged["Options.SECTION[InfoLoom.Mod]"], "信息织机｜Info Loom")
+            self.assertEqual(merged["Options.SECTION[EAI.Mod]"], "额外资产导入器｜EAI")
+            self.assertEqual(merged["Options.SECTION[PO2.Mod]"], "程序化物件2｜PO2")
+
+            built_normal = mod_build.run_build(config_path=cfg_path, mode="normal")
+            merged_normal = read_json(Path(built_normal["output_file"]))
+            self.assertEqual(merged_normal["Options.SECTION[InfoLoom.Mod]"], "信息织机")
 
 
 if __name__ == "__main__":

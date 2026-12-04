@@ -83,6 +83,21 @@
     "170030",
     "170667"
   ],
+  "mod_section_max_width": 24.0,
+  "mod_section_abbreviations": {
+    "Advanced Simulation Speed": "Sim Speed",
+    "Asset Menu Tweaks": "AMT",
+    "Brush Size Unlimiter": "BSU",
+    "Camera Field Of View": "Camera FOV",
+    "Detailed Descriptions": "DD",
+    "Extra Assets Importer": "EAI",
+    "Map Texture Replacer": "MTR",
+    "Node Controller": "NC",
+    "Region Flag Icons": "RFI",
+    "The Curbside Mod": "Curbside",
+    "Toggleable Overlays": "TO",
+    "Vehicle Controller": "VC"
+  },
   "ai": {
     "api_base": "https://api.openai.com/v1",
     "api_key_env": "OPENAI_API_KEY",

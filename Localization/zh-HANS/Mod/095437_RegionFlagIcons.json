@@ -26,6 +26,9 @@
   "Options.OPTION_DESCRIPTION[RegionFlagIcons.RegionFlagIcons.Mod.Setting.FlagUK]": "更改英国区域包使用的图标",
   "Options.OPTION_DESCRIPTION[RegionFlagIcons.RegionFlagIcons.Mod.Setting.NorthAmericanFlagStyle]": "更改北美旗帜使用的图标",
   "Options.OPTION_DESCRIPTION[RegionFlagIcons.RegionFlagIcons.Mod.Setting.ResetToDefault]": "将所有旗帜重置为默认值。需要重启游戏才能生效。",
+  "Options.RegionFlagIcons.RegionFlagIcons.Mod.FLAGSTYLE_NA[Canada]": "加拿大",
+  "Options.RegionFlagIcons.RegionFlagIcons.Mod.FLAGSTYLE_NA[USA]": "美国",
   "Options.SECTION[RegionFlagIcons.RegionFlagIcons.Mod]": "区域旗帜图标",
-  "Options.TAB[RegionFlagIcons.RegionFlagIcons.Mod.Main]": "主要"
+  "Options.TAB[RegionFlagIcons.RegionFlagIcons.Mod.Main]": "主要",
+  "Options.WARNING[RegionFlagIcons.RegionFlagIcons.Mod.Setting.ApplyChanges]": "是否关闭游戏？"
 }

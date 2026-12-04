@@ -16,5 +16,6 @@
   "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowDownloadedPacks]": "When enabled, packs from the Paradox Mods folder appear in the dropdown.",
   "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowLocalPacks]": "When enabled, packs from the local Mods folder appear in the dropdown.",
   "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowPresetBar]": "When enabled, the preset tabs are shown at the top of the mod window. The active preset stays applied while the bar is hidden.",
-  "Options.SECTION[MapTextureReplacer.MapTextureReplacer.Mod]": "Map Texture Replacer"
+  "Options.SECTION[MapTextureReplacer.MapTextureReplacer.Mod]": "Map Texture Replacer",
+  "Options.WARNING[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ResetModSettings]": "Are you sure you want to reset all mod settings?"
 }

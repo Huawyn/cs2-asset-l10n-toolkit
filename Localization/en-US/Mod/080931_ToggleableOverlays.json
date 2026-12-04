@@ -2,6 +2,7 @@
   "Options.GROUP[ToggleableOverlays.ToggleableOverlays.Mod.Color]": "Colors",
   "Options.GROUP[ToggleableOverlays.ToggleableOverlays.Mod.KeyBindings]": "KeyBindings",
   "Options.GROUP[ToggleableOverlays.ToggleableOverlays.Mod.Settings]": "Settings",
+  "Options.INPUT_MAP[ToggleableOverlays.ToggleableOverlays.Mod]": "Toggleable Overlays",
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.AutomaticallyOpenInfoView]": "Automatically select the active asset's infoview",
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.AutomaticallySwitchInfoViewIfOpen]": "Automatically switch to to an asset's infoview when selected",
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.CloseInfoViewOnAssetChange]": "Close infoview overlay when selecting a different asset",
@@ -10,6 +11,7 @@
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.OpenInfoViewWhenSelectingAsset]": "Open the infoview of an asset when selecting it",
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.ToggleShaderKeyBinding]": "Toggle Infoview Filter",
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.UseDaytimeForDarkMode]": "Use in-game time for for light or dark mode colors",
+  "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod/ToggleShaderKeyBinding/binding]": "Toggle Infoview Filter",
   "Options.OPTION_DESCRIPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.AutomaticallyOpenInfoView]": "While an asset is selected, clicking the infoview button on the top-left of your screen, or using the hotkey, will automatically enable the asset's corresponding inf-view.",
   "Options.OPTION_DESCRIPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.AutomaticallySwitchInfoViewIfOpen]": "While any infoview is active, selecting an an asset will automatically enable the asset's corresponding inf-view. This has no effect if no infoview is active.",
   "Options.OPTION_DESCRIPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.CloseInfoViewOnAssetChange]": "When selecting an asset that does not match your active infoview, the infoview will automatically close.",
@@ -19,5 +21,9 @@
   "Options.OPTION_DESCRIPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.ToggleShaderKeyBinding]": "Determines the hot-key to quickly toggle the infoview filter.",
   "Options.OPTION_DESCRIPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.UseDaytimeForDarkMode]": "Makes the base color of info-views a lighter grey when it's daytime in your city.",
   "Options.SECTION[ToggleableOverlays.ToggleableOverlays.Mod]": "Toggleable Overlays",
-  "Options.TAB[ToggleableOverlays.ToggleableOverlays.Mod.Main]": "Main"
+  "Options.TAB[ToggleableOverlays.ToggleableOverlays.Mod.Main]": "Main",
+  "Options.ToggleableOverlays.ToggleableOverlays.Mod.COLORMODE[Default]": "Default",
+  "Options.ToggleableOverlays.ToggleableOverlays.Mod.COLORMODE[Deuteranopia]": "Deuteranopia",
+  "Options.ToggleableOverlays.ToggleableOverlays.Mod.COLORMODE[Protanopia]": "Protanopia",
+  "Options.ToggleableOverlays.ToggleableOverlays.Mod.COLORMODE[Tritanopia]": "Tritanopia"
 }

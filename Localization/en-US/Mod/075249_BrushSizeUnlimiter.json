@@ -4,6 +4,8 @@
   "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.BrushPreviewMod]": "Hide Object Placement Preview With Large Brush Sizes",
   "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.MaxBrushSize]": "Maximum Brush Size",
   "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.ModVersion]": "Mod Version",
+  "Options.OPTION_DESCRIPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.BrushPreviewMod]": "Having this enabled massively improves performance when using large object brushes (≥2500 size) by temporarily setting the brush strength in the background while hovering to 0.\nWarning: Disabling this will make large object brushes with high strengths extremely laggy.\nDisable if there is compatibility issues",
+  "Options.OPTION_DESCRIPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.MaxBrushSize]": "Sets the maximum size the brush can be set to in the game/dev UI.\nNote: The larger the brush is, the more performance degrades",
   "Options.OPTION_DESCRIPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.ModVersion]": "Installed version of mod",
   "Options.SECTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod]": "Brush Size Unlimiter"
 }

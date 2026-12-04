@@ -1,9 +1,11 @@
 {
   "Options.GROUP[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.GeneralSettingsGroup]": "常规",
   "Options.GROUP[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.OtherSettingsGroup]": "其他",
-  "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.BrushPreviewMod]": "大笔刷尺寸下隐藏物体放置预览",
+  "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.BrushPreviewMod]": "大笔刷尺寸下隐藏物件放置预览",
   "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.MaxBrushSize]": "最大笔刷尺寸",
   "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.ModVersion]": "模组版本",
+  "Options.OPTION_DESCRIPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.BrushPreviewMod]": "启用后，在使用大型物件笔刷（尺寸≥2500）时，悬停期间会在后台临时将笔刷强度设为0，从而大幅提升性能。\n警告：禁用此项会导致高强度大型物件笔刷出现严重卡顿。\n如遇兼容性问题请禁用",
+  "Options.OPTION_DESCRIPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.MaxBrushSize]": "设置游戏及开发者界面中笔刷可调的最大尺寸。\n注意：笔刷越大，性能下降越明显",
   "Options.OPTION_DESCRIPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.ModVersion]": "当前已安装的模组版本",
   "Options.SECTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod]": "笔刷尺寸解锁"
 }

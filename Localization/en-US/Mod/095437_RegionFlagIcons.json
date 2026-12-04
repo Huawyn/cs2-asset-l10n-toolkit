@@ -26,6 +26,9 @@
   "Options.OPTION_DESCRIPTION[RegionFlagIcons.RegionFlagIcons.Mod.Setting.FlagUK]": "Change the icon used for UK Region Pack",
   "Options.OPTION_DESCRIPTION[RegionFlagIcons.RegionFlagIcons.Mod.Setting.NorthAmericanFlagStyle]": "Change the icon used for north american flags",
   "Options.OPTION_DESCRIPTION[RegionFlagIcons.RegionFlagIcons.Mod.Setting.ResetToDefault]": "Resets all flags to default values. Requires a game restart to take effect.",
+  "Options.RegionFlagIcons.RegionFlagIcons.Mod.FLAGSTYLE_NA[Canada]": "Canada",
+  "Options.RegionFlagIcons.RegionFlagIcons.Mod.FLAGSTYLE_NA[USA]": "USA",
   "Options.SECTION[RegionFlagIcons.RegionFlagIcons.Mod]": "Region Flag Icons",
-  "Options.TAB[RegionFlagIcons.RegionFlagIcons.Mod.Main]": "Main"
+  "Options.TAB[RegionFlagIcons.RegionFlagIcons.Mod.Main]": "Main",
+  "Options.WARNING[RegionFlagIcons.RegionFlagIcons.Mod.Setting.ApplyChanges]": "Game will be closed?"
 }

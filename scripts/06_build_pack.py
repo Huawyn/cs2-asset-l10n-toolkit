@@ -8,6 +8,7 @@ Eliminates redundant intermediate dist/ copies:
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -29,6 +30,82 @@ from scripts.common import (
 )
 
 
+DEFAULT_MOD_SECTION_MAX_WIDTH = 24.0
+_ABBREV_STOPWORDS = {"the", "of", "and", "for", "in", "on", "to", "a", "an", "mod"}
+
+
+def _estimate_section_width(text: str) -> float:
+    """Estimate single-line visual width of an Options.SECTION label in CS2 sidebar.
+
+    CS2 renders Options.SECTION in uppercase; ~24.0 units safely fits on one line
+    even when a yellow warning triangle icon is displayed on the right.
+    """
+    width = 0.0
+    for ch in text:
+        if ch == " ":
+            width += 0.6
+        elif ch == "｜":
+            width += 1.4
+        elif ord(ch) > 127:
+            width += 1.85
+        elif ch.isalpha():
+            width += 1.05
+        else:
+            width += 0.9
+    return width
+
+
+def _abbreviate_mod_name(en_val: str) -> str:
+    """Auto-generate an uppercase initials abbreviation from an English mod name."""
+    cleaned = re.sub(r"\(\s*v?\d+(?:\.\d+)*\s*\)", "", en_val, flags=re.IGNORECASE).strip()
+    raw_tokens = re.findall(r"[A-Za-z0-9]+", cleaned)
+    tokens: List[str] = []
+    for tok in raw_tokens:
+        if tok.isdigit() or tok.isupper():
+            tokens.append(tok)
+        else:
+            # Split CamelCase words like BetterBulldozer -> Better, Bulldozer
+            parts = re.findall(r"[A-Z]+(?=[A-Z][a-z]|\d|$)|[A-Z]?[a-z]+|\d+", tok)
+            tokens.extend(parts or [tok])
+
+    if not tokens:
+        return en_val
+
+    content = [t for t in tokens if t.lower() not in _ABBREV_STOPWORDS]
+    chosen = content if len(content) >= 2 else tokens
+
+    out: List[str] = []
+    for tok in chosen:
+        if tok.isdigit():
+            out.append(tok)
+        elif tok.isupper() and len(tok) <= 4:
+            out.append(tok)
+        else:
+            out.append(tok[0].upper())
+    return "".join(out)
+
+
+def _format_mod_section(
+    tr_val: str,
+    en_val: str,
+    max_width: float = DEFAULT_MOD_SECTION_MAX_WIDTH,
+    abbreviations: Optional[Dict[str, str]] = None,
+) -> str:
+    if not en_val or "｜" in tr_val or en_val.lower() in tr_val.lower():
+        return tr_val
+
+    full = f"{tr_val}｜{en_val}"
+    if _estimate_section_width(full) <= max_width:
+        return full
+
+    abbrev = ""
+    if abbreviations:
+        abbrev = abbreviations.get(en_val.strip().lower(), "")
+    if not abbrev:
+        abbrev = _abbreviate_mod_name(en_val)
+    return f"{tr_val}｜{abbrev}" if abbrev else full
+
+
 def _format_entry(
     key: str,
     tr_val: str,
@@ -37,8 +114,23 @@ def _format_entry(
     mode: str,
     locale: str,
     category: str = "Asset",
+    mod_section_max_width: float = DEFAULT_MOD_SECTION_MAX_WIDTH,
+    mod_section_abbreviations: Optional[Dict[str, str]] = None,
 ) -> str:
-    if mode == "normal" or not en_val or category != "Asset":
+    if mode == "normal" or not en_val:
+        return tr_val
+
+    if category == "Mod":
+        if key.startswith("Options.SECTION["):
+            return _format_mod_section(
+                tr_val,
+                en_val,
+                max_width=mod_section_max_width,
+                abbreviations=mod_section_abbreviations,
+            )
+        return tr_val
+
+    if category != "Asset":
         return tr_val
 
     if mode == "bilingual-name" and key.startswith("Assets.NAME["):
@@ -70,6 +162,13 @@ def run_build(
     manifest_path: Path = paths["manifest_path"]
     project_root: Path = paths["project_root"]
     default_locale: str = cfg.get("target_locale", "zh-HANS")
+    mod_section_max_width = float(cfg.get("mod_section_max_width", DEFAULT_MOD_SECTION_MAX_WIDTH))
+    raw_abbrevs = cfg.get("mod_section_abbreviations") or {}
+    mod_section_abbreviations: Dict[str, str] = {
+        str(k).strip().lower(): str(v).strip()
+        for k, v in raw_abbrevs.items()
+        if isinstance(k, str) and isinstance(v, str) and v.strip()
+    }
 
     # Output directly to deploy_dir_override / dist_dir_override / local_mod_output_dir (mod/)
     output_root: Path = (
@@ -118,7 +217,15 @@ def run_build(
                     continue
                 pack_translated += 1
                 formatted = _format_entry(
-                    k, tr_val.strip(), en_val, en_data, mode, locale, category=cat
+                    k,
+                    tr_val.strip(),
+                    en_val,
+                    en_data,
+                    mode,
+                    locale,
+                    category=cat,
+                    mod_section_max_width=mod_section_max_width,
+                    mod_section_abbreviations=mod_section_abbreviations,
                 )
                 if k in merged and merged[k] != formatted:
                     conflicts.append(f"{k} (来自 {cat}/{fname})")

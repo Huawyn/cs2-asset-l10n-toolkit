@@ -1,7 +1,8 @@
 {
   "Options.GROUP[ToggleableOverlays.ToggleableOverlays.Mod.Color]": "颜色",
-  "Options.GROUP[ToggleableOverlays.ToggleableOverlays.Mod.KeyBindings]": "按键绑定",
+  "Options.GROUP[ToggleableOverlays.ToggleableOverlays.Mod.KeyBindings]": "快捷键",
   "Options.GROUP[ToggleableOverlays.ToggleableOverlays.Mod.Settings]": "设置",
+  "Options.INPUT_MAP[ToggleableOverlays.ToggleableOverlays.Mod]": "可切换叠层",
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.AutomaticallyOpenInfoView]": "自动选择当前激活资产的信息视图",
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.AutomaticallySwitchInfoViewIfOpen]": "选中资产时自动切换至对应的信息视图",
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.CloseInfoViewOnAssetChange]": "选择其他资产时关闭信息视图叠层",
@@ -10,6 +11,7 @@
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.OpenInfoViewWhenSelectingAsset]": "选中资产时打开其信息视图",
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.ToggleShaderKeyBinding]": "切换信息视图滤镜",
   "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.UseDaytimeForDarkMode]": "根据游戏内时间切换浅色或深色模式配色",
+  "Options.OPTION[ToggleableOverlays.ToggleableOverlays.Mod/ToggleShaderKeyBinding/binding]": "切换信息视图滤镜",
   "Options.OPTION_DESCRIPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.AutomaticallyOpenInfoView]": "选中资产时，点击屏幕左上角的信息视图按钮或按下快捷键，将自动启用该资产对应的信息视图。",
   "Options.OPTION_DESCRIPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.AutomaticallySwitchInfoViewIfOpen]": "当任意信息视图处于开启状态时，选中资产会自动切换至该资产对应的信息视图。若未开启任何信息视图，此项不生效。",
   "Options.OPTION_DESCRIPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.CloseInfoViewOnAssetChange]": "当选中的资产与当前开启的信息视图不匹配时，自动关闭信息视图。",
@@ -19,5 +21,9 @@
   "Options.OPTION_DESCRIPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.ToggleShaderKeyBinding]": "设置用于快速切换信息视图滤镜的快捷键。",
   "Options.OPTION_DESCRIPTION[ToggleableOverlays.ToggleableOverlays.Mod.Setting.UseDaytimeForDarkMode]": "当城市处于白天时，使信息视图的底色呈现较浅的灰色。",
   "Options.SECTION[ToggleableOverlays.ToggleableOverlays.Mod]": "可切换叠层",
-  "Options.TAB[ToggleableOverlays.ToggleableOverlays.Mod.Main]": "主要"
+  "Options.TAB[ToggleableOverlays.ToggleableOverlays.Mod.Main]": "主要",
+  "Options.ToggleableOverlays.ToggleableOverlays.Mod.COLORMODE[Default]": "默认",
+  "Options.ToggleableOverlays.ToggleableOverlays.Mod.COLORMODE[Deuteranopia]": "绿色盲",
+  "Options.ToggleableOverlays.ToggleableOverlays.Mod.COLORMODE[Protanopia]": "红色盲",
+  "Options.ToggleableOverlays.ToggleableOverlays.Mod.COLORMODE[Tritanopia]": "蓝色盲"
 }
