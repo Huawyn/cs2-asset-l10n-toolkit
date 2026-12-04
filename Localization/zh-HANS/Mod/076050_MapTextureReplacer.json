@@ -1,0 +1,20 @@
+{
+  "Options.GROUP[MapTextureReplacer.MapTextureReplacer.Mod.CreatorToolsGroup]": "创作者工具",
+  "Options.GROUP[MapTextureReplacer.MapTextureReplacer.Mod.DisplayGroup]": "显示",
+  "Options.GROUP[MapTextureReplacer.MapTextureReplacer.Mod.OtherGroup]": "其他",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.InUniversalModMenu]": "在通用模组菜单中显示按钮",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ModVersion]": "模组版本",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ResetModSettings]": "重置全部设置",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowCameraHeight]": "显示当前镜头高度",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowDownloadedPacks]": "显示已下载贴图包",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowLocalPacks]": "显示本地贴图包",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowPresetBar]": "显示预设栏",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.InUniversalModMenu]": "启用后，模组按钮将显示在通用模组菜单托盘中，而非屏幕左上角。",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ModVersion]": "当前已安装的模组版本",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ResetModSettings]": "将模组设置重置为默认值",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowCameraHeight]": "启用后，屏幕右上角将显示一个小窗口，展示镜头当前距地面的高度。",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowDownloadedPacks]": "启用后，下拉列表中会显示来自官方模组平台文件夹的贴图包。",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowLocalPacks]": "启用后，下拉列表中会显示来自本地模组文件夹的贴图包。",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowPresetBar]": "启用后，模组窗口顶部将显示预设标签页。隐藏预设栏时，当前启用的预设仍保持生效。",
+  "Options.SECTION[MapTextureReplacer.MapTextureReplacer.Mod]": "地图贴图替换"
+}

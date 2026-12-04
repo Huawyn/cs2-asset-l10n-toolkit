@@ -79,9 +79,10 @@ def main() -> None:
     # 1. extract
     p_ext = sub.add_parser("extract", help="扫描 pdx_mods / mods_subscribed 提取外文资产或功能模组词条")
     p_ext.add_argument("--mods-dir", type=Path, default=None)
-    p_ext.add_argument("--category", default="Asset", choices=("Asset", "Mod", "Plugin"))
+    p_ext.add_argument("--category", default="Asset", choices=("Asset", "Mod"))
     p_ext.add_argument("--include-all-keys", action="store_true")
     p_ext.add_argument("--skip-existing-zh", action="store_true")
+    p_ext.add_argument("--skip-i18n-builtin", action="store_true")
     p_ext.add_argument("--mod-ids", nargs="+", default=None)
     p_ext.add_argument("--import-json", type=Path, default=None, help="直接导入外部导出的 en-US.json 到指定分类")
     p_ext.add_argument("--name", default=None, help="配合 --import-json 指定显示名称")
@@ -147,6 +148,7 @@ def main() -> None:
             category=args.category,
             include_all_keys=args.include_all_keys,
             skip_existing_zh=args.skip_existing_zh,
+            skip_i18n_builtin=args.skip_i18n_builtin,
             only_mod_ids=set(args.mod_ids) if args.mod_ids else None,
             import_json=args.import_json,
             display_name_override=args.name,

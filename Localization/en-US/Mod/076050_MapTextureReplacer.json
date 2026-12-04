@@ -1,0 +1,20 @@
+{
+  "Options.GROUP[MapTextureReplacer.MapTextureReplacer.Mod.CreatorToolsGroup]": "Creator Tools",
+  "Options.GROUP[MapTextureReplacer.MapTextureReplacer.Mod.DisplayGroup]": "Display",
+  "Options.GROUP[MapTextureReplacer.MapTextureReplacer.Mod.OtherGroup]": "Other",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.InUniversalModMenu]": "Show Button in Universal Mod Menu",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ModVersion]": "Mod Version",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ResetModSettings]": "Reset All Settings",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowCameraHeight]": "Show Current Camera Height",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowDownloadedPacks]": "Show Downloaded Packs",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowLocalPacks]": "Show Local Packs",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowPresetBar]": "Show Preset Bar",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.InUniversalModMenu]": "When enabled, the mod button is placed inside the Universal Mod Menu Tray instead of the upper left hand corner.",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ModVersion]": "Installed version of mod",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ResetModSettings]": "Reset Mod Settings to Default Values",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowCameraHeight]": "When enabled, displays a small window in the upper right corner showing the camera's current height above the ground.",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowDownloadedPacks]": "When enabled, packs from the Paradox Mods folder appear in the dropdown.",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowLocalPacks]": "When enabled, packs from the local Mods folder appear in the dropdown.",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowPresetBar]": "When enabled, the preset tabs are shown at the top of the mod window. The active preset stays applied while the bar is hidden.",
+  "Options.SECTION[MapTextureReplacer.MapTextureReplacer.Mod]": "Map Texture Replacer"
+}

@@ -1,0 +1,9 @@
+{
+  "Options.GROUP[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.GeneralSettingsGroup]": "常规",
+  "Options.GROUP[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.OtherSettingsGroup]": "其他",
+  "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.BrushPreviewMod]": "大笔刷尺寸下隐藏物体放置预览",
+  "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.MaxBrushSize]": "最大笔刷尺寸",
+  "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.ModVersion]": "模组版本",
+  "Options.OPTION_DESCRIPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.ModVersion]": "当前已安装的模组版本",
+  "Options.SECTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod]": "笔刷尺寸解锁"
+}

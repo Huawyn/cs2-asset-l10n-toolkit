@@ -779,6 +779,7 @@
   "Options.GROUP[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Sections]": "Sections",
   "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.ExportAllButton]": "Export All Now",
   "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.ExportDemographicsButton]": "Export Demographics Now",
+  "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.ExportOutputPathDisplay]": "Output Folder:\n%USERPROFILE%/AppData/LocalLow/Colossal Order/Cities Skylines II/ModsData/InfoLoomTwo",
   "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.ExportWorkforceButton]": "Export Workforce Now",
   "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.ExportWorkplacesButton]": "Export Workplaces Now",
   "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.adultAgeLimit]": "Adult Age Limit (days)",

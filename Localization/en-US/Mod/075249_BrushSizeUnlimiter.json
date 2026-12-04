@@ -1,0 +1,9 @@
+{
+  "Options.GROUP[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.GeneralSettingsGroup]": "General",
+  "Options.GROUP[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.OtherSettingsGroup]": "Other",
+  "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.BrushPreviewMod]": "Hide Object Placement Preview With Large Brush Sizes",
+  "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.MaxBrushSize]": "Maximum Brush Size",
+  "Options.OPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.ModVersion]": "Mod Version",
+  "Options.OPTION_DESCRIPTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod.MyOptions.ModVersion]": "Installed version of mod",
+  "Options.SECTION[BrushSizeUnlimiter.BrushSizeUnlimiter.Mod]": "Brush Size Unlimiter"
+}

@@ -1,0 +1,7 @@
+{
+  "Options.GROUP[CameraFieldOfView.CameraFieldOfView.Mod.Slider]": "设置",
+  "Options.OPTION[CameraFieldOfView.CameraFieldOfView.Mod.Setting.FieldOfView]": "默认焦距",
+  "Options.OPTION_DESCRIPTION[CameraFieldOfView.CameraFieldOfView.Mod.Setting.FieldOfView]": "更改游戏过程中使用的视野，以及照片模式的默认视野。",
+  "Options.SECTION[CameraFieldOfView.CameraFieldOfView.Mod]": "镜头视野",
+  "Options.TAB[CameraFieldOfView.CameraFieldOfView.Mod.Main]": "主要"
+}

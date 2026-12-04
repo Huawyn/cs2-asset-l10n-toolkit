@@ -14,6 +14,37 @@
       "upstream_has_zh": true,
       "version": "1"
     },
+    "104707": {
+      "category": "Mod",
+      "file": "104707_DetailedDescriptions.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 32,
+      "last_extracted": "2026-12-05T02:51:46+08:00",
+      "mod_id": "104707",
+      "name": "DetailedDescriptions",
+      "sources": [
+        "dll"
+      ],
+      "translated_count": 32,
+      "upstream_has_zh": false,
+      "version": "10"
+    },
+    "104781": {
+      "category": "Mod",
+      "file": "104781_VehicleController.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 87,
+      "last_extracted": "2026-12-05T02:55:10+08:00",
+      "mod_id": "104781",
+      "name": "VehicleController",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 87,
+      "upstream_has_zh": false,
+      "version": "5"
+    },
     "112128": {
       "file": "112128_Street-Lights.json",
       "key_count": 10,
@@ -83,6 +114,21 @@
       "translated_count": 47,
       "upstream_has_zh": false,
       "version": "3"
+    },
+    "124304": {
+      "category": "Mod",
+      "file": "124304_AdvancedSimulationSpeed.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 17,
+      "last_extracted": "2026-12-05T02:32:11+08:00",
+      "mod_id": "124304",
+      "name": "Advanced Simulation Speed",
+      "sources": [
+        "dll"
+      ],
+      "translated_count": 17,
+      "upstream_has_zh": false,
+      "version": "7"
     },
     "126709": {
       "file": "126709_G87_Concrete_Surface_01.json",
@@ -506,6 +552,21 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "138523": {
+      "category": "Mod",
+      "file": "138523_NodeController.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 126,
+      "last_extracted": "2026-12-05T02:53:33+08:00",
+      "mod_id": "138523",
+      "name": "NodeController",
+      "sources": [
+        "dll"
+      ],
+      "translated_count": 126,
+      "upstream_has_zh": false,
+      "version": "13"
+    },
     "138854": {
       "file": "138854_Auto.json",
       "key_count": 2,
@@ -926,6 +987,22 @@
       "translated_count": 2,
       "upstream_has_zh": false,
       "version": "1"
+    },
+    "148616": {
+      "category": "Mod",
+      "file": "148616_AssetMenuTweaks.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 26,
+      "last_extracted": "2026-12-05T02:38:27+08:00",
+      "mod_id": "148616",
+      "name": "Asset Menu Tweaks",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 26,
+      "upstream_has_zh": false,
+      "version": "8"
     },
     "149013": {
       "file": "149013_CSKRIParkingPARCSSet.json",
@@ -1713,6 +1790,22 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "165355": {
+      "category": "Mod",
+      "file": "165355_MedianGrassReplacement.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 540,
+      "last_extracted": "2026-12-05T02:54:30+08:00",
+      "mod_id": "165355",
+      "name": "MedianGrassReplacement",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 540,
+      "upstream_has_zh": true,
+      "version": "19"
+    },
     "165424": {
       "file": "165424_SovietElevatedMetro.json",
       "key_count": 2,
@@ -2078,6 +2171,69 @@
       "upstream_has_zh": false,
       "version": "3"
     },
+    "75249": {
+      "category": "Mod",
+      "file": "075249_BrushSizeUnlimiter.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 7,
+      "last_extracted": "2026-12-05T02:50:29+08:00",
+      "mod_id": "75249",
+      "name": "BrushSizeUnlimiter",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 7,
+      "upstream_has_zh": false,
+      "version": "9"
+    },
+    "76050": {
+      "category": "Mod",
+      "file": "076050_MapTextureReplacer.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 18,
+      "last_extracted": "2026-12-05T02:53:09+08:00",
+      "mod_id": "76050",
+      "name": "MapTextureReplacer",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 18,
+      "upstream_has_zh": false,
+      "version": "17"
+    },
+    "80529": {
+      "category": "Mod",
+      "file": "080529_ExtraAssetsImporter.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 48,
+      "last_extracted": "2026-12-05T02:52:13+08:00",
+      "mod_id": "80529",
+      "name": "ExtraAssetsImporter",
+      "sources": [
+        "dll"
+      ],
+      "translated_count": 48,
+      "upstream_has_zh": true,
+      "version": "44"
+    },
+    "80931": {
+      "category": "Mod",
+      "file": "080931_ToggleableOverlays.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 21,
+      "last_extracted": "2026-12-05T02:54:49+08:00",
+      "mod_id": "80931",
+      "name": "ToggleableOverlays",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 21,
+      "upstream_has_zh": false,
+      "version": "11"
+    },
     "81336": {
       "file": "081336_ParkingLotsByDomeAssetPack.json",
       "key_count": 54,
@@ -2122,7 +2278,7 @@
     "91433": {
       "category": "Mod",
       "file": "091433_Info_Loom.json",
-      "key_count": 859,
+      "key_count": 860,
       "last_extracted": "2026-12-05T02:01:54+08:00",
       "mod_id": "91433",
       "name": "Info Loom",
@@ -2130,7 +2286,7 @@
         "dll",
         "dll_options"
       ],
-      "translated_count": 859,
+      "translated_count": 860,
       "upstream_has_zh": true,
       "version": "49"
     },
@@ -2161,6 +2317,38 @@
       "translated_count": 63,
       "upstream_has_zh": false,
       "version": "10"
+    },
+    "95437": {
+      "category": "Mod",
+      "file": "095437_RegionFlagIcons.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 29,
+      "last_extracted": "2026-12-05T02:54:01+08:00",
+      "mod_id": "95437",
+      "name": "RegionFlagIcons",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 29,
+      "upstream_has_zh": false,
+      "version": "15"
+    },
+    "95872": {
+      "category": "Mod",
+      "file": "095872_CameraFieldOfView.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 5,
+      "last_extracted": "2026-12-05T02:51:15+08:00",
+      "mod_id": "95872",
+      "name": "CameraFieldOfView",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 5,
+      "upstream_has_zh": false,
+      "version": "2"
     },
     "97145": {
       "file": "097145_G87_Vanilla_Asphalt.json",
@@ -2241,5 +2429,5 @@
       "version": "4"
     }
   },
-  "updated_at": "2026-12-05T02:06:44+08:00"
+  "updated_at": "2026-12-05T03:00:26+08:00"
 }

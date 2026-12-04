@@ -46,7 +46,7 @@ def build_system_prompt(glossary: Dict[str, Any], target_locale: str, category: 
         role_desc = f"任务：将用户提供的资产模组本地化条目翻译为地道、简洁的目标语言（目标语言代码：{target_locale}）。"
         extra_rule = "3. 同一资产包内的系列建筑/道具命名风格必须保持统一。"
     else:
-        role_desc = f"任务：将用户提供的功能模组/插件（{category}）界面 UI、设置项及说明文本翻译为地道、简洁、准确的目标语言（目标语言代码：{target_locale}）。"
+        role_desc = f"任务：将用户提供的功能模组（{category}）界面 UI、设置项及说明文本翻译为地道、简洁、准确的目标语言（目标语言代码：{target_locale}）。"
         extra_rule = "3. 按钮、标签页、开关名称要简短直观，设置说明要忠实准确，保留快捷键说明与术语一致性。"
 
     return (

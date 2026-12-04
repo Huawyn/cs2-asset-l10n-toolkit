@@ -16,6 +16,7 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from scripts.common import (
+    CATEGORY_LABELS,
     get_locale_category_dir,
     list_source_entries,
     list_target_locales,
@@ -26,12 +27,6 @@ from scripts.common import (
     setup_console_utf8,
     write_json,
 )
-
-CATEGORY_LABELS = {
-    "Asset": "资产",
-    "Mod": "功能模组",
-    "Plugin": "插件",
-}
 
 
 def _format_entry(

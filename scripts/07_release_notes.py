@@ -20,6 +20,7 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from scripts.common import (
+    CATEGORY_LABELS,
     TRAILING_HEX_HASH_RE,
     get_locale_category_dir,
     list_source_entries,
@@ -31,12 +32,6 @@ from scripts.common import (
     setup_console_utf8,
     write_json,
 )
-
-CATEGORY_LABELS = {
-    "Asset": "资产包",
-    "Mod": "功能模组",
-    "Plugin": "插件",
-}
 
 LOCALE_DISPLAY_NAMES = {
     "zh-HANS": "简体中文",
@@ -187,7 +182,7 @@ def _format_changelog_bullets(curr: Dict[str, Any], diff: Dict[str, Any]) -> Lis
         for p in added_packs:
             by_cat.setdefault(p.get("category") or "Asset", []).append(p)
         parts = []
-        for cat in ("Mod", "Plugin", "Asset"):
+        for cat in ("Mod", "Asset"):
             plist = by_cat.get(cat)
             if not plist:
                 continue

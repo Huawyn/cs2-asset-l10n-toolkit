@@ -779,6 +779,7 @@
   "Options.GROUP[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Sections]": "面板分区",
   "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.ExportAllButton]": "立即全部导出",
   "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.ExportDemographicsButton]": "立即导出人口统计",
+  "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.ExportOutputPathDisplay]": "输出文件夹：\n%USERPROFILE%/AppData/LocalLow/Colossal Order/Cities Skylines II/ModsData/InfoLoomTwo",
   "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.ExportWorkforceButton]": "立即导出劳动力",
   "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.ExportWorkplacesButton]": "立即导出职场数据",
   "Options.OPTION[InfoLoomTwo.InfoLoomTwo.InfoLoomMod.Setting.adultAgeLimit]": "成年人年龄上限（天）",

@@ -6,8 +6,7 @@
   "category_dir": "Asset",
   "categories": [
     "Asset",
-    "Mod",
-    "Plugin"
+    "Mod"
   ],
   "snapshots_dir": "work/snapshots",
   "manifest_path": "manifest.json",

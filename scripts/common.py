@@ -42,6 +42,11 @@ MOD_FOLDER_RE = re.compile(r"^(\d+)_(\d+)$")
 INVALID_FILENAME_CHARS_RE = re.compile(r'[<>:"/\\|?*\x00-\x1f]')
 TRAILING_HEX_HASH_RE = re.compile(r"_[0-9a-fA-F]{12,}$")
 
+CATEGORY_LABELS: Dict[str, str] = {
+    "Asset": "资产包",
+    "Mod": "功能模组",
+}
+
 
 def setup_console_utf8() -> None:
     """Prevent GBK/CP936 UnicodeEncodeError on Windows PowerShell/CMD."""

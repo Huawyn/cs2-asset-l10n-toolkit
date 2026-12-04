@@ -269,8 +269,14 @@ def _guess_mod_display_name(mod_dir: Path, mod_id: str) -> str:
             except Exception:
                 pass
 
+    helper_prefixes = ("0harmony", "reinforced", "newtonsoft", "system.", "microsoft.", "mono.", "unity")
     for ext in ("*.cok", "*.dll"):
-        matches = sorted(mod_dir.glob(ext))
+        matches = [
+            m
+            for m in sorted(mod_dir.glob(ext))
+            if not m.name.lower().startswith(helper_prefixes)
+            and not m.stem.lower().endswith(("_win_x86_64", "_linux_x86_64", "_mac_x86_64"))
+        ]
         if matches:
             return matches[0].stem
 
@@ -328,7 +334,10 @@ def extract_dll_embedded_jsons(raw: bytes) -> Tuple[Dict[str, str], bool]:
         merged.update(d)
     if english_dicts:
         merged.update(english_dicts[0])
-    return merged, has_zh
+    # CS2 Simplified Chinese uses locale ID "zh-HANS". If a DLL only embeds zh-CN.json
+    # without referencing "zh-HANS" anywhere, its Chinese resource won't load in game.
+    has_working_zh = has_zh and (b"zh-HANS" in raw or "zh-HANS".encode("utf-16le") in raw)
+    return merged, has_working_zh
 
 
 def extract_dll_options_locale(dll_path: Path, raw: bytes) -> Dict[str, str]:
@@ -633,12 +642,50 @@ def extract_from_mod_dir(
     return merged, has_target_locale, sorted(sources_used)
 
 
+def load_i18n_everywhere_builtin_keys(mods_dir: Path, target_locale: str) -> Set[str]:
+    """Load all localization keys already translated by I18n EveryWhere (PDX ID 75426) itself."""
+    if not mods_dir.exists():
+        return set()
+    latest_ver = -1
+    latest_dir: Optional[Path] = None
+    for entry in mods_dir.iterdir():
+        if not entry.is_dir():
+            continue
+        parsed = parse_mod_folder_name(entry.name)
+        if parsed and parsed[0] == "75426":
+            ver = int(parsed[1])
+            if ver >= latest_ver:
+                latest_ver = ver
+                latest_dir = entry
+    if latest_dir is None:
+        return set()
+
+    loc_dir = latest_dir / "Localization" / target_locale
+    if not loc_dir.exists():
+        return set()
+
+    keys: Set[str] = set()
+    for jf in loc_dir.rglob("*.json"):
+        if not jf.is_file():
+            continue
+        try:
+            data = read_json(jf)
+            if isinstance(data, dict):
+                for k, v in data.items():
+                    if isinstance(k, str) and isinstance(v, str) and v.strip():
+                        keys.add(k)
+        except Exception:
+            continue
+    return keys
+
+
 def run_extract(
     config_path: Optional[Path] = None,
     mods_dir_override: Optional[Path] = None,
     category: str = "Asset",
     include_all_keys: bool = False,
     skip_existing_zh: bool = False,
+    skip_i18n_builtin: bool = False,
     only_mod_ids: Optional[Set[str]] = None,
     import_json: Optional[Path] = None,
     display_name_override: Optional[str] = None,
@@ -652,7 +699,7 @@ def run_extract(
     asset_prefixes: List[str] = cfg.get("asset_key_prefixes", ["Assets.NAME[", "Assets.DESCRIPTION["])
     skip_mod_ids: Set[str] = {str(x) for x in cfg.get("skip_mod_ids", [])}
 
-    is_code_category = category in ("Mod", "Plugin")
+    is_code_category = category == "Mod"
     effective_include_all = include_all_keys or is_code_category
 
     en_cat_dir = get_locale_category_dir(cfg, "en-US", category)
@@ -739,12 +786,15 @@ def run_extract(
         if prev is None or ver_num >= prev[0]:
             latest_mod_dirs[mod_id] = (ver_num, ver_str, entry)
 
+    i18n_builtin_keys = load_i18n_everywhere_builtin_keys(mods_dir, target_locale)
+
     stats = {
         "scanned": 0,
         "extracted": 0,
         "updated": 0,
         "skipped_no_keys": 0,
         "skipped_has_zh": 0,
+        "skipped_i18n_builtin": 0,
         "total_keys": 0,
     }
 
@@ -761,6 +811,16 @@ def run_extract(
 
         if not entries:
             stats["skipped_no_keys"] += 1
+            continue
+
+        i18n_covered = sum(1 for k in entries if k in i18n_builtin_keys)
+        i18n_full = len(entries) > 0 and i18n_covered >= len(entries)
+
+        if (skip_existing_zh or skip_i18n_builtin) and i18n_full:
+            stats["skipped_i18n_builtin"] += 1
+            print(
+                f"[跳过] {mod_id}_v{ver_str}: I18n EveryWhere 本体已完整内置 {target_locale} 翻译 ({i18n_covered}/{len(entries)})"
+            )
             continue
 
         if skip_existing_zh and (has_zh or _is_native_chinese_entries(entries)):
@@ -795,6 +855,7 @@ def run_extract(
             "file": filename,
             "sources": sources,
             "upstream_has_zh": has_zh,
+            "i18n_builtin_covered": i18n_covered,
             "key_count": len(entries),
             "translated_count": translated_count,
             "last_extracted": now_iso(),
@@ -803,10 +864,15 @@ def run_extract(
         stats["extracted"] += 1
         stats["total_keys"] += len(entries)
         tag = "新增" if is_new else "同步"
-        zh_flag = " (原包已有中文)" if has_zh else ""
+        flags = []
+        if has_zh:
+            flags.append("原模组含中文资源")
+        if i18n_covered:
+            flags.append(f"I18n EveryWhere 已内置 {i18n_covered}/{len(entries)} 条")
+        flag_str = f" ({'；'.join(flags)})" if flags else ""
         print(
             f"[{tag}/{category}] {filename} (v{ver_str}) -> "
-            f"{len(entries)} 条词条 [{','.join(sources)}]{zh_flag}"
+            f"{len(entries)} 条词条 [{','.join(sources)}]{flag_str}"
         )
 
     save_manifest(manifest_path, manifest)
@@ -822,9 +888,10 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="扫描 CS2 模组缓存并提取外文资产/功能模组本地化词条")
     parser.add_argument("--config", type=Path, default=None, help="自定义 config.json 路径")
     parser.add_argument("--mods-dir", type=Path, default=None, help="手动指定 pdx_mods / mods_subscribed 路径")
-    parser.add_argument("--category", default="Asset", choices=("Asset", "Mod", "Plugin"), help="目标分类目录")
+    parser.add_argument("--category", default="Asset", choices=("Asset", "Mod"), help="目标分类目录")
     parser.add_argument("--include-all-keys", action="store_true", help="提取全部本地化 Key")
-    parser.add_argument("--skip-existing-zh", action="store_true", help="跳过自带目标语言或原生中文的模组")
+    parser.add_argument("--skip-existing-zh", action="store_true", help="跳过自带目标语言、原生中文或 I18n EveryWhere 已完整内置的模组")
+    parser.add_argument("--skip-i18n-builtin", action="store_true", help="仅跳过 I18n EveryWhere 本体已完整内置翻译的模组")
     parser.add_argument("--mod-ids", nargs="+", default=None, help="只扫描指定的 ModID 列表")
     parser.add_argument("--import-json", type=Path, default=None, help="直接导入外部导出的 en-US.json")
     parser.add_argument("--name", default=None, help="配合 --import-json 或 --mod-ids 指定显示名称")
@@ -835,6 +902,7 @@ def main() -> None:
         category=args.category,
         include_all_keys=args.include_all_keys,
         skip_existing_zh=args.skip_existing_zh,
+        skip_i18n_builtin=args.skip_i18n_builtin,
         only_mod_ids=set(args.mod_ids) if args.mod_ids else None,
         import_json=args.import_json,
         display_name_override=args.name,

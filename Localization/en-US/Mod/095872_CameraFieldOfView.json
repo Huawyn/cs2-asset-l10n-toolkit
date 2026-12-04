@@ -1,0 +1,7 @@
+{
+  "Options.GROUP[CameraFieldOfView.CameraFieldOfView.Mod.Slider]": "Settings",
+  "Options.OPTION[CameraFieldOfView.CameraFieldOfView.Mod.Setting.FieldOfView]": "Default Focal Length",
+  "Options.OPTION_DESCRIPTION[CameraFieldOfView.CameraFieldOfView.Mod.Setting.FieldOfView]": "Changes the field of view used during gameplay, and the default field of view for photo mode.",
+  "Options.SECTION[CameraFieldOfView.CameraFieldOfView.Mod]": "Camera Field Of View",
+  "Options.TAB[CameraFieldOfView.CameraFieldOfView.Mod.Main]": "Main"
+}
