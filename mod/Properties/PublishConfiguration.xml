@@ -56,10 +56,10 @@
   <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/mod-asset-packs-multi-language-localization-collection-id-170667.1953150/" />
 
   <!-- 版本号与更新日志 -->
-  <ModVersion Value="1.0.2" />
+  <ModVersion Value="1.0.3" />
   <GameVersion Value="1.*" />
   <ChangeLog>
-- 新增 24 个资产包（包含China Pack (官方中国区域包 Find It 建筑补全)、SECCellTower01、PHONEBOOTH、UKPostbox、UK Newsagents等），总收录增至 159 个资产包、2736 条对齐官方术语的译文。
+- 校对并优化现有译文，当前共收录 159 个资产包、2736 条对齐官方术语的译文。
   </ChangeLog>
 
   <!-- 硬依赖：I18n EveryWhere (Paradox Mods ID: 75426) -->
