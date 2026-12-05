@@ -13,10 +13,10 @@
   "Assets.DESCRIPTION[Dome Double Parking 02]": "双排停车位，可停放4辆车，两侧均可进出",
   "Assets.DESCRIPTION[Dome Electric Parking 01]": "电动车停车位，可停放2辆车",
   "Assets.DESCRIPTION[Dome Electric Parking 02]": "电动车停车位，可停放4辆车",
-  "Assets.DESCRIPTION[Dome Invisible Parking 01]": "隐形停车位，可停放1辆车，启用“显示标记”选项以查看停车位",
-  "Assets.DESCRIPTION[Dome Invisible Parking 02]": "隐形停车位，可停放2辆车，启用“显示标记”选项以查看停车位",
-  "Assets.DESCRIPTION[Dome Invisible Parking 03]": "隐形停车位，可停放3辆车，启用“显示标记”选项以查看停车位",
-  "Assets.DESCRIPTION[Dome Invisible Sideways Parking 01]": "隐形侧向停车位，可停放1辆车，启用“显示标记”选项以查看停车位",
+  "Assets.DESCRIPTION[Dome Invisible Parking 01]": "隐形停车位，可停放1辆车，启用「显示标记」选项即可查看停车位",
+  "Assets.DESCRIPTION[Dome Invisible Parking 02]": "隐形停车位，可停放2辆车，启用「显示标记」选项即可查看停车位",
+  "Assets.DESCRIPTION[Dome Invisible Parking 03]": "隐形停车位，可停放3辆车，启用「显示标记」选项即可查看停车位",
+  "Assets.DESCRIPTION[Dome Invisible Sideways Parking 01]": "隐形侧向停车位，可停放1辆车，启用「显示标记」选项即可查看停车位",
   "Assets.DESCRIPTION[Dome Motorbike Parking 01]": "摩托车停车位，可停放1辆车，小型汽车也可使用",
   "Assets.DESCRIPTION[Dome Motorbike Parking 02]": "摩托车停车位，可停放2辆车，小型汽车也可使用",
   "Assets.DESCRIPTION[Dome Motorbike Parking 03]": "摩托车停车位，可停放3辆车，小型汽车也可使用",
@@ -51,6 +51,6 @@
   "Assets.NAME[Dome Parking 02]": "多姆停车位02",
   "Assets.NAME[Dome Parking 03]": "多姆停车位03",
   "Assets.NAME[Dome Sideways Parking 01]": "多姆侧向停车位01",
-  "Assets.SUB_SERVICE_DESCRIPTION[DomeRoadsParking]": "多姆制作的一系列资产，助您打造完美的自定义停车场：从单个停车位到大型资产！",
+  "Assets.SUB_SERVICE_DESCRIPTION[DomeRoadsParking]": "「多姆」制作的一系列资产，助您打造完美的自定义停车场：从单个停车位到大型资产！",
   "SubServices.NAME[DomeRoadsParking]": "多姆停车场"
 }

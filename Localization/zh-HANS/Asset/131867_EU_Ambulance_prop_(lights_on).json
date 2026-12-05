@@ -1,0 +1,18 @@
+{
+  "Assets.NAME[CarBlueWarningSource (always on)]": "汽车蓝色警示光源（常亮）",
+  "Assets.NAME[CarHeadlightSource (always on)]": "汽车前照灯光源（常亮）",
+  "Assets.NAME[CarRedWarningSource (lights always on)]": "汽车红色警示光源（灯光常亮）",
+  "Assets.NAME[CarWhiteWarningSource (always on)]": "汽车白色警示光源（常亮）",
+  "Assets.NAME[EU Ambulance prop (lights on pack)]": "欧式救护车道具（亮灯）",
+  "Assets.NAME[EU Firetruck prop (lights on pack)]": "欧式消防车道具（亮灯）",
+  "Assets.NAME[EU_Ambulance01 Mesh (lights on)]": "欧式救护车01模型（亮灯）",
+  "Assets.NAME[EU_FireTruck01 Mesh (lights on)]": "欧式消防车01模型（亮灯）",
+  "Assets.NAME[EU_PoliceVehicle01 Mesh (lights on)]": "欧式警车01模型（亮灯）",
+  "Assets.NAME[Eu Police vehicle prop (Lights on pack)]": "欧式警车道具（亮灯）（复制版）",
+  "Assets.NAME[NA Ambulance prop (lights on pack)]": "北美救护车道具（亮灯包）",
+  "Assets.NAME[NA Firetruck prop (lights on pack)]": "北美消防车道具（亮灯）",
+  "Assets.NAME[NA Police vehicle prop (lights on pack)]": "北美警车道具（亮灯）",
+  "Assets.NAME[NA_Ambulance01 Mesh (lights on)]": "北美救护车01模型（亮灯）",
+  "Assets.NAME[NA_FireTruck01 Mesh (lights on)]": "北美消防车01模型（亮灯）",
+  "Assets.NAME[NA_PoliceVehicle01 Mesh (lights on)]": "北美警车01模型（亮灯）"
+}

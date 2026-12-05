@@ -1,0 +1,14 @@
+{
+  "Assets.DESCRIPTION[W7AmbulanceMaintenanceDepot]": "提高医院效率",
+  "Assets.DESCRIPTION[W7BloodBank]": "用于储存和保存献血所采集血液的中心，以备日后输血使用。",
+  "Assets.DESCRIPTION[W7EquinotherapyCenter]": "马术治疗中心提供一系列涉及马匹及其他马科动物的活动疗法，以促进人类身心健康。",
+  "Assets.DESCRIPTION[W7InfectologyCenter]": "帮助市民从传染病中康复的中心。",
+  "Assets.DESCRIPTION[W7MoreHealthcare]": "更多医疗卫生",
+  "Assets.DESCRIPTION[W7TraumatologyClinic]": "帮助市民从伤病中康复的诊所。",
+  "Assets.NAME[W7AmbulanceMaintenanceDepot]": "救护车维修站",
+  "Assets.NAME[W7BloodBank]": "血库",
+  "Assets.NAME[W7EquinotherapyCenter]": "马术治疗中心",
+  "Assets.NAME[W7InfectologyCenter]": "传染病中心",
+  "Assets.NAME[W7MoreHealthcare]": "更多医疗卫生",
+  "Assets.NAME[W7TraumatologyClinic]": "创伤科诊所"
+}

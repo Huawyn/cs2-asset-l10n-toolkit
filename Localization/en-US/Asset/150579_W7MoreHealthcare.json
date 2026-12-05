@@ -1,0 +1,14 @@
+{
+  "Assets.DESCRIPTION[W7AmbulanceMaintenanceDepot]": "Improve hospital efficiency",
+  "Assets.DESCRIPTION[W7BloodBank]": "Is a center where blood gathered as a result of blood donation is stored and preserved for later use in blood transfusion. ",
+  "Assets.DESCRIPTION[W7EquinotherapyCenter]": "Equinotherapy Center encompasses a range of treatments that involve activities with horses and other equines to promote human physical and mental health.",
+  "Assets.DESCRIPTION[W7InfectologyCenter]": "Center that help citizens revover from infectious diseases.",
+  "Assets.DESCRIPTION[W7MoreHealthcare]": "More Healthcare",
+  "Assets.DESCRIPTION[W7TraumatologyClinic]": "Clinic that help citizens revover from injuries.",
+  "Assets.NAME[W7AmbulanceMaintenanceDepot]": "Ambulance Maintenance Depot",
+  "Assets.NAME[W7BloodBank]": "Blood Bank",
+  "Assets.NAME[W7EquinotherapyCenter]": "Equinotherapy Center",
+  "Assets.NAME[W7InfectologyCenter]": "Infectology Center",
+  "Assets.NAME[W7MoreHealthcare]": "More Healthcare",
+  "Assets.NAME[W7TraumatologyClinic]": "Traumatology Clinic"
+}

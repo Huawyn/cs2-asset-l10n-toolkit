@@ -1,6 +1,6 @@
 {
   "Assets.DESCRIPTION[FreedomSubwayStationBuilding]": "创建车站模块，为地铁、火车和有轨电车添加不同深度的站台，并为行人创建入口。新更新后，它可作为隐形入口使用。将其放置在路边，之后即可点击。",
-  "Assets.DESCRIPTION[FreedomSubwayStationInvisibleEntranceUpgrade]": "可放置在建筑内部并通过隐形人行路径连接的入口",
+  "Assets.DESCRIPTION[FreedomSubwayStationInvisibleEntranceUpgrade]": "可放置在建筑内部并通过隐形步行小路连接的入口",
   "Assets.NAME[FreedomBusStation01]": "自由巴士站01",
   "Assets.NAME[FreedomBusStation02]": "自由巴士站02",
   "Assets.NAME[FreedomSubwayStation02]": "自由地铁站02",

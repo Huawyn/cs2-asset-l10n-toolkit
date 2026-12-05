@@ -46,9 +46,11 @@
       "version": "5"
     },
     "112128": {
+      "category": "Asset",
       "file": "112128_Street-Lights.json",
+      "i18n_builtin_covered": 0,
       "key_count": 10,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:22+08:00",
       "mod_id": "112128",
       "name": "Street-Lights",
       "sources": [
@@ -60,9 +62,11 @@
       "version": "1"
     },
     "114483": {
+      "category": "Asset",
       "file": "114483_Taller_Trees.json",
+      "i18n_builtin_covered": 0,
       "key_count": 15,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:24+08:00",
       "mod_id": "114483",
       "name": "Taller Trees",
       "sources": [
@@ -74,9 +78,11 @@
       "version": "1"
     },
     "115132": {
+      "category": "Asset",
       "file": "115132_Fences.json",
+      "i18n_builtin_covered": 0,
       "key_count": 43,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:24+08:00",
       "mod_id": "115132",
       "name": "Fences",
       "sources": [
@@ -88,9 +94,11 @@
       "version": "1"
     },
     "115233": {
+      "category": "Asset",
       "file": "115233_Bollards.json",
+      "i18n_builtin_covered": 0,
       "key_count": 6,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:24+08:00",
       "mod_id": "115233",
       "name": "Bollards",
       "sources": [
@@ -130,10 +138,60 @@
       "upstream_has_zh": false,
       "version": "7"
     },
-    "126709": {
-      "file": "126709_G87_Concrete_Surface_01.json",
+    "126486": {
+      "category": "Asset",
+      "file": "126486_Brickworks02-Mixed_L1_4x4.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 28,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "126486",
+      "name": "Brickworks02-Mixed_L1_4x4_b04561898a8efc3a827537d7f0922dfe",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 28,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "126645": {
+      "category": "Asset",
+      "file": "126645_trist1322-Eastborne.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 4,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "126645",
+      "name": "trist1322-Eastborne_80a5db49579a0d4c74cf0832acab5396",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "126662": {
+      "category": "Asset",
+      "file": "126662_WGRaven-01.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "126662",
+      "name": "WGRaven-01_892371ae5a3cbfa86817270823bfc6e4",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "126709": {
+      "category": "Asset",
+      "file": "126709_G87_Concrete_Surface_01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
       "mod_id": "126709",
       "name": "G87 Concrete Surface 01",
       "sources": [
@@ -145,9 +203,11 @@
       "version": "3"
     },
     "126751": {
+      "category": "Asset",
       "file": "126751_G87_Vanilla_Asphalt_Surface_UM.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:27+08:00",
       "mod_id": "126751",
       "name": "G87 Vanilla Asphalt Surface UM",
       "sources": [
@@ -159,9 +219,11 @@
       "version": "1"
     },
     "126838": {
+      "category": "Asset",
       "file": "126838_Laclassy2.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:27+08:00",
       "mod_id": "126838",
       "name": "Laclassy2_ae658dc520bd0a7219270292e5cefa0d",
       "sources": [
@@ -171,6 +233,38 @@
       "translated_count": 2,
       "upstream_has_zh": false,
       "version": "13"
+    },
+    "127021": {
+      "category": "Asset",
+      "file": "127021_EU_Residential_Low_Modern.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 731,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "127021",
+      "name": "EU Residential Low Modern",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 731,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "127063": {
+      "category": "Asset",
+      "file": "127063_officemiraemotors3x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "127063",
+      "name": "officemiraemotors3x2_c88c652f7f91b218f3e20b93f5ad0c87",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
     },
     "127244": {
       "file": "127244_SECCellTower01.json",
@@ -187,9 +281,11 @@
       "version": "1"
     },
     "127313": {
+      "category": "Asset",
       "file": "127313_Subway_Underpass_Crossing_Entrance.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:27+08:00",
       "mod_id": "127313",
       "name": "Subway Underpass Crossing Entrance",
       "sources": [
@@ -200,10 +296,144 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "127361": {
+      "category": "Asset",
+      "file": "127361_ExtractorOffshoreOilRig-Pipe.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "127361",
+      "name": "ExtractorOffshoreOilRig-Pipe",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "127780": {
+      "category": "Asset",
+      "file": "127780_UV_Residential_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 420,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "127780",
+      "name": "UV Residential Low",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 420,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "127892": {
+      "category": "Asset",
+      "file": "127892_NA_Residential_Medium_Suburban.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 149,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "127892",
+      "name": "NA Residential Medium Suburban",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 149,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "127894": {
+      "category": "Asset",
+      "file": "127894_NA_Residential_Medium_Old.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 401,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "127894",
+      "name": "NA Residential Medium Old",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 401,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "127905": {
+      "category": "Asset",
+      "file": "127905_UV_Commercial_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 332,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "127905",
+      "name": "UV Commercial Low",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 332,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "127912": {
+      "category": "Asset",
+      "file": "127912_UV_Commercial_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 407,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "127912",
+      "name": "UV Commercial Low",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 407,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "127968": {
+      "category": "Asset",
+      "file": "127968_narrowlow.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 10,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "127968",
+      "name": "narrowlow",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 10,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "128008": {
+      "category": "Asset",
+      "file": "128008_UV_Office_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 95,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "128008",
+      "name": "UV Office Low",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 95,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "128073": {
+      "category": "Asset",
       "file": "128073_StairLanding2x1m.json",
+      "i18n_builtin_covered": 0,
       "key_count": 16,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:27+08:00",
       "mod_id": "128073",
       "name": "StairLanding2x1m_405eeb2e02de1dede20043a768713dd5",
       "sources": [
@@ -214,10 +444,28 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "128304": {
+      "category": "Asset",
+      "file": "128304_1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "128304",
+      "name": "1_6b4833a580ec694d0e2984767ee4bd66",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "128337": {
+      "category": "Asset",
       "file": "128337_TheContinent1.json",
+      "i18n_builtin_covered": 0,
       "key_count": 4,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:27+08:00",
       "mod_id": "128337",
       "name": "TheContinent1_f9941405c8a43895f9d71d466ad5682b",
       "sources": [
@@ -227,6 +475,22 @@
       "translated_count": 4,
       "upstream_has_zh": false,
       "version": "4"
+    },
+    "128411": {
+      "category": "Asset",
+      "file": "128411_NAZ_Mixed01_L1_1x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 31,
+      "last_extracted": "2026-12-05T12:26:27+08:00",
+      "mod_id": "128411",
+      "name": "NAZ_Mixed01_L1_1x2",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 31,
+      "upstream_has_zh": false,
+      "version": "2"
     },
     "128453": {
       "file": "128453_PHONEBOOTH.json",
@@ -256,10 +520,125 @@
       "upstream_has_zh": false,
       "version": "5"
     },
+    "128673": {
+      "category": "Asset",
+      "file": "128673_StarQ_Single_Family_Residential.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 858,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "128673",
+      "name": "StarQ Single Family Residential",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 858,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "128699": {
+      "category": "Asset",
+      "file": "128699_StarQ_EU_Office_Medium.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 224,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "128699",
+      "name": "StarQ EU Office Medium",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 224,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "128706": {
+      "category": "Asset",
+      "file": "128706_StarQ_EU_Residential_Mixed_Office_Old_Town.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1928,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "128706",
+      "name": "StarQ EU Residential Mixed Office Old Town",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1928,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "128707": {
+      "category": "Asset",
+      "file": "128707_StarQ_UbPr_Residential_Mixed_Office.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 122,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "128707",
+      "name": "StarQ UbPr Residential Mixed Office",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 122,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "128877": {
+      "category": "Asset",
+      "file": "128877_UV_Residential_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 242,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "128877",
+      "name": "UV Residential Low",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 242,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "128934": {
+      "category": "Asset",
+      "file": "128934_Walmart.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 3,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "128934",
+      "name": "Walmart_a356c2fe17432edb5b5e275d0f1b1717",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 3,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "129492": {
+      "category": "Asset",
+      "file": "129492_Fire_and_Ambulance_station.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "129492",
+      "name": "Fire and Ambulance station",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
     "129958": {
+      "category": "Asset",
       "file": "129958_guardrailConcrete1m.json",
+      "i18n_builtin_covered": 0,
       "key_count": 54,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:28+08:00",
       "mod_id": "129958",
       "name": "guardrailConcrete1m_8998b4c25222fca81b7f3036bbf1d5b4",
       "sources": [
@@ -267,6 +646,22 @@
         "loc"
       ],
       "translated_count": 54,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "130264": {
+      "category": "Asset",
+      "file": "130264_zhongshibieshu.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "130264",
+      "name": "zhongshibieshu_988eec29877bed04e888bf6c369a5012",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
       "upstream_has_zh": false,
       "version": "1"
     },
@@ -285,9 +680,11 @@
       "version": "8"
     },
     "130495": {
+      "category": "Asset",
       "file": "130495_raisedPlanter1x1.json",
+      "i18n_builtin_covered": 0,
       "key_count": 32,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:28+08:00",
       "mod_id": "130495",
       "name": "raisedPlanter1x1_f4a68f19df7d7dab0da774ed3bc954d2",
       "sources": [
@@ -298,10 +695,60 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "130603": {
+      "category": "Asset",
+      "file": "130603_EU_A1_L1_2x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 6,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "130603",
+      "name": "EU_A1_L1_2x2_27ccb1b7658c409591376503cb597c43",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 6,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "130611": {
+      "category": "Asset",
+      "file": "130611_ITOIntegratedDoctorsOffice1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 4,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "130611",
+      "name": "ITOIntegratedDoctorsOffice1",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "130800": {
+      "category": "Asset",
+      "file": "130800_AUS_Terrace_House_Row_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 66,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "130800",
+      "name": "AUS Terrace House Row Low",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 66,
+      "upstream_has_zh": false,
+      "version": "9"
+    },
     "130868": {
+      "category": "Asset",
       "file": "130868_CSKRPilotiVillaABCD.json",
+      "i18n_builtin_covered": 0,
       "key_count": 8,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:28+08:00",
       "mod_id": "130868",
       "name": "CSKRPilotiVillaABCD",
       "sources": [
@@ -312,10 +759,140 @@
       "upstream_has_zh": false,
       "version": "5"
     },
-    "132517": {
-      "file": "132517_csemart.json",
+    "130898": {
+      "category": "Asset",
+      "file": "130898_JP_Residential_Low_Compact.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 111,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "130898",
+      "name": "JP Residential Low Compact",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 111,
+      "upstream_has_zh": false,
+      "version": "17"
+    },
+    "130947": {
+      "category": "Asset",
+      "file": "130947_BR_Residential_Low.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "130947",
+      "name": "BR Residential Low",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "131413": {
+      "category": "Asset",
+      "file": "131413_EXPORT.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "131413",
+      "name": "EXPORT_9ff58527a457611d0bd6dbd8954b508b",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "131506": {
+      "category": "Asset",
+      "file": "131506_EU_CorbuCult1_L1_2x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "131506",
+      "name": "EU_CorbuCult1_L1_2x2_876133af271f8e0bd62d0a71c139b1d1",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "131746": {
+      "category": "Asset",
+      "file": "131746_ITOAmbulanceStation.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 6,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "131746",
+      "name": "ITOAmbulanceStation",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 6,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "131867": {
+      "category": "Asset",
+      "file": "131867_EU_Ambulance_prop_(lights_on).json",
+      "i18n_builtin_covered": 0,
+      "key_count": 16,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "131867",
+      "name": "EU Ambulance prop (lights on)",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 16,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "132207": {
+      "category": "Asset",
+      "file": "132207_BrutalistOfficeBuilding.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "132207",
+      "name": "BrutalistOfficeBuilding_44f40537e0ce12e936769d7fd84c7dd1",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "132399": {
+      "category": "Asset",
+      "file": "132399_OldWarehouse.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 5,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "132399",
+      "name": "OldWarehouse",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 5,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "132517": {
+      "category": "Asset",
+      "file": "132517_csemart.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
       "mod_id": "132517",
       "name": "csemart_8316e7b11fe52a42850ca96c2af2cc34",
       "sources": [
@@ -326,10 +903,60 @@
       "upstream_has_zh": false,
       "version": "1"
     },
-    "133209": {
-      "file": "133209_Yeouido_XI.json",
+    "132598": {
+      "category": "Asset",
+      "file": "132598_DoctorsHouse_NA_L3_3x3.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "132598",
+      "name": "DoctorsHouse_NA_L3_3x3",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "132677": {
+      "category": "Asset",
+      "file": "132677_MobileHome01_L1_1x3.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 79,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "132677",
+      "name": "MobileHome01_L1_1x3",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 79,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "132754": {
+      "category": "Asset",
+      "file": "132754_JP_MedicalClinicSmall01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "132754",
+      "name": "JP_MedicalClinicSmall01",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "133209": {
+      "category": "Asset",
+      "file": "133209_Yeouido_XI.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
       "mod_id": "133209",
       "name": "Yeouido XI_6cc80a99a38b010ad513a0303017ffd5",
       "sources": [
@@ -354,10 +981,44 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "133515": {
+      "category": "Asset",
+      "file": "133515_FR_Residential_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 82,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "133515",
+      "name": "FR Residential Low",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 82,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "133543": {
+      "category": "Asset",
+      "file": "133543_Mediterranean_Residential_Mixed.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 75,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "133543",
+      "name": "Mediterranean Residential Mixed",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 75,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "133606": {
+      "category": "Asset",
       "file": "133606_csstarbucksdt.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:28+08:00",
       "mod_id": "133606",
       "name": "csstarbucksdt_8907ae6ccca9450b893145ed3650ff9f",
       "sources": [
@@ -368,10 +1029,28 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "133825": {
+      "category": "Asset",
+      "file": "133825_EU_ModernOffice_L1_4x4.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "133825",
+      "name": "EU_ModernOffice_L1_4x4_19802def6638e2307adb9a04d3b75334",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "6"
+    },
     "134038": {
+      "category": "Asset",
       "file": "134038_Volchoria_Map_Theme_2K_test.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:28+08:00",
       "mod_id": "134038",
       "name": "Volchoria Map Theme 2K test",
       "sources": [
@@ -381,6 +1060,22 @@
       "translated_count": 1,
       "upstream_has_zh": false,
       "version": "1"
+    },
+    "134115": {
+      "category": "Asset",
+      "file": "134115_BuceesSign.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 3,
+      "last_extracted": "2026-12-05T12:26:28+08:00",
+      "mod_id": "134115",
+      "name": "BuceesSign_349772ffa0de0e5f668ba8d9fed8786d",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 3,
+      "upstream_has_zh": false,
+      "version": "2"
     },
     "134186": {
       "file": "134186_PostBox.json",
@@ -412,9 +1107,11 @@
       "version": "3"
     },
     "134530": {
+      "category": "Asset",
       "file": "134530_cskrstonefencewall2m.json",
+      "i18n_builtin_covered": 0,
       "key_count": 8,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:28+08:00",
       "mod_id": "134530",
       "name": "cskrstonefencewall2m_6d3f5cc723823b229eb90c5835e6cc11",
       "sources": [
@@ -426,9 +1123,11 @@
       "version": "1"
     },
     "134562": {
+      "category": "Asset",
       "file": "134562_Bench.json",
+      "i18n_builtin_covered": 0,
       "key_count": 42,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "134562",
       "name": "Bench_b91a9359ed01eaae5e19e28924f0fb69",
       "sources": [
@@ -440,9 +1139,11 @@
       "version": "8"
     },
     "134788": {
+      "category": "Asset",
       "file": "134788_FKI_Head_Office_Building.json",
+      "i18n_builtin_covered": 0,
       "key_count": 12,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "134788",
       "name": "FKI Head Office Building_2d61a91d36a93ce0c8b424b75618d33e",
       "sources": [
@@ -454,9 +1155,11 @@
       "version": "2"
     },
     "135181": {
+      "category": "Asset",
       "file": "135181_SoFi_Stand_Straight_Stack.json",
+      "i18n_builtin_covered": 0,
       "key_count": 28,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "135181",
       "name": "SoFi Stand Straight Stack_b963873389f42bb3c484e42ac0d2e0fd",
       "sources": [
@@ -468,10 +1171,28 @@
       "upstream_has_zh": false,
       "version": "10"
     },
+    "135609": {
+      "category": "Asset",
+      "file": "135609_Church001.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:29+08:00",
+      "mod_id": "135609",
+      "name": "Church001_b600a94e2cf87c4a15e412e35584f0fe",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
     "136089": {
+      "category": "Asset",
       "file": "136089_Yeouido_Park_Centre.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "136089",
       "name": "Yeouido Park Centre_f49d7f6ec8e920680c67b0aa7f8e1a69",
       "sources": [
@@ -482,10 +1203,28 @@
       "upstream_has_zh": false,
       "version": "4"
     },
+    "136268": {
+      "category": "Asset",
+      "file": "136268_NA_GovernmentOffice.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:29+08:00",
+      "mod_id": "136268",
+      "name": "NA_GovernmentOffice_23bcd62f453b98df905d6cf0887350a5",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "9"
+    },
     "136474": {
+      "category": "Asset",
       "file": "136474_RusOffice.json",
+      "i18n_builtin_covered": 0,
       "key_count": 4,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "136474",
       "name": "RusOffice_027423e95d81e5ab9cbb0a1a735671aa",
       "sources": [
@@ -497,9 +1236,11 @@
       "version": "1"
     },
     "136910": {
+      "category": "Asset",
       "file": "136910_KR_Apartment.json",
+      "i18n_builtin_covered": 0,
       "key_count": 8,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "136910",
       "name": "KR Apartment_567a9d691548fef82f50ad75dde0209c",
       "sources": [
@@ -510,10 +1251,61 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "136954": {
+      "category": "Asset",
+      "file": "136954_IndustrialAgricultureHub93_L5.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 59,
+      "last_extracted": "2026-12-05T12:26:29+08:00",
+      "mod_id": "136954",
+      "name": "IndustrialAgricultureHub93_L5",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 59,
+      "upstream_has_zh": false,
+      "version": "17"
+    },
+    "137059": {
+      "category": "Asset",
+      "file": "137059_IndustrialFarmingHub103_L5.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 55,
+      "last_extracted": "2026-12-05T12:26:29+08:00",
+      "mod_id": "137059",
+      "name": "IndustrialFarmingHub103_L5",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 55,
+      "upstream_has_zh": false,
+      "version": "9"
+    },
+    "137439": {
+      "category": "Asset",
+      "file": "137439_KansaiJP_Nara_Pack_Filter.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 16,
+      "last_extracted": "2026-12-05T12:26:29+08:00",
+      "mod_id": "137439",
+      "name": "KansaiJP Nara Pack Filter",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 16,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
     "137550": {
+      "category": "Asset",
       "file": "137550_GT_Tower.json",
+      "i18n_builtin_covered": 0,
       "key_count": 3,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "137550",
       "name": "GT Tower_ec1d5f22a56b071086603ae327fd8d2e",
       "sources": [
@@ -525,9 +1317,11 @@
       "version": "2"
     },
     "137766": {
+      "category": "Asset",
       "file": "137766_Panel.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "137766",
       "name": "Panel_270fd4e2379e5ac0720f97cd348da4cf",
       "sources": [
@@ -538,10 +1332,45 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "137791": {
+      "category": "Asset",
+      "file": "137791_SlumsPack.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 302,
+      "last_extracted": "2026-12-05T12:26:29+08:00",
+      "mod_id": "137791",
+      "name": "SlumsPack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 302,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "137819": {
+      "category": "Asset",
+      "file": "137819_CHI_ResidentialLow01_L1_2x5.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 324,
+      "last_extracted": "2026-12-05T12:26:29+08:00",
+      "mod_id": "137819",
+      "name": "CHI_ResidentialLow01_L1_2x5",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 324,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
     "138071": {
+      "category": "Asset",
       "file": "138071_CSDoanXiApt30.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "138071",
       "name": "CSDoanXiApt30_bf6ae971892c93dc4b6680751cfcb03f",
       "sources": [
@@ -549,6 +1378,54 @@
         "loc"
       ],
       "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "138167": {
+      "category": "Asset",
+      "file": "138167_CHI_ResidentialMediumRow01_L1_1x5.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 245,
+      "last_extracted": "2026-12-05T12:26:29+08:00",
+      "mod_id": "138167",
+      "name": "CHI_ResidentialMediumRow01_L1_1x5",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 245,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "138322": {
+      "category": "Asset",
+      "file": "138322_AUS_Medium_Density_Flats.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 25,
+      "last_extracted": "2026-12-05T12:26:29+08:00",
+      "mod_id": "138322",
+      "name": "AUS  Medium Density Flats",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 25,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
+    "138458": {
+      "category": "Asset",
+      "file": "138458_IRL_Georgian_Tall_Row_House.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 26,
+      "last_extracted": "2026-12-05T12:26:29+08:00",
+      "mod_id": "138458",
+      "name": "IRL Georgian Tall Row House",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 26,
       "upstream_has_zh": false,
       "version": "2"
     },
@@ -568,9 +1445,11 @@
       "version": "13"
     },
     "138854": {
+      "category": "Asset",
       "file": "138854_Auto.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:54+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "138854",
       "name": "Auto_64a61f6ca70b3bc6ce1b2ec1c3224c40",
       "sources": [
@@ -581,10 +1460,28 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "138884": {
+      "category": "Asset",
+      "file": "138884_USNE_OfficeHighPenobscot_L5_6x6.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:29+08:00",
+      "mod_id": "138884",
+      "name": "USNE_OfficeHighPenobscot_L5_6x6_6df40e5ffa040918745277b9ac2b2bd4",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
     "138899": {
+      "category": "Asset",
       "file": "138899_NA_BasicDetailingPack01.json",
+      "i18n_builtin_covered": 0,
       "key_count": 303,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "138899",
       "name": "NA_BasicDetailingPack01",
       "sources": [
@@ -597,9 +1494,11 @@
       "version": "2"
     },
     "139156": {
+      "category": "Asset",
       "file": "139156_Panel9.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "139156",
       "name": "Panel9_f2ffb02b54310c0239c6c5d3eb75971c",
       "sources": [
@@ -611,9 +1510,11 @@
       "version": "3"
     },
     "139295": {
+      "category": "Asset",
       "file": "139295_TheSharpA.json",
+      "i18n_builtin_covered": 0,
       "key_count": 20,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "139295",
       "name": "TheSharpA_31544c928a41be5f1cda028e11e08069",
       "sources": [
@@ -625,9 +1526,11 @@
       "version": "1"
     },
     "139319": {
+      "category": "Asset",
       "file": "139319_a1101_logo.json",
+      "i18n_builtin_covered": 0,
       "key_count": 70,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:29+08:00",
       "mod_id": "139319",
       "name": "a1101 logo_488a263528a19937c1efe422f7fd1473",
       "sources": [
@@ -638,10 +1541,28 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "139481": {
+      "category": "Asset",
+      "file": "139481_JPPH+-Residential-Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 13,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "139481",
+      "name": "JPPH+-Residential-Low",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 13,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
     "139696": {
+      "category": "Asset",
       "file": "139696_ResidentialPanel111Gray.json",
+      "i18n_builtin_covered": 0,
       "key_count": 6,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "139696",
       "name": "ResidentialPanel111Gray_0690eb958ea9f49e974720f23935f6d8",
       "sources": [
@@ -652,10 +1573,76 @@
       "upstream_has_zh": false,
       "version": "3"
     },
+    "139945": {
+      "category": "Asset",
+      "file": "139945_kuirmapartment_3.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "139945",
+      "name": "kuirmapartment_3_c0804ffa1e8544fdc59f05d2b417e8d7",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "139947": {
+      "category": "Asset",
+      "file": "139947_kuirmapartment-02.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "139947",
+      "name": "kuirmapartment-02_313f83de02ae291803b3273622b46c69",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "139949": {
+      "category": "Asset",
+      "file": "139949_kuirmapartment-01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "139949",
+      "name": "kuirmapartment-01_706540bbeed05d1f1ecf580652315a50",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "139951": {
+      "category": "Asset",
+      "file": "139951_kuirmapartment-4.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "139951",
+      "name": "kuirmapartment-4_b9c9fb0df0b3d85324aa95c77d0d827f",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "140031": {
+      "category": "Asset",
       "file": "140031_Residential447Nine.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "140031",
       "name": "Residential447Nine_4a1b3fe594d4aba8b4bc0db47d0579c9",
       "sources": [
@@ -667,9 +1654,11 @@
       "version": "4"
     },
     "140142": {
+      "category": "Asset",
       "file": "140142_Lenin_Statue_Prop.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "140142",
       "name": "Lenin Statue Prop_2008ad7ef230606e3b4a44196e895c37",
       "sources": [
@@ -680,10 +1669,28 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "140394": {
+      "category": "Asset",
+      "file": "140394_AKBaleSilo01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 40,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "140394",
+      "name": "AKBaleSilo01",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 40,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "140571": {
+      "category": "Asset",
       "file": "140571_EurasiaTowers1.json",
+      "i18n_builtin_covered": 0,
       "key_count": 4,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "140571",
       "name": "EurasiaTowers1_dd12195c7d64666a5fe8ac502f32af28",
       "sources": [
@@ -695,9 +1702,11 @@
       "version": "2"
     },
     "140599": {
+      "category": "Asset",
       "file": "140599_RoadPolice3.json",
+      "i18n_builtin_covered": 0,
       "key_count": 3,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "140599",
       "name": "RoadPolice3_cda7dec7139024a38d9505f9d0f8cc81",
       "sources": [
@@ -708,10 +1717,44 @@
       "upstream_has_zh": false,
       "version": "3"
     },
+    "140897": {
+      "category": "Asset",
+      "file": "140897_CommunityHospital.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "140897",
+      "name": "CommunityHospital_fcb08d5539567b215dcc70dd14ceb5dd",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "140923": {
+      "category": "Asset",
+      "file": "140923_Modern_Brick_SF_Rowhomes.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 37,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "140923",
+      "name": "Modern Brick SF Rowhomes",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 37,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "141043": {
+      "category": "Asset",
       "file": "141043_CS_Starfield.json",
+      "i18n_builtin_covered": 0,
       "key_count": 5,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "141043",
       "name": "CS Starfield",
       "sources": [
@@ -723,9 +1766,11 @@
       "version": "2"
     },
     "141079": {
+      "category": "Asset",
       "file": "141079_CommercialUniversam.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "141079",
       "name": "CommercialUniversam_8320c782b9bd30ba355d6538232cfa7f",
       "sources": [
@@ -736,10 +1781,28 @@
       "upstream_has_zh": false,
       "version": "3"
     },
+    "141090": {
+      "category": "Asset",
+      "file": "141090_jp_biyouin01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "141090",
+      "name": "jp biyouin01_41914820a825348f78c6f468f59733bd",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "141118": {
+      "category": "Asset",
       "file": "141118_curbLargeCircle.json",
+      "i18n_builtin_covered": 0,
       "key_count": 32,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "141118",
       "name": "curbLargeCircle_916fcde4cc67563bcb7b6b94c591d52c",
       "sources": [
@@ -750,10 +1813,60 @@
       "upstream_has_zh": false,
       "version": "1"
     },
-    "141427": {
-      "file": "141427_UndergroundParking.json",
+    "141168": {
+      "category": "Asset",
+      "file": "141168_EU_titangd0009x01-MixedZoneBaroqueOldTown.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "141168",
+      "name": "EU_titangd0009x01-MixedZoneBaroqueOldTown",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "141173": {
+      "category": "Asset",
+      "file": "141173_USNE_ResidentialMediumCorner_L1_4x5.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 5,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "141173",
+      "name": "USNE_ResidentialMediumCorner_L1_4x5",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 5,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "141265": {
+      "category": "Asset",
+      "file": "141265_EU_titangd0003x01-Baroque01MixRightCorner_L1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 39,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "141265",
+      "name": "EU_titangd0003x01-Baroque01MixRightCorner_L1_2x2_8b76beb2e4bc1172635efe789d65f5bf",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 39,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "141427": {
+      "category": "Asset",
+      "file": "141427_UndergroundParking.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "141427",
       "name": "UndergroundParking_3cfa3deaa8f7503f5243483eda2da865",
       "sources": [
@@ -764,10 +1877,93 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "141495": {
+      "category": "Asset",
+      "file": "141495_MW_Residential_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 26,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "141495",
+      "name": "MW Residential Low",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 26,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "141757": {
+      "category": "Asset",
+      "file": "141757_Generic_Office_1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "141757",
+      "name": "Generic_Office_1_46cdf2f2368488745305e9421e068159",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "141841": {
+      "category": "Asset",
+      "file": "141841_Generic_Office_2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "141841",
+      "name": "Generic_Office_2_c2afa1b5c2549dbfed4a3504f3a0a45f",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "141852": {
+      "category": "Asset",
+      "file": "141852_Generic_Office_3.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "141852",
+      "name": "Generic Office 3_86c41c40c0d241edc8b42ee6473f0fa9",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "142146": {
+      "category": "Asset",
+      "file": "142146_AKExtractorOilDrillingRig01_(upgrade).json",
+      "i18n_builtin_covered": 0,
+      "key_count": 23,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "142146",
+      "name": "AKExtractorOilDrillingRig01 (upgrade)",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 23,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "142195": {
+      "category": "Asset",
       "file": "142195_ZealandStudios.json",
+      "i18n_builtin_covered": 0,
       "key_count": 4,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "142195",
       "name": "ZealandStudios_e444dab8d568fac6743c87f29e86e753",
       "sources": [
@@ -779,9 +1975,11 @@
       "version": "2"
     },
     "142253": {
+      "category": "Asset",
       "file": "142253_EcoCity_Xi_A.json",
+      "i18n_builtin_covered": 0,
       "key_count": 48,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "142253",
       "name": "EcoCity Xi A_994bf0bf4a7f04524df40b4bdba9a172",
       "sources": [
@@ -793,9 +1991,11 @@
       "version": "1"
     },
     "142259": {
+      "category": "Asset",
       "file": "142259_CSKRCurvedStreamParkFloor32m.json",
+      "i18n_builtin_covered": 0,
       "key_count": 10,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
       "mod_id": "142259",
       "name": "CSKRCurvedStreamParkFloor32m_0b3983ce9148893e31382455f49e3d53",
       "sources": [
@@ -806,10 +2006,207 @@
       "upstream_has_zh": false,
       "version": "2"
     },
-    "143883": {
-      "file": "143883_School_2C-02-08.json",
+    "142260": {
+      "category": "Asset",
+      "file": "142260_jp_okonomiyakiya01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 3,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "142260",
+      "name": "jp okonomiyakiya01_d05e7ec6af8dab0746665eccd54d4e12",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 3,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "142287": {
+      "category": "Asset",
+      "file": "142287_Generic_Office_4.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "142287",
+      "name": "Generic_Office_4_d963241d08fe2919ab1a031ea8806b16",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "142308": {
+      "category": "Asset",
+      "file": "142308_Generic_Office_6.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "142308",
+      "name": "Generic_Office_6_d258ae6e4f165e2dc0bb20e8a7e920ad",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "142335": {
+      "category": "Asset",
+      "file": "142335_Multi-access_Cargo_Transfer_Terminal.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "142335",
+      "name": "Multi-access Cargo Transfer Terminal",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "142378": {
+      "category": "Asset",
+      "file": "142378_Generic_Office_7.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "142378",
+      "name": "Generic Office 7_161792c479aa8382d58e3100b85e415f",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "142782": {
+      "category": "Asset",
+      "file": "142782_jp_pachinkoya01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "142782",
+      "name": "jp pachinkoya01_72f03d0531fd9864ac62873a89a85df8",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "143004": {
+      "category": "Asset",
+      "file": "143004_Bjornes_Eastern_European_Medium_Residential.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 80,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "143004",
+      "name": "Bjornes Eastern European Medium Residential Row",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 80,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "143082": {
+      "category": "Asset",
+      "file": "143082_Small_Village_Cemetery.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 14,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "143082",
+      "name": "Small Village Cemetery",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 14,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "143178": {
+      "category": "Asset",
+      "file": "143178_Agriculture_Area_Placeholder_-_Sheep.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 16,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "143178",
+      "name": "Agriculture Area Placeholder - Sheep",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 16,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "143467": {
+      "category": "Asset",
+      "file": "143467_PileCoalSmall_AK.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 66,
+      "last_extracted": "2026-12-05T12:26:30+08:00",
+      "mod_id": "143467",
+      "name": "PileCoalSmall_AK",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 66,
+      "upstream_has_zh": false,
+      "version": "6"
+    },
+    "143561": {
+      "category": "Asset",
+      "file": "143561_HistoricIndustrialManufacturingPack.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 414,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "143561",
+      "name": "HistoricIndustrialManufacturingPack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 414,
+      "upstream_has_zh": false,
+      "version": "6"
+    },
+    "143648": {
+      "category": "Asset",
+      "file": "143648_San_Diego_Naval_Hospital.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 24,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "143648",
+      "name": "San Diego Naval Hospital_be11fce9a7c39dccb6fefb03a09f3902",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 24,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "143883": {
+      "category": "Asset",
+      "file": "143883_School_2C-02-08.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
       "mod_id": "143883",
       "name": "School 2C-02-08_475226c3634f43fce74473a4c7fa63b0",
       "sources": [
@@ -819,6 +2216,55 @@
       "translated_count": 2,
       "upstream_has_zh": false,
       "version": "2"
+    },
+    "143904": {
+      "category": "Asset",
+      "file": "143904_Oslo_Row_1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 6,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "143904",
+      "name": "Oslo_Row_1_2166622726d0c978957bc43bd1a4272a",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 6,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "143914": {
+      "category": "Asset",
+      "file": "143914_MidWestHouse1xWide1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 47,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "143914",
+      "name": "MidWestHouse1xWide1",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 47,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
+    "143974": {
+      "category": "Asset",
+      "file": "143974_jp_denkiya01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 3,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "143974",
+      "name": "jp denkiya01_6c2c434d9bc4f7bf2a37dee14293ab43",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 3,
+      "upstream_has_zh": false,
+      "version": "1"
     },
     "144243": {
       "file": "144243_TelecomTower01_(copy).json",
@@ -834,6 +2280,22 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "144308": {
+      "category": "Asset",
+      "file": "144308_Europe_Generic_Office_2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 6,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "144308",
+      "name": "Europe Generic Office 2_6b54ea0e16e8034d15a42f7f440b5020",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 6,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "144338": {
       "file": "144338_CanadaPostMailbox.json",
       "key_count": 2,
@@ -848,10 +2310,44 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "144457": {
+      "category": "Asset",
+      "file": "144457_Generic_Office_8.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "144457",
+      "name": "Generic Office 8_963ed8b0765d05fe211e4c3dbfbef6bf",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "144458": {
+      "category": "Asset",
+      "file": "144458_Generic_Office_5.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "144458",
+      "name": "Generic Office 5_de4b404c3387aac3a27d77f6a3188aa6",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "144643": {
+      "category": "Asset",
       "file": "144643_ResidentialRentPlanterThree.json",
+      "i18n_builtin_covered": 0,
       "key_count": 6,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:31+08:00",
       "mod_id": "144643",
       "name": "ResidentialRentPlanterThree_3a7c3d4e48bb539d3a32fb719c16419b",
       "sources": [
@@ -859,6 +2355,134 @@
         "loc"
       ],
       "translated_count": 6,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "144655": {
+      "category": "Asset",
+      "file": "144655_Generic_Office_10.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "144655",
+      "name": "Generic Office 10_4b9601ebdc9444f63ecdf193edb6612b",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "144760": {
+      "category": "Asset",
+      "file": "144760_Bassman_Block_A.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 6,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "144760",
+      "name": "Bassman Block A_cf90fa03a3dc1e31ad8cad0eb2a458c4",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 6,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "144845": {
+      "category": "Asset",
+      "file": "144845_1970_Commercial_Building.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "144845",
+      "name": "1970 Commercial Building_17fcf9d765a995a872ed70380989a64a",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "144934": {
+      "category": "Asset",
+      "file": "144934_Metro_Commercial_Center_A.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 4,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "144934",
+      "name": "Metro Commercial Center A_9276e630f9a44f9084bcb96f73454c0b",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "144973": {
+      "category": "Asset",
+      "file": "144973_Glassy_Commercial_Center_A.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 4,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "144973",
+      "name": "Glassy Commercial Center A_37c78958feddc709352094aa714b3895",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "145082": {
+      "category": "Asset",
+      "file": "145082_Roadside_Office_1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 12,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "145082",
+      "name": "Roadside Office 1_df2ce7784262c8c6d266ff0c0e0328d2",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 12,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "145263": {
+      "category": "Asset",
+      "file": "145263_Rural_Crematorium.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "145263",
+      "name": "Rural Crematorium_d11654c0b2372d92b15d954ab917f8e3",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "145309": {
+      "category": "Asset",
+      "file": "145309_Brick_Medical_Clinic.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "145309",
+      "name": "Brick Medical Clinic_7551ef9c23fa23c8d9d10a9190e258db",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
       "upstream_has_zh": false,
       "version": "1"
     },
@@ -877,9 +2501,11 @@
       "version": "1"
     },
     "145679": {
+      "category": "Asset",
       "file": "145679_ResidentialRentPlanterFive.json",
+      "i18n_builtin_covered": 0,
       "key_count": 6,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:31+08:00",
       "mod_id": "145679",
       "name": "ResidentialRentPlanterFive_d7096b66810f34522fb1d62e1937ad02",
       "sources": [
@@ -891,9 +2517,11 @@
       "version": "2"
     },
     "146159": {
+      "category": "Asset",
       "file": "146159_IFS.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:31+08:00",
       "mod_id": "146159",
       "name": "IFS_fe2f74cc985fa62abb44dabd6636798e",
       "sources": [
@@ -904,10 +2532,77 @@
       "upstream_has_zh": false,
       "version": "5"
     },
-    "146450": {
-      "file": "146450_EcoCity_Xi_A_101.json",
+    "146191": {
+      "category": "Asset",
+      "file": "146191_Generic_Industrial_1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "146191",
+      "name": "Generic Industrial 1_10d875cab1a46930d57e6db66583224e",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "146198": {
+      "category": "Asset",
+      "file": "146198_Generic_Industrial_3.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 4,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "146198",
+      "name": "Generic Industrial 3_3a37c69fd80c9507aa8b86d77386477b",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "146243": {
+      "category": "Asset",
+      "file": "146243_Glasgow_Tenement_AP.json",
+      "i18n_builtin_covered": 0,
       "key_count": 32,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "146243",
+      "name": "Glasgow Tenement AP",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 32,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "146369": {
+      "category": "Asset",
+      "file": "146369_USSW_ResidentialMediumRow01_L4_1x2_(copy).json",
+      "i18n_builtin_covered": 0,
+      "key_count": 29,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "146369",
+      "name": "USSW_ResidentialMediumRow01_L4_1x2 (copy)",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 29,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "146450": {
+      "category": "Asset",
+      "file": "146450_EcoCity_Xi_A_101.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 32,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
       "mod_id": "146450",
       "name": "EcoCity Xi A 101_c4cf7baabf187c51586902281c88094c",
       "sources": [
@@ -919,9 +2614,11 @@
       "version": "1"
     },
     "146530": {
+      "category": "Asset",
       "file": "146530_JPfence01.json",
+      "i18n_builtin_covered": 0,
       "key_count": 6,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:31+08:00",
       "mod_id": "146530",
       "name": "JPfence01_e96b3d7c26880ba6ed71d9a39840c0de",
       "sources": [
@@ -933,9 +2630,11 @@
       "version": "1"
     },
     "146849": {
+      "category": "Asset",
       "file": "146849_Park1.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:31+08:00",
       "mod_id": "146849",
       "name": "Park1_3f8cb0d83584e0372f1f4741f595e068",
       "sources": [
@@ -946,10 +2645,44 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "147099": {
+      "category": "Asset",
+      "file": "147099_UK_LondonTownhouse117Deg.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 62,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "147099",
+      "name": "UK_LondonTownhouse117Deg_537667744fa18f7a0fd1ed7f4ed7cb84",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 62,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "147112": {
+      "category": "Asset",
+      "file": "147112_VictorianRowHome21.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 25,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "147112",
+      "name": "VictorianRowHome21",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 25,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "147164": {
+      "category": "Asset",
       "file": "147164_BreusovHouse.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:31+08:00",
       "mod_id": "147164",
       "name": "BreusovHouse_4c1300c9c738fc970c1739302a03759f",
       "sources": [
@@ -961,9 +2694,11 @@
       "version": "2"
     },
     "147821": {
+      "category": "Asset",
       "file": "147821_booyoungB.json",
+      "i18n_builtin_covered": 0,
       "key_count": 14,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:31+08:00",
       "mod_id": "147821",
       "name": "booyoungB_a4f148f3527f6d4cab91ca5fd1648d9f",
       "sources": [
@@ -973,6 +2708,22 @@
       "translated_count": 14,
       "upstream_has_zh": false,
       "version": "2"
+    },
+    "147861": {
+      "category": "Asset",
+      "file": "147861_Cheney_Hospital.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "147861",
+      "name": "Cheney Hospital_26e05fc5167e3f10369b36db57bbdb44",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
     },
     "148239": {
       "file": "148239_Sunbury_Post_Office.json",
@@ -1005,9 +2756,11 @@
       "version": "8"
     },
     "149013": {
+      "category": "Asset",
       "file": "149013_CSKRIParkingPARCSSet.json",
+      "i18n_builtin_covered": 0,
       "key_count": 16,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:31+08:00",
       "mod_id": "149013",
       "name": "CSKRIParkingPARCSSet",
       "sources": [
@@ -1019,9 +2772,11 @@
       "version": "3"
     },
     "149016": {
+      "category": "Asset",
       "file": "149016_CSKRFireStation.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:31+08:00",
       "mod_id": "149016",
       "name": "CSKRFireStation_e59b9d22b0856ee789e7f7100db8ede4",
       "sources": [
@@ -1032,10 +2787,28 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "149254": {
+      "category": "Asset",
+      "file": "149254_BR_Residential_Medium_Row.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:31+08:00",
+      "mod_id": "149254",
+      "name": "BR Residential Medium Row",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "149385": {
+      "category": "Asset",
       "file": "149385_JPFence.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:32+08:00",
       "mod_id": "149385",
       "name": "JPFence_6f268c3c7ce3887fed38563654cdc4b5",
       "sources": [
@@ -1047,9 +2820,11 @@
       "version": "1"
     },
     "149558": {
+      "category": "Asset",
       "file": "149558_CSKRParkingLotTiny2c.json",
+      "i18n_builtin_covered": 0,
       "key_count": 10,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:32+08:00",
       "mod_id": "149558",
       "name": "CSKRParkingLotTiny2c",
       "sources": [
@@ -1060,10 +2835,62 @@
       "upstream_has_zh": false,
       "version": "2"
     },
-    "150122": {
-      "file": "150122_KKICv0433.json",
+    "149730": {
+      "category": "Asset",
+      "file": "149730_National_Bank_1.5.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "149730",
+      "name": "National Bank 1.5",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "149749": {
+      "category": "Asset",
+      "file": "149749_Slum_Services_Pack.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 16,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "149749",
+      "name": "Slum Services Pack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 16,
+      "upstream_has_zh": false,
+      "version": "8"
+    },
+    "150086": {
+      "category": "Asset",
+      "file": "150086_W7MoreAgriculture.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 190,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "150086",
+      "name": "W7MoreAgriculture",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 190,
+      "upstream_has_zh": false,
+      "version": "5"
+    },
+    "150122": {
+      "category": "Asset",
+      "file": "150122_KKICv0433.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
       "mod_id": "150122",
       "name": "KKICv0433_a241a0b405771e009a9e5320a1eac407",
       "sources": [
@@ -1074,10 +2901,45 @@
       "upstream_has_zh": false,
       "version": "5"
     },
+    "150346": {
+      "category": "Asset",
+      "file": "150346_W7MoreDeathcare.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 8,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "150346",
+      "name": "W7MoreDeathcare",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 8,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "150378": {
+      "category": "Asset",
+      "file": "150378_FRIDAYS_T.G.I_Update.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "150378",
+      "name": "FRIDAYS T.G.I Update_a6b0a062871baab683ae413398f3a9f2",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "150406": {
+      "category": "Asset",
       "file": "150406_Fence1.json",
+      "i18n_builtin_covered": 0,
       "key_count": 4,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:32+08:00",
       "mod_id": "150406",
       "name": "Fence1_3722acfcfb6d4bcd5a3311a3fe1a4f2a",
       "sources": [
@@ -1088,10 +2950,112 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "150554": {
+      "category": "Asset",
+      "file": "150554_W7BeachPack.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 151,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "150554",
+      "name": "W7BeachPack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 151,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "150574": {
+      "category": "Asset",
+      "file": "150574_W7KioskPack.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 101,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "150574",
+      "name": "W7KioskPack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 101,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "150579": {
+      "category": "Asset",
+      "file": "150579_W7MoreHealthcare.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 12,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "150579",
+      "name": "W7MoreHealthcare",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 12,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "150586": {
+      "category": "Asset",
+      "file": "150586_W7MixedRow.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 7,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "150586",
+      "name": "W7MixedRow",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 7,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "150587": {
+      "category": "Asset",
+      "file": "150587_W7OfficeRow.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 4,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "150587",
+      "name": "W7OfficeRow",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "150765": {
+      "category": "Asset",
+      "file": "150765_JP_JPFarmhouse_Placeholder_-_Grain.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 70,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "150765",
+      "name": "JP_JPFarmhouse Placeholder - Grain",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 70,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "150833": {
+      "category": "Asset",
       "file": "150833_CS2Import.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:32+08:00",
       "mod_id": "150833",
       "name": "CS2Import_918d833a0397184b434db4e407fef3a1",
       "sources": [
@@ -1103,9 +3067,11 @@
       "version": "1"
     },
     "150862": {
+      "category": "Asset",
       "file": "150862_DCHPFV0102.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:32+08:00",
       "mod_id": "150862",
       "name": "DCHPFV0102_5c873c2ae70d7987fad99efd685315f8",
       "sources": [
@@ -1116,10 +3082,28 @@
       "upstream_has_zh": false,
       "version": "3"
     },
+    "150989": {
+      "category": "Asset",
+      "file": "150989_AU_Commercial_Low_Waterfront.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 95,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "150989",
+      "name": "AU Commercial Low Waterfront",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 95,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
     "151010": {
+      "category": "Asset",
       "file": "151010_SCBBV02.json",
+      "i18n_builtin_covered": 0,
       "key_count": 4,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:32+08:00",
       "mod_id": "151010",
       "name": "SCBBV02_685122165565b2e049ff1b615b1607e2",
       "sources": [
@@ -1130,10 +3114,44 @@
       "upstream_has_zh": false,
       "version": "1"
     },
-    "151145": {
-      "file": "151145_JJBCKV06.json",
+    "151032": {
+      "category": "Asset",
+      "file": "151032_UK_Row_Homes.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "151032",
+      "name": "UK Row Homes",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "151113": {
+      "category": "Asset",
+      "file": "151113_JP_JapaneseCommercialCorner01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "151113",
+      "name": "JP_JapaneseCommercialCorner01_53d0faf938cd000cc2138bb7c78ea9a6",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "151145": {
+      "category": "Asset",
+      "file": "151145_JJBCKV06.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
       "mod_id": "151145",
       "name": "JJBCKV06_65877485778870e2283027be075fb2e9",
       "sources": [
@@ -1144,10 +3162,28 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "151314": {
+      "category": "Asset",
+      "file": "151314_HK_Residential_Medium_(copy).json",
+      "i18n_builtin_covered": 0,
+      "key_count": 5,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "151314",
+      "name": "HK Residential Medium (copy)",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 5,
+      "upstream_has_zh": false,
+      "version": "5"
+    },
     "151533": {
+      "category": "Asset",
       "file": "151533_BWHFMCV04.json",
+      "i18n_builtin_covered": 0,
       "key_count": 13,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:32+08:00",
       "mod_id": "151533",
       "name": "BWHFMCV04_576dcc2585b8403379d5b42ef241fe2f",
       "sources": [
@@ -1159,9 +3195,11 @@
       "version": "1"
     },
     "151756": {
+      "category": "Asset",
       "file": "151756_DaelimA.json",
+      "i18n_builtin_covered": 0,
       "key_count": 46,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:32+08:00",
       "mod_id": "151756",
       "name": "DaelimA_bfd7d8a3ada40ed7fb30410c26fd53d9",
       "sources": [
@@ -1173,9 +3211,11 @@
       "version": "1"
     },
     "151824": {
+      "category": "Asset",
       "file": "151824_FitBeeBicycleAssemblyPlantV006.json",
+      "i18n_builtin_covered": 0,
       "key_count": 8,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:32+08:00",
       "mod_id": "151824",
       "name": "FitBeeBicycleAssemblyPlantV006_f6ea5d964a5194256a34cdcc2bdcf4dd",
       "sources": [
@@ -1186,10 +3226,61 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "151922": {
+      "category": "Asset",
+      "file": "151922_DK-NA-FenceResidentialPieceHigh-LightRandom.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 119,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "151922",
+      "name": "DK-NA-FenceResidentialPieceHigh-LightRandom",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 119,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
+    "152015": {
+      "category": "Asset",
+      "file": "152015_BarrackHospital.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "152015",
+      "name": "BarrackHospital_c837d65870638b13b6d6176fec0476ab",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "152042": {
+      "category": "Asset",
+      "file": "152042_W7CommercialQuayAssetPack.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 112,
+      "last_extracted": "2026-12-05T12:26:32+08:00",
+      "mod_id": "152042",
+      "name": "W7CommercialQuayAssetPack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 112,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "152143": {
+      "category": "Asset",
       "file": "152143_CPMCV04.json",
+      "i18n_builtin_covered": 0,
       "key_count": 7,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:33+08:00",
       "mod_id": "152143",
       "name": "CPMCV04_2639f3433e38b4883f2f30a917629cac",
       "sources": [
@@ -1200,10 +3291,29 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "152350": {
+      "category": "Asset",
+      "file": "152350_Rezoned_LDR.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1948,
+      "last_extracted": "2026-12-05T12:26:33+08:00",
+      "mod_id": "152350",
+      "name": "Rezoned LDR",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 1948,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "152402": {
+      "category": "Asset",
       "file": "152402_CSKRSemiconductorFab.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:33+08:00",
       "mod_id": "152402",
       "name": "CSKRSemiconductorFab_0399c92e1344d06263db55af892afe47",
       "sources": [
@@ -1215,9 +3325,11 @@
       "version": "1"
     },
     "152557": {
+      "category": "Asset",
       "file": "152557_NoNameStandardHeadquartersV014.json",
+      "i18n_builtin_covered": 0,
       "key_count": 4,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:33+08:00",
       "mod_id": "152557",
       "name": "NoNameStandardHeadquartersV014_2479aa6b3426cb639a7fb8b5a6ff8d83",
       "sources": [
@@ -1228,10 +3340,28 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "152619": {
+      "category": "Asset",
+      "file": "152619_boba-extention.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 18,
+      "last_extracted": "2026-12-05T12:26:33+08:00",
+      "mod_id": "152619",
+      "name": "boba-extention",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 18,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "152635": {
+      "category": "Asset",
       "file": "152635_MidoRiHeadquartersOfficeV02.json",
+      "i18n_builtin_covered": 0,
       "key_count": 15,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:33+08:00",
       "mod_id": "152635",
       "name": "MidoRiHeadquartersOfficeV02_b436b1720caa3e943777768ae823c7b2",
       "sources": [
@@ -1243,9 +3373,11 @@
       "version": "2"
     },
     "152661": {
+      "category": "Asset",
       "file": "152661_CSKRNHGasStation.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:33+08:00",
       "mod_id": "152661",
       "name": "CSKRNHGasStation_4467993a5a634a0a555203210ebe65f6",
       "sources": [
@@ -1257,9 +3389,11 @@
       "version": "2"
     },
     "152667": {
+      "category": "Asset",
       "file": "152667_CSKRRuralOverpassNoEV.json",
+      "i18n_builtin_covered": 0,
       "key_count": 5,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:33+08:00",
       "mod_id": "152667",
       "name": "CSKRRuralOverpassNoEV_17cb32c82d062cb712e71ba08d24b96a",
       "sources": [
@@ -1271,9 +3405,11 @@
       "version": "3"
     },
     "152732": {
+      "category": "Asset",
       "file": "152732_IndustrialPlantKitDistillationBlockBV02.json",
+      "i18n_builtin_covered": 0,
       "key_count": 25,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:33+08:00",
       "mod_id": "152732",
       "name": "IndustrialPlantKitDistillationBlockBV02_f23133143be47a6abf257709fdf1e17d",
       "sources": [
@@ -1285,9 +3421,11 @@
       "version": "2"
     },
     "152787": {
+      "category": "Asset",
       "file": "152787_ReHuAMWaferManufacturing.json",
+      "i18n_builtin_covered": 0,
       "key_count": 17,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:33+08:00",
       "mod_id": "152787",
       "name": "ReHuAMWaferManufacturing_0031fad69387f68645e3ca3a153ae2ab",
       "sources": [
@@ -1298,10 +3436,44 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "152817": {
+      "category": "Asset",
+      "file": "152817_ResidentialW2WLowCZ01_L3.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 3,
+      "last_extracted": "2026-12-05T12:26:33+08:00",
+      "mod_id": "152817",
+      "name": "ResidentialW2WLowCZ01_L3",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 3,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "153092": {
+      "category": "Asset",
+      "file": "153092_Duplex.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 102,
+      "last_extracted": "2026-12-05T12:26:33+08:00",
+      "mod_id": "153092",
+      "name": "Duplex",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 102,
+      "upstream_has_zh": false,
+      "version": "5"
+    },
     "153148": {
+      "category": "Asset",
       "file": "153148_HiSUIRoboticsMainAssemblyHallV02.json",
+      "i18n_builtin_covered": 0,
       "key_count": 12,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:33+08:00",
       "mod_id": "153148",
       "name": "HiSUIRoboticsMainAssemblyHallV02_8783c6cd34bf052f55d61dd13b22f76a",
       "sources": [
@@ -1312,10 +3484,61 @@
       "upstream_has_zh": false,
       "version": "5"
     },
+    "153215": {
+      "category": "Asset",
+      "file": "153215_ResidentialW2WLowCZ02_L5.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 6,
+      "last_extracted": "2026-12-05T12:26:33+08:00",
+      "mod_id": "153215",
+      "name": "ResidentialW2WLowCZ02_L5",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 6,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "153253": {
+      "category": "Asset",
+      "file": "153253_Korean_Theme.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 22,
+      "last_extracted": "2026-12-05T12:26:33+08:00",
+      "mod_id": "153253",
+      "name": "Korean Theme",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 22,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "153375": {
+      "category": "Asset",
+      "file": "153375_EU_CommercialMarket02_1x1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 8,
+      "last_extracted": "2026-12-05T12:26:33+08:00",
+      "mod_id": "153375",
+      "name": "EU_CommercialMarket02_1x1",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 8,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "153632": {
+      "category": "Asset",
       "file": "153632_HyojaJugongA.json",
+      "i18n_builtin_covered": 0,
       "key_count": 30,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:33+08:00",
       "mod_id": "153632",
       "name": "HyojaJugongA_e02daeb9fe83596884fff7d6b25dd825",
       "sources": [
@@ -1327,9 +3550,11 @@
       "version": "1"
     },
     "153644": {
+      "category": "Asset",
       "file": "153644_MixedRentBrickTwo.json",
+      "i18n_builtin_covered": 0,
       "key_count": 6,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "153644",
       "name": "MixedRentBrickTwo_9a50853709e2894bea93090b4fd0a1ef",
       "sources": [
@@ -1354,10 +3579,126 @@
       "upstream_has_zh": false,
       "version": "3"
     },
+    "153844": {
+      "category": "Asset",
+      "file": "153844_Central_Commercial_2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 4,
+      "last_extracted": "2026-12-05T12:26:34+08:00",
+      "mod_id": "153844",
+      "name": "Central Commercial 2_e2e7fe90ca81e68f24276d423cf0abaf",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "153938": {
+      "category": "Asset",
+      "file": "153938_AlbaniaBeratPack.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 232,
+      "last_extracted": "2026-12-05T12:26:34+08:00",
+      "mod_id": "153938",
+      "name": "AlbaniaBeratPack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 232,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
+    "153997": {
+      "category": "Asset",
+      "file": "153997_W7BeachRowPack.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 4,
+      "last_extracted": "2026-12-05T12:26:34+08:00",
+      "mod_id": "153997",
+      "name": "W7BeachRowPack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "153999": {
+      "category": "Asset",
+      "file": "153999_NA_GasStation01_L1_2x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 12,
+      "last_extracted": "2026-12-05T12:26:34+08:00",
+      "mod_id": "153999",
+      "name": "NA_GasStation01_L1_2x2",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 12,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "154000": {
+      "category": "Asset",
+      "file": "154000_NA_Motel01_L1_2x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 8,
+      "last_extracted": "2026-12-05T12:26:34+08:00",
+      "mod_id": "154000",
+      "name": "NA_Motel01_L1_2x2",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 8,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "154018": {
+      "category": "Asset",
+      "file": "154018_NA_Hotel01_L1_2x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 8,
+      "last_extracted": "2026-12-05T12:26:34+08:00",
+      "mod_id": "154018",
+      "name": "NA_Hotel01_L1_2x2",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 8,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "154332": {
+      "category": "Asset",
+      "file": "154332_CrematoriumBrutalist32.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 4,
+      "last_extracted": "2026-12-05T12:26:34+08:00",
+      "mod_id": "154332",
+      "name": "CrematoriumBrutalist32",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 4,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "154597": {
+      "category": "Asset",
       "file": "154597_ResidentialBrick1447С2.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "154597",
       "name": "ResidentialBrick1447С2_9617fb2eed6f45a6d244cac889d47c27",
       "sources": [
@@ -1369,9 +3710,11 @@
       "version": "1"
     },
     "154836": {
+      "category": "Asset",
       "file": "154836_PPF013IntegratedRollingDispatchComplexV002.json",
+      "i18n_builtin_covered": 0,
       "key_count": 14,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "154836",
       "name": "PPF013IntegratedRollingDispatchComplexV002_0ed7ccaafdcc0a594a62549500a62e32",
       "sources": [
@@ -1383,9 +3726,11 @@
       "version": "2"
     },
     "154930": {
+      "category": "Asset",
       "file": "154930_A359CLCF.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "154930",
       "name": "A359CLCF_e8c70419a5ba8b1837b558aacf7ce1ba",
       "sources": [
@@ -1397,9 +3742,11 @@
       "version": "3"
     },
     "155214": {
+      "category": "Asset",
       "file": "155214_NayoraMainManufacturingBuildingV09.json",
+      "i18n_builtin_covered": 0,
       "key_count": 15,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "155214",
       "name": "NayoraMainManufacturingBuildingV09_c2275d3cf7f14458890c42ee4255d463",
       "sources": [
@@ -1410,10 +3757,28 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "155416": {
+      "category": "Asset",
+      "file": "155416_Central_Residential_2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 10,
+      "last_extracted": "2026-12-05T12:26:34+08:00",
+      "mod_id": "155416",
+      "name": "Central Residential 2_33202dbe1168d2928b921307b3896d0f",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 10,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "155441": {
+      "category": "Asset",
       "file": "155441_ResidentialRenovated1447С2.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "155441",
       "name": "ResidentialRenovated1447С2_fae9430e46763086dbffc947218fa7c9",
       "sources": [
@@ -1424,10 +3789,28 @@
       "upstream_has_zh": false,
       "version": "1"
     },
-    "155785": {
-      "file": "155785_CSKRStreetCCTV.json",
+    "155606": {
+      "category": "Asset",
+      "file": "155606_JPCityOffice4.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
+      "mod_id": "155606",
+      "name": "JPCityOffice4_b029d21451cb3b278148598651ceab65",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "155785": {
+      "category": "Asset",
+      "file": "155785_CSKRStreetCCTV.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "155785",
       "name": "CSKRStreetCCTV_dff2c35ae12311c016b3f8d25b35ef0f",
       "sources": [
@@ -1438,10 +3821,28 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "155802": {
+      "category": "Asset",
+      "file": "155802_UK_Small_Stone_Terraces.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 94,
+      "last_extracted": "2026-12-05T12:26:34+08:00",
+      "mod_id": "155802",
+      "name": "UK Small Stone Terraces",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 94,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "155864": {
+      "category": "Asset",
       "file": "155864_CSKRTrafficMirror.json",
+      "i18n_builtin_covered": 0,
       "key_count": 4,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "155864",
       "name": "CSKRTrafficMirror_e44bdce32b40218fcd666f776dd21bf6",
       "sources": [
@@ -1453,9 +3854,11 @@
       "version": "1"
     },
     "155867": {
+      "category": "Asset",
       "file": "155867_ResidentialHighxzs9.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "155867",
       "name": "ResidentialHighxzs9_6da270cba292a50322c574795061a9ae",
       "sources": [
@@ -1467,9 +3870,11 @@
       "version": "2"
     },
     "155982": {
+      "category": "Asset",
       "file": "155982_hotelcn5.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "155982",
       "name": "hotelcn5_2a226410b2f038da6b2a86eb39011dbc",
       "sources": [
@@ -1481,9 +3886,11 @@
       "version": "1"
     },
     "156252": {
+      "category": "Asset",
       "file": "156252_CITYGAL2TechFlexBlockBV005.json",
+      "i18n_builtin_covered": 0,
       "key_count": 12,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "156252",
       "name": "CITYGAL2TechFlexBlockBV005_7305453a3ed38f95e37349e0b56d2a7a",
       "sources": [
@@ -1495,9 +3902,11 @@
       "version": "3"
     },
     "156262": {
+      "category": "Asset",
       "file": "156262_ACRO_river_view_101.json",
+      "i18n_builtin_covered": 0,
       "key_count": 13,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "156262",
       "name": "ACRO river view 101_207ac78070335ece12eade64ac52fac9",
       "sources": [
@@ -1509,9 +3918,11 @@
       "version": "1"
     },
     "156408": {
+      "category": "Asset",
       "file": "156408_LOTTEMart_CommercialHigh.json",
+      "i18n_builtin_covered": 0,
       "key_count": 6,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "156408",
       "name": "LOTTEMart CommercialHigh_0df8f31cde627d14abd7c4bc0232783d",
       "sources": [
@@ -1523,9 +3934,11 @@
       "version": "1"
     },
     "156427": {
+      "category": "Asset",
       "file": "156427_Playground1.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "156427",
       "name": "Playground1_4baa78f25d6aea4d60feaa2d1d9f62b9",
       "sources": [
@@ -1550,10 +3963,28 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "156833": {
+      "category": "Asset",
+      "file": "156833_CommercialHigh7Brew.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:34+08:00",
+      "mod_id": "156833",
+      "name": "CommercialHigh7Brew_2acd581e649dbcecab9d7bdfce20870e",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "157210": {
+      "category": "Asset",
       "file": "157210_MRM005VardhikaProcessHallLongV004.json",
+      "i18n_builtin_covered": 0,
       "key_count": 24,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:34+08:00",
       "mod_id": "157210",
       "name": "MRM005VardhikaProcessHallLongV004_1aa71c9f21138384aad726fac9f2124d",
       "sources": [
@@ -1561,6 +3992,39 @@
         "loc"
       ],
       "translated_count": 24,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "157740": {
+      "category": "Asset",
+      "file": "157740_AK-HCM-v1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 15,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "157740",
+      "name": "AK-HCM-v1",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 15,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "157924": {
+      "category": "Asset",
+      "file": "157924_PDO23_Beach_Pack.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 97,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "157924",
+      "name": "PDO23 Beach Pack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 97,
       "upstream_has_zh": false,
       "version": "1"
     },
@@ -1593,10 +4057,44 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "158302": {
+      "category": "Asset",
+      "file": "158302_UK_Caravan_Residential_Zone.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 24,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "158302",
+      "name": "UK Caravan Residential Zone",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 24,
+      "upstream_has_zh": false,
+      "version": "6"
+    },
+    "158544": {
+      "category": "Asset",
+      "file": "158544_EU_CommercialLowLidl01_L1_6x6.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "158544",
+      "name": "EU_CommercialLowLidl01_L1_6x6_88cfb60f7d6e35e8b5879cf2441a8423",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "6"
+    },
     "158570": {
+      "category": "Asset",
       "file": "158570_CSKRMotorwayMedianFenceNetFence.json",
+      "i18n_builtin_covered": 0,
       "key_count": 3,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:35+08:00",
       "mod_id": "158570",
       "name": "CSKRMotorwayMedianFenceNetFence_f193ac4f98eb5356aacc2e249e0184ef",
       "sources": [
@@ -1605,12 +4103,94 @@
       ],
       "translated_count": 3,
       "upstream_has_zh": false,
-      "version": "4"
+      "version": "5"
+    },
+    "158670": {
+      "category": "Asset",
+      "file": "158670_TorstensConeLight.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 45,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "158670",
+      "name": "TorstensConeLight",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 45,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "158758": {
+      "category": "Asset",
+      "file": "158758_Culvers_Parking_Test.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "158758",
+      "name": "Culvers Parking Test",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "158944": {
+      "category": "Asset",
+      "file": "158944_Loon_Apartment_01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 6,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "158944",
+      "name": "Loon Apartment 01_7012de133d009f50610f4494d577a2ce",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 6,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "159202": {
+      "category": "Asset",
+      "file": "159202_OfficeApplePark01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "159202",
+      "name": "OfficeApplePark01_ea25a4b0b169a30042e6f50af1d9b9ab",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "159249": {
+      "category": "Asset",
+      "file": "159249_RZermita.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "159249",
+      "name": "RZermita_00eed8e38e573ea66b9ca9a44a8d8b2c",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
     },
     "159269": {
+      "category": "Asset",
       "file": "159269_SeptemberCorner.json",
+      "i18n_builtin_covered": 0,
       "key_count": 4,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:35+08:00",
       "mod_id": "159269",
       "name": "SeptemberCorner_a6a28acbf55766ff29431950238aeab7",
       "sources": [
@@ -1622,9 +4202,11 @@
       "version": "2"
     },
     "159277": {
+      "category": "Asset",
       "file": "159277_September.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:55+08:00",
+      "last_extracted": "2026-12-05T12:26:35+08:00",
       "mod_id": "159277",
       "name": "September_da698e5be96e62d3c6774b44d96b957d",
       "sources": [
@@ -1632,6 +4214,54 @@
         "loc"
       ],
       "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "159414": {
+      "category": "Asset",
+      "file": "159414_InterwarONCHospital.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "159414",
+      "name": "InterwarONCHospital_2d3ef9b275005389176011b703d472a3",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "159437": {
+      "category": "Asset",
+      "file": "159437_SIL_DrapaczChmur_Left_3x3_L1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 5,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "159437",
+      "name": "SIL_DrapaczChmur_Left_3x3_L1",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 5,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "159601": {
+      "category": "Asset",
+      "file": "159601_SIL_ResidentialMediumCornerLeft_DomWedlikows.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 6,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "159601",
+      "name": "SIL_ResidentialMediumCornerLeft_DomWedlikowskich_L1_3x2",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 6,
       "upstream_has_zh": false,
       "version": "1"
     },
@@ -1649,10 +4279,110 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "159754": {
+      "category": "Asset",
+      "file": "159754_NA_Beach_Town.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 31,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "159754",
+      "name": "NA Beach Town",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 31,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "159757": {
+      "category": "Asset",
+      "file": "159757_UrbanIndustries.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 78,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "159757",
+      "name": "UrbanIndustries",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 78,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "160092": {
+      "category": "Asset",
+      "file": "160092_EU_ItMixedCornerResidentialHigh01L_L3_2x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 87,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "160092",
+      "name": "EU_ItMixedCornerResidentialHigh01L_L3_2x2_292ea5dc2df7534d841887eeed44439c",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 87,
+      "upstream_has_zh": false,
+      "version": "11"
+    },
+    "160506": {
+      "category": "Asset",
+      "file": "160506_AKExtractorForestryHickory.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 48,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "160506",
+      "name": "AKExtractorForestryHickory",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 48,
+      "upstream_has_zh": false,
+      "version": "5"
+    },
+    "160576": {
+      "category": "Asset",
+      "file": "160576_ZigZagLagoonaResidentialHighV03Unlit.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "160576",
+      "name": "ZigZagLagoonaResidentialHighV03Unlit_7fa3bb6b141771d0922b65cad7ab22b2",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "160631": {
+      "category": "Asset",
+      "file": "160631_ESBHiloInglesSeat01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 30,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "160631",
+      "name": "ESBHiloInglesSeat01_437da2ce4f4bf2169e939b50bf5b9872",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 30,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "160641": {
+      "category": "Asset",
       "file": "160641_LineHigh.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:35+08:00",
       "mod_id": "160641",
       "name": "LineHigh_4f506ed6bc38b44b2af404100ffbce54",
       "sources": [
@@ -1664,9 +4394,11 @@
       "version": "1"
     },
     "160645": {
+      "category": "Asset",
       "file": "160645_Line.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:35+08:00",
       "mod_id": "160645",
       "name": "Line_c9e5b61783657e20093e8b4dd7e54119",
       "sources": [
@@ -1676,6 +4408,120 @@
       "translated_count": 1,
       "upstream_has_zh": false,
       "version": "1"
+    },
+    "160648": {
+      "category": "Asset",
+      "file": "160648_Modern_Office_District.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 106,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "160648",
+      "name": "Modern Office District",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 106,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "160713": {
+      "category": "Asset",
+      "file": "160713_Export.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "160713",
+      "name": "Export_58c1a71c117c67e2415e80ad6556f5b4",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "161129": {
+      "category": "Asset",
+      "file": "161129_EU_ItHistoricCornerResidentialHigh02R_L3_2x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 56,
+      "last_extracted": "2026-12-05T12:26:35+08:00",
+      "mod_id": "161129",
+      "name": "EU_ItHistoricCornerResidentialHigh02R_L3_2x2",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 56,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "161230": {
+      "category": "Asset",
+      "file": "161230_NA_TOBayGable_L5_1x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2292,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "161230",
+      "name": "NA_TOBayGable_L5_1x2_544c5b0235ba2efd4ce235445b71a762",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2292,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "161336": {
+      "category": "Asset",
+      "file": "161336_BEWorkerRowV1L_L1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 30,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "161336",
+      "name": "BEWorkerRowV1L_L1_46aa9c083eb7fb7cb2e199101e7574d0",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 30,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
+    "161373": {
+      "category": "Asset",
+      "file": "161373_HotelsAndMotels.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 9,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "161373",
+      "name": "HotelsAndMotels",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 9,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "161473": {
+      "category": "Asset",
+      "file": "161473_Detroit_Bungalows_Asset_Pack.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 43,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "161473",
+      "name": "Detroit Bungalows Asset Pack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 43,
+      "upstream_has_zh": false,
+      "version": "6"
     },
     "161512": {
       "file": "161512_trist1322-nhobartpostoffice.json",
@@ -1691,10 +4537,62 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "161516": {
+      "category": "Asset",
+      "file": "161516_AU_Battery_Point_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 60,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "161516",
+      "name": "AU Battery Point Low",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 60,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "161710": {
+      "category": "Asset",
+      "file": "161710_MHP01ResidentialLowM01_L1_3x5.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "161710",
+      "name": "MHP01ResidentialLowM01_L1_3x5_4de5374f9dea9af9e6e4c4ab0a5f7c98",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "161730": {
+      "category": "Asset",
+      "file": "161730_Detroit_Corridor_Asset_Pack.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 31,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "161730",
+      "name": "Detroit Corridor Asset Pack",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 31,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "161786": {
+      "category": "Asset",
       "file": "161786_Apt3C01B01V008.json",
+      "i18n_builtin_covered": 0,
       "key_count": 24,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:36+08:00",
       "mod_id": "161786",
       "name": "Apt3C01B01V008_6bb06a2c8412a5fb4e63db65b2fff999",
       "sources": [
@@ -1705,10 +4603,60 @@
       "upstream_has_zh": false,
       "version": "1"
     },
-    "162324": {
-      "file": "162324_ResidentialRenovatedTen.json",
+    "161954": {
+      "category": "Asset",
+      "file": "161954_RE_Residential_medium.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 46,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "161954",
+      "name": "RE Residential medium",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 46,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "162043": {
+      "category": "Asset",
+      "file": "162043_RE_Residential_low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 51,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "162043",
+      "name": "RE Residential low",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 51,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "162199": {
+      "category": "Asset",
+      "file": "162199_OculusTower250Unlit.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "162199",
+      "name": "OculusTower250Unlit_45772d50e3b0ff40c649c43ae90825f6",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "162324": {
+      "category": "Asset",
+      "file": "162324_ResidentialRenovatedTen.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
       "mod_id": "162324",
       "name": "ResidentialRenovatedTen_22e1c90c93c9ab5df4d2958b32fb8642",
       "sources": [
@@ -1720,9 +4668,11 @@
       "version": "1"
     },
     "162335": {
+      "category": "Asset",
       "file": "162335_School_214-2-22.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:36+08:00",
       "mod_id": "162335",
       "name": "School 214-2-22_ed81369ca86090c816fec3b39980bb03",
       "sources": [
@@ -1733,10 +4683,45 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "162592": {
+      "category": "Asset",
+      "file": "162592_EU_ResidentialLowDE01V2_L1_3x3.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 78,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "162592",
+      "name": "EU_ResidentialLowDE01V2_L1_3x3",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 78,
+      "upstream_has_zh": false,
+      "version": "6"
+    },
+    "162779": {
+      "category": "Asset",
+      "file": "162779_EU_Tranan01_L1_3x3.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 244,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "162779",
+      "name": "EU_Tranan01_L1_3x3_debcf2a3c3cdbdd38bf260aca9be2662",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 244,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
     "162965": {
+      "category": "Asset",
       "file": "162965_KR_CommercialHigh01.json",
+      "i18n_builtin_covered": 0,
       "key_count": 12,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:36+08:00",
       "mod_id": "162965",
       "name": "KR CommercialHigh01_74a4d89eb1cdec02209dd36e54b28688",
       "sources": [
@@ -1747,10 +4732,28 @@
       "upstream_has_zh": false,
       "version": "1"
     },
-    "163170": {
-      "file": "163170_SovietMemorialPark1.json",
+    "163157": {
+      "category": "Asset",
+      "file": "163157_komurkaCinema264-13.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "163157",
+      "name": "komurkaCinema264-13_0edc4b6389b8741acb27b7d0b3c2e237",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "163170": {
+      "category": "Asset",
+      "file": "163170_SovietMemorialPark1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
       "mod_id": "163170",
       "name": "SovietMemorialPark1_4866821576252c31d23f62fd0edbe600",
       "sources": [
@@ -1761,10 +4764,157 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "163273": {
+      "category": "Asset",
+      "file": "163273_Southern_California_Residential_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 77,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "163273",
+      "name": "Southern California Residential Low",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 77,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "163363": {
+      "category": "Asset",
+      "file": "163363_RE_commercial_low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 35,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "163363",
+      "name": "RE commercial low",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 35,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "163597": {
+      "category": "Asset",
+      "file": "163597_Southern_California_Hillside_Residential.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 45,
+      "last_extracted": "2026-12-05T12:26:36+08:00",
+      "mod_id": "163597",
+      "name": "Southern California Hillside Residential",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 45,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "163687": {
+      "category": "Asset",
+      "file": "163687_Severance_Hospital_-_Aster.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "163687",
+      "name": "Severance Hospital - Aster_fed7344a4de5833a86290a39f8ff9f9e",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "163817": {
+      "category": "Asset",
+      "file": "163817_Detroit_Prestige_Houses.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 48,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "163817",
+      "name": "Detroit Prestige Houses",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 48,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "164208": {
+      "category": "Asset",
+      "file": "164208_Southern_Californi_Residential_Row.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 50,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "164208",
+      "name": "Southern Californi Residential Row",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 50,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "164419": {
+      "category": "Asset",
+      "file": "164419_JapaneseApartment2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "164419",
+      "name": "JapaneseApartment2_60ad33ca08284d6b1989211f3f79b40f",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "164420": {
+      "category": "Asset",
+      "file": "164420_JapaneseApartment3.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "164420",
+      "name": "JapaneseApartment3_58850426ffaf28c02239744633996a71",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "164480": {
+      "category": "Asset",
+      "file": "164480_GPTsLightingApprovedMarina20261025.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "164480",
+      "name": "GPTsLightingApprovedMarina20261025",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "164525": {
+      "category": "Asset",
       "file": "164525_FKI_Head_Office_Building.json",
+      "i18n_builtin_covered": 0,
       "key_count": 11,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:54+08:00",
       "mod_id": "164525",
       "name": "FKI Head Office Building_2d61a91d36a93ce0c8b424b75618d33e",
       "sources": [
@@ -1775,10 +4925,44 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "164716": {
+      "category": "Asset",
+      "file": "164716_JDSportsV17FrontRoad.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "164716",
+      "name": "JDSportsV17FrontRoad_8009b24d47b28bcf8636ede9cda01094",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "164785": {
+      "category": "Asset",
+      "file": "164785_FnacGrandMagasinV5R15.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "164785",
+      "name": "FnacGrandMagasinV5R15_309afddc711f0143cee0b7bcccf87e59",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "165049": {
+      "category": "Asset",
       "file": "165049_APInvisibleRoadPack-0.1.3.json",
+      "i18n_builtin_covered": 0,
       "key_count": 30,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:54+08:00",
       "mod_id": "165049",
       "name": "APInvisibleRoadPack-0.1.3",
       "sources": [
@@ -1789,6 +4973,22 @@
       "translated_count": 30,
       "upstream_has_zh": false,
       "version": "1"
+    },
+    "165128": {
+      "category": "Asset",
+      "file": "165128_RZcasadeimutilati.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "165128",
+      "name": "RZcasadeimutilati_4ae0834f06daa2e00e5bb35ee10539f4",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
     },
     "165355": {
       "category": "Mod",
@@ -1807,9 +5007,11 @@
       "version": "19"
     },
     "165424": {
+      "category": "Asset",
       "file": "165424_SovietElevatedMetro.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:54+08:00",
       "mod_id": "165424",
       "name": "SovietElevatedMetro_cdced0a5ccc9a07f7adfa248b095cfea",
       "sources": [
@@ -1820,10 +5022,60 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "165490": {
+      "category": "Asset",
+      "file": "165490_FR_Commercial_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 11,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "165490",
+      "name": "FR Commercial Low",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 11,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "165491": {
+      "category": "Asset",
+      "file": "165491_FR_Commercial_Low.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 12,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "165491",
+      "name": "FR Commercial Low",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 12,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "165762": {
+      "category": "Asset",
+      "file": "165762_French_Residential_Low_Zone_Village_pack_1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 21,
+      "last_extracted": "2026-12-05T12:26:54+08:00",
+      "mod_id": "165762",
+      "name": "French Residential Low Zone Village pack 1",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 21,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "165820": {
+      "category": "Asset",
       "file": "165820_PalletJack01.json",
+      "i18n_builtin_covered": 0,
       "key_count": 36,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:54+08:00",
       "mod_id": "165820",
       "name": "PalletJack01_ed0482eecfefc9147764d3d7622cf681",
       "sources": [
@@ -1834,10 +5086,76 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "165979": {
+      "category": "Asset",
+      "file": "165979_Container_Home_Zone.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 36,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "165979",
+      "name": "Container Home Zone",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 36,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "166028": {
+      "category": "Asset",
+      "file": "166028_Wien_Stephansdom_WI.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "166028",
+      "name": "Wien Stephansdom WI",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "5"
+    },
+    "166102": {
+      "category": "Asset",
+      "file": "166102_ChinaAmbulance.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "166102",
+      "name": "ChinaAmbulance_2b5def46b092ec45b56daf5f0cf3b42b",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
+    "166170": {
+      "category": "Asset",
+      "file": "166170_Modern_Residential_Low_Compact.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 71,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "166170",
+      "name": "Modern Residential Low Compact",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 71,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "166187": {
+      "category": "Asset",
       "file": "166187_Apgujeong_Hyundai_Apt.json",
+      "i18n_builtin_covered": 0,
       "key_count": 7,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "166187",
       "name": "Apgujeong Hyundai Apt_e407c792c2cc094e2b299f2c7721d3bb",
       "sources": [
@@ -1849,9 +5167,11 @@
       "version": "2"
     },
     "166488": {
+      "category": "Asset",
       "file": "166488_zhyGlazedCraneGraphite.json",
+      "i18n_builtin_covered": 0,
       "key_count": 15,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "166488",
       "name": "zhyGlazedCraneGraphite_f7f77c1da5cfe570239acaa8922507ef",
       "sources": [
@@ -1862,10 +5182,92 @@
       "upstream_has_zh": false,
       "version": "3"
     },
+    "166495": {
+      "category": "Asset",
+      "file": "166495_ToyotaShinagawaHQ_NamingFix.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "166495",
+      "name": "ToyotaShinagawaHQ_NamingFix_f001c428315dc893a2dc9800a0ddd1d8",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "166513": {
+      "category": "Asset",
+      "file": "166513_NA_ACEChemicals01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 41,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "166513",
+      "name": "NA_ACEChemicals01_dceecb42fcdac7fd308947ca3773599d",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 41,
+      "upstream_has_zh": false,
+      "version": "4"
+    },
+    "166630": {
+      "category": "Asset",
+      "file": "166630_MXResidentialLow01_1x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 9,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "166630",
+      "name": "MXResidentialLow01_1x2_fc4ea21df19c64fba5b032a2e7857685",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 9,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "166900": {
+      "category": "Asset",
+      "file": "166900_WoodRow01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 3,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "166900",
+      "name": "WoodRow01_a987e0f32ed0e9b43d1cef7c06d32baf",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 3,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "166943": {
+      "category": "Asset",
+      "file": "166943_HonLACanalRow01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 26,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "166943",
+      "name": "HonLACanalRow01_7dd0b338a78404f4eab17b6e58080dc2",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 26,
+      "upstream_has_zh": false,
+      "version": "3"
+    },
     "166996": {
+      "category": "Asset",
       "file": "166996_NA_DuluthCentralHighSchool.json",
+      "i18n_builtin_covered": 0,
       "key_count": 4,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "166996",
       "name": "NA_DuluthCentralHighSchool_e4d84303ecf3a2880fdcf10b0f2b675a",
       "sources": [
@@ -1876,10 +5278,44 @@
       "upstream_has_zh": false,
       "version": "1"
     },
-    "167206": {
-      "file": "167206_LiangpingPeoplesHospitalV11.json",
+    "167083": {
+      "category": "Asset",
+      "file": "167083_SIL_OfficeHigh_Stalexport.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "167083",
+      "name": "SIL_OfficeHigh_Stalexport",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "167159": {
+      "category": "Asset",
+      "file": "167159_Philly_Row_House_A.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 42,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "167159",
+      "name": "Philly Row House A",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 42,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "167206": {
+      "category": "Asset",
+      "file": "167206_LiangpingPeoplesHospitalV11.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "167206",
       "name": "LiangpingPeoplesHospitalV11_4bb9d16c935650f380228e6903e93dbe",
       "sources": [
@@ -1891,9 +5327,11 @@
       "version": "1"
     },
     "167252": {
+      "category": "Asset",
       "file": "167252_ResidentialBrick1447C1.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "167252",
       "name": "ResidentialBrick1447C1_4079b2ae0d4532a043301467bb101ba6",
       "sources": [
@@ -1904,10 +5342,44 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "167369": {
+      "category": "Asset",
+      "file": "167369_GuthrieTheaterBridgeFix.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "167369",
+      "name": "GuthrieTheaterBridgeFix_4d06cbf3fab4218ca9bf838ea4ae5a4d",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "167484": {
+      "category": "Asset",
+      "file": "167484_BugsyZone_RESLowDensityModernLW.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 239,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "167484",
+      "name": "BugsyZone_RESLowDensityModernLW",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 239,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "167716": {
+      "category": "Asset",
       "file": "167716_corsa24EU01VGSH.json",
+      "i18n_builtin_covered": 0,
       "key_count": 4,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "167716",
       "name": "corsa24EU01VGSH",
       "sources": [
@@ -1917,6 +5389,71 @@
       "translated_count": 4,
       "upstream_has_zh": false,
       "version": "2"
+    },
+    "167775": {
+      "category": "Asset",
+      "file": "167775_PNWHomesLVL1House01.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "167775",
+      "name": "PNWHomesLVL1House01_213b5f5a66679b0b3c5ac139da60c730",
+      "sources": [
+        "cok",
+        "loc",
+        "prefab"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "167833": {
+      "category": "Asset",
+      "file": "167833_Safranbolu_Residential.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 14,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "167833",
+      "name": "Safranbolu Residential",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 14,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
+    "167851": {
+      "category": "Asset",
+      "file": "167851_SR_Test_Casa_1x2.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 2,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "167851",
+      "name": "SR_Test_Casa_1x2_4a7ee78381398b6654ef7551b2bf8937",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "167923": {
+      "category": "Asset",
+      "file": "167923_1800s_Connecticut_Medium_Residential.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 15,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "167923",
+      "name": "1800s Connecticut Medium Residential",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 15,
+      "upstream_has_zh": false,
+      "version": "1"
     },
     "167941": {
       "file": "167941_DHLLogistikzentrum.json",
@@ -1947,9 +5484,11 @@
       "version": "2"
     },
     "168063": {
+      "category": "Asset",
       "file": "168063_TGV2N2RameMotrice.json",
+      "i18n_builtin_covered": 0,
       "key_count": 3,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "168063",
       "name": "TGV2N2RameMotrice",
       "sources": [
@@ -1961,9 +5500,11 @@
       "version": "2"
     },
     "168096": {
+      "category": "Asset",
       "file": "168096_VotourV5.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "168096",
       "name": "VotourV5_a0734406f7e84d446914c019f8169310",
       "sources": [
@@ -1975,9 +5516,11 @@
       "version": "1"
     },
     "168167": {
+      "category": "Asset",
       "file": "168167_Vare_Junior_Highschool.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "168167",
       "name": "Vare Junior Highschool",
       "sources": [
@@ -2002,6 +5545,22 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "168371": {
+      "category": "Asset",
+      "file": "168371_ResidentialHighP44Blue1.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 114,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "168371",
+      "name": "ResidentialHighP44Blue1_a11f323803017a80dd3424a9e909a02b",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 114,
+      "upstream_has_zh": false,
+      "version": "9"
+    },
     "168385": {
       "file": "168385_Lattice5G.json",
       "key_count": 2,
@@ -2017,9 +5576,11 @@
       "version": "1"
     },
     "168392": {
+      "category": "Asset",
       "file": "168392_LiangpingNo1DormitoryV25.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "168392",
       "name": "LiangpingNo1DormitoryV25_4d6a22746803d2ebb1a2ccf06609eefc",
       "sources": [
@@ -2031,9 +5592,11 @@
       "version": "1"
     },
     "168419": {
+      "category": "Asset",
       "file": "168419_CST_Citta_Studi_Pack.json",
+      "i18n_builtin_covered": 0,
       "key_count": 56,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "168419",
       "name": "CST Citta Studi Pack",
       "sources": [
@@ -2045,10 +5608,44 @@
       "upstream_has_zh": false,
       "version": "2"
     },
+    "168641": {
+      "category": "Asset",
+      "file": "168641_ColonialNE1700sSaltboxOxblood.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 33,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "168641",
+      "name": "ColonialNE1700sSaltboxOxblood_df5d8c361a38b366986baebbbe1ce464",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 33,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "168767": {
+      "category": "Asset",
+      "file": "168767_JP_-_Denser_Japan.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 44,
+      "last_extracted": "2026-12-05T12:26:55+08:00",
+      "mod_id": "168767",
+      "name": "JP - Denser Japan",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 44,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
     "168902": {
+      "category": "Asset",
       "file": "168902_DLH100NYKDAIFA.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:55+08:00",
       "mod_id": "168902",
       "name": "DLH100NYKDAIFA_af9e351bca04dae174cb5f10e59b1a78",
       "sources": [
@@ -2060,9 +5657,11 @@
       "version": "1"
     },
     "169452": {
+      "category": "Asset",
       "file": "169452_LadaAzimut.json",
+      "i18n_builtin_covered": 0,
       "key_count": 5,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:56+08:00",
       "mod_id": "169452",
       "name": "LadaAzimut_d49cec22f09faeb5ec8f80ed8e2ef995",
       "sources": [
@@ -2074,9 +5673,11 @@
       "version": "9"
     },
     "169531": {
+      "category": "Asset",
       "file": "169531_McDonalds.json",
+      "i18n_builtin_covered": 0,
       "key_count": 3,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:56+08:00",
       "mod_id": "169531",
       "name": "McDonalds",
       "sources": [
@@ -2088,9 +5689,11 @@
       "version": "1"
     },
     "170054": {
+      "category": "Asset",
       "file": "170054_GLPFictionalLogisticsCenter.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:56+08:00",
       "mod_id": "170054",
       "name": "GLPFictionalLogisticsCenter_a907054b95aa75056ad3dea0dc829b4c",
       "sources": [
@@ -2098,6 +5701,22 @@
         "loc"
       ],
       "translated_count": 2,
+      "upstream_has_zh": false,
+      "version": "1"
+    },
+    "170067": {
+      "category": "Asset",
+      "file": "170067_Ravenhollow.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 1,
+      "last_extracted": "2026-12-05T12:26:56+08:00",
+      "mod_id": "170067",
+      "name": "Ravenhollow_2e38a329adf25fa671c887009b0649b3",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 1,
       "upstream_has_zh": false,
       "version": "1"
     },
@@ -2129,10 +5748,28 @@
       "upstream_has_zh": false,
       "version": "1"
     },
+    "170358": {
+      "category": "Asset",
+      "file": "170358_EU_ItCondoResidentialHigh03_L1_2x6.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 31,
+      "last_extracted": "2026-12-05T12:26:56+08:00",
+      "mod_id": "170358",
+      "name": "EU_ItCondoResidentialHigh03_L1_2x6_b43c8b3de4fcd2dc4de0d345beeb8829",
+      "sources": [
+        "cok",
+        "loc"
+      ],
+      "translated_count": 31,
+      "upstream_has_zh": false,
+      "version": "2"
+    },
     "170522": {
+      "category": "Asset",
       "file": "170522_LadaVesta.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:56+08:00",
       "mod_id": "170522",
       "name": "LadaVesta_0e538306de0865f35370b825e01767a5",
       "sources": [
@@ -2144,9 +5781,11 @@
       "version": "4"
     },
     "170523": {
+      "category": "Asset",
       "file": "170523_LadaAura.json",
+      "i18n_builtin_covered": 0,
       "key_count": 1,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:56+08:00",
       "mod_id": "170523",
       "name": "LadaAura_8ecd8438e39ae5726bd893b173827738",
       "sources": [
@@ -2158,9 +5797,11 @@
       "version": "3"
     },
     "170526": {
+      "category": "Asset",
       "file": "170526_Moskvich3.json",
+      "i18n_builtin_covered": 0,
       "key_count": 2,
-      "last_extracted": "2026-12-05T00:19:56+08:00",
+      "last_extracted": "2026-12-05T12:26:56+08:00",
       "mod_id": "170526",
       "name": "Moskvich3_8d07ee8c383ab1772c78175fdc2dcc80",
       "sources": [
@@ -2235,9 +5876,11 @@
       "version": "11"
     },
     "81336": {
+      "category": "Asset",
       "file": "081336_ParkingLotsByDomeAssetPack.json",
+      "i18n_builtin_covered": 0,
       "key_count": 54,
-      "last_extracted": "2026-12-05T00:19:57+08:00",
+      "last_extracted": "2026-12-05T12:27:00+08:00",
       "mod_id": "81336",
       "name": "ParkingLotsByDomeAssetPack",
       "sources": [
@@ -2249,9 +5892,11 @@
       "version": "5"
     },
     "84644": {
+      "category": "Asset",
       "file": "084644_SubwayFreedomAssetPack.json",
+      "i18n_builtin_covered": 0,
       "key_count": 9,
-      "last_extracted": "2026-12-05T00:19:57+08:00",
+      "last_extracted": "2026-12-05T12:27:03+08:00",
       "mod_id": "84644",
       "name": "SubwayFreedomAssetPack",
       "sources": [
@@ -2263,9 +5908,11 @@
       "version": "30"
     },
     "90896": {
+      "category": "Asset",
       "file": "090896_G87_Piccana_Tarumi_IC_Pack.json",
+      "i18n_builtin_covered": 0,
       "key_count": 72,
-      "last_extracted": "2026-12-05T00:19:57+08:00",
+      "last_extracted": "2026-12-05T12:27:06+08:00",
       "mod_id": "90896",
       "name": "G87 Piccana Tarumi IC Pack",
       "sources": [
@@ -2291,9 +5938,11 @@
       "version": "49"
     },
     "92245": {
+      "category": "Asset",
       "file": "092245_BridgeExpansionAssetPack.json",
+      "i18n_builtin_covered": 0,
       "key_count": 172,
-      "last_extracted": "2026-12-05T00:19:58+08:00",
+      "last_extracted": "2026-12-05T12:27:08+08:00",
       "mod_id": "92245",
       "name": "BridgeExpansionAssetPack",
       "sources": [
@@ -2305,9 +5954,11 @@
       "version": "36"
     },
     "94265": {
+      "category": "Asset",
       "file": "094265_VibrantFoliageAssetPack.json",
+      "i18n_builtin_covered": 0,
       "key_count": 63,
-      "last_extracted": "2026-12-05T00:19:58+08:00",
+      "last_extracted": "2026-12-05T12:27:09+08:00",
       "mod_id": "94265",
       "name": "VibrantFoliageAssetPack",
       "sources": [
@@ -2351,9 +6002,11 @@
       "version": "2"
     },
     "97145": {
+      "category": "Asset",
       "file": "097145_G87_Vanilla_Asphalt.json",
+      "i18n_builtin_covered": 0,
       "key_count": 68,
-      "last_extracted": "2026-12-05T00:19:58+08:00",
+      "last_extracted": "2026-12-05T12:27:10+08:00",
       "mod_id": "97145",
       "name": "G87 Vanilla Asphalt",
       "sources": [
@@ -2364,9 +6017,11 @@
       "version": "8"
     },
     "97828": {
+      "category": "Asset",
       "file": "097828_G87_UK_Road_Markings.json",
+      "i18n_builtin_covered": 0,
       "key_count": 204,
-      "last_extracted": "2026-12-05T00:19:58+08:00",
+      "last_extracted": "2026-12-05T12:27:12+08:00",
       "mod_id": "97828",
       "name": "G87 UK Road Markings",
       "sources": [
@@ -2377,9 +6032,11 @@
       "version": "5"
     },
     "98624": {
+      "category": "Asset",
       "file": "098624_G87_Road_Markings_SC.json",
+      "i18n_builtin_covered": 0,
       "key_count": 84,
-      "last_extracted": "2026-12-05T00:19:58+08:00",
+      "last_extracted": "2026-12-05T12:27:16+08:00",
       "mod_id": "98624",
       "name": "G87 Road Markings SC",
       "sources": [
@@ -2390,9 +6047,11 @@
       "version": "2"
     },
     "99062": {
+      "category": "Asset",
       "file": "099062_G87_Vanilla_Curb.json",
+      "i18n_builtin_covered": 0,
       "key_count": 10,
-      "last_extracted": "2026-12-05T00:19:58+08:00",
+      "last_extracted": "2026-12-05T12:27:16+08:00",
       "mod_id": "99062",
       "name": "G87 Vanilla Curb",
       "sources": [
@@ -2403,9 +6062,11 @@
       "version": "2"
     },
     "99292": {
+      "category": "Asset",
       "file": "099292_G87_Vanilla_DG.json",
+      "i18n_builtin_covered": 0,
       "key_count": 24,
-      "last_extracted": "2026-12-05T00:19:58+08:00",
+      "last_extracted": "2026-12-05T12:27:19+08:00",
       "mod_id": "99292",
       "name": "G87 Vanilla DG",
       "sources": [
@@ -2416,9 +6077,11 @@
       "version": "1"
     },
     "99944": {
+      "category": "Asset",
       "file": "099944_G87_Vanilla_PVM.json",
+      "i18n_builtin_covered": 0,
       "key_count": 46,
-      "last_extracted": "2026-12-05T00:19:58+08:00",
+      "last_extracted": "2026-12-05T12:27:20+08:00",
       "mod_id": "99944",
       "name": "G87 Vanilla PVM",
       "sources": [
@@ -2429,5 +6092,5 @@
       "version": "4"
     }
   },
-  "updated_at": "2026-12-05T04:03:29+08:00"
+  "updated_at": "2026-12-05T13:00:08+08:00"
 }

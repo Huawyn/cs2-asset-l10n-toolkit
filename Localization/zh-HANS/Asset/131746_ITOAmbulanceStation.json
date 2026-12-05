@@ -1,0 +1,8 @@
+{
+  "Assets.DESCRIPTION[ITOAmbulanceStationEXT1]": "该建筑扩建部分将为右侧建筑增设一座救护车车库。",
+  "Assets.DESCRIPTION[ITOAmbulanceStationEXT2]": "该建筑扩建部分将为左侧建筑增设一座救护车车库。",
+  "Assets.DESCRIPTION[ITOAmbulanceStation]": "这座救护站可为您的城市提供3辆救护车，负责接载市民并将其送往最近的医院或诊所。",
+  "Assets.NAME[ITOAmbulanceStationEXT1]": "右侧建筑扩建",
+  "Assets.NAME[ITOAmbulanceStationEXT2]": "左侧建筑扩建",
+  "Assets.NAME[ITOAmbulanceStation]": "救护站"
+}

@@ -26,13 +26,13 @@
   "Assets.NAME[PalletCustomEmptyStack01]": "托盘堆叠矮",
   "Assets.NAME[PalletCustomEmptyStack02]": "托盘堆叠高",
   "Assets.NAME[PalletCustomPlaceholder01]": "随机托盘（单层或双层堆叠）",
-  "Assets.NAME[PalletCustomPlaceholder02]": "自定义托盘占位符02",
+  "Assets.NAME[PalletCustomPlaceholder02]": "自定义托盘占位模型02",
   "Assets.NAME[PalletCustomPlaceholder03]": "随机托盘（单层堆叠）",
   "Assets.NAME[PalletCustomPlaceholder04]": "随机托盘（双层堆叠）",
   "Assets.NAME[PalletJack01]": "托盘搬运车",
   "Assets.NAME[PalletJackAndRandomPallet01]": "托盘搬运车与随机托盘",
   "Assets.NAME[PalletJackElectric01]": "电动托盘搬运车",
   "Assets.NAME[PalletJackElectricAndRandomPallet01]": "电动托盘搬运车与随机托盘",
-  "Assets.NAME[PalletJackPlaceholder01]": "手动托盘车占位符01",
-  "Assets.NAME[PalletJackPlaceholder02]": "手动托盘车占位符02"
+  "Assets.NAME[PalletJackPlaceholder01]": "手动托盘车占位模型01",
+  "Assets.NAME[PalletJackPlaceholder02]": "手动托盘车占位模型02"
 }

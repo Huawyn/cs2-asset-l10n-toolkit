@@ -1,0 +1,17 @@
+{
+  "Assets.DESCRIPTION[AK-HCM-Ghusl-khana]": "Mortuary upgrade, retrofitted into the basement.",
+  "Assets.DESCRIPTION[AK-HCM-Shops-v2]": "Visual upgrade of addition of Islamic clothing and book store. Increased local well-being.",
+  "Assets.DESCRIPTION[AK-HCM-Shops]": "Visual upgrade of addition of Islamic clothing and book store. Increased local well-being.",
+  "Assets.DESCRIPTION[AK-HCM-v1]": "This is based on a mosque in London, UK. Created as a welfare office with additional upgrade for deathcare. This version can be wall-to-wall, as the source asset neighbours housing. As this was built with limited extra space, minimal parking is available in the basement.",
+  "Assets.DESCRIPTION[AK-HCM-v2]": "This is based on a mosque in London, UK. Created as a welfare office with additional upgrade for deathcare in the basement. This version is standalone.  As this was built with limited extra space, minimal parking is available in the basement.",
+  "Assets.NAME[AK - ChachiThreads (poster)]": "AK - ChachiThreads (poster)",
+  "Assets.NAME[AK - ChachiThreads (sign)]": "AK - ChachiThreads (sign)",
+  "Assets.NAME[AK - NorthNotesPaper (sign)]": "AK - NorthNotesPaper (sign)",
+  "Assets.NAME[AK - NorthNotesPaper]": "AK - NorthNotesPaper",
+  "Assets.NAME[AK-HCM-Ghusl-khana]": "Ghusl khana",
+  "Assets.NAME[AK-HCM-Shops-v2]": "Shop upgrade",
+  "Assets.NAME[AK-HCM-Shops]": "Shop upgrade",
+  "Assets.NAME[AK-HCM-v1]": "Central Mosque and Islamic Centre (W2W)",
+  "Assets.NAME[AK-HCM-v2]": "Central Mosque and Islamic Centre (standalone)",
+  "Assets.NAME[AK-MosqueTile]": "AK-MosqueTile"
+}

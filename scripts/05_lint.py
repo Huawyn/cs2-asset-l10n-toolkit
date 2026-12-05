@@ -47,6 +47,7 @@ def run_lint(
     if not locales:
         locales = [cfg.get("target_locale", "zh-HANS")]
 
+    keep_original_keys = set(cfg.get("lint_keep_original_keys") or [])
     errors: List[str] = []
     warnings: List[str] = []
 
@@ -112,7 +113,7 @@ def run_lint(
                 if en_tags != tr_tags:
                     errors.append(f"[{label}] 富文本标签不匹配 {k}: 原文={en_tags}, 译文={tr_tags}")
 
-                if tr_val.strip() == en_val.strip() and LATIN_LETTERS_RE.search(en_val):
+                if tr_val.strip() == en_val.strip() and LATIN_LETTERS_RE.search(en_val) and k not in keep_original_keys:
                     warnings.append(f"[{label}] 疑似未翻译（与英文原文完全一致）: {k} = {tr_val!r}")
 
                 prev = seen_keys.get(k)

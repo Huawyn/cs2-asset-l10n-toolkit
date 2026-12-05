@@ -32,6 +32,16 @@ from scripts.common import (
 
 DEFAULT_MOD_SECTION_MAX_WIDTH = 24.0
 _ABBREV_STOPWORDS = {"the", "of", "and", "for", "in", "on", "to", "a", "an", "mod"}
+_WORD_SHORTFORMS = {
+    "controller": "Ctrl",
+    "descriptions": "Desc",
+    "description": "Desc",
+    "simulation": "Sim",
+    "enhancement": "Enh",
+    "enhancements": "Enh",
+    "configuration": "Cfg",
+    "settings": "Cfg",
+}
 
 
 def _estimate_section_width(text: str) -> float:
@@ -85,6 +95,34 @@ def _abbreviate_mod_name(en_val: str) -> str:
     return "".join(out)
 
 
+def _shorten_mod_name_for_width(tr_val: str, en_val: str, max_width: float) -> str:
+    """Shorten an English mod name to fit sidebar width, preferring searchable core words over initials."""
+    cleaned = re.sub(r"\(\s*v?\d+(?:\.\d+)*\s*\)", "", en_val, flags=re.IGNORECASE).strip()
+    words = [w for w in re.findall(r"[A-Za-z0-9]+", cleaned) if w]
+    if not words:
+        return en_val
+
+    # 1. Try common readable word shortenings (e.g. Controller -> Ctrl)
+    shortened_words = [_WORD_SHORTFORMS.get(w.lower(), w) for w in words]
+    cand_full_short = " ".join(shortened_words)
+    if _estimate_section_width(f"{tr_val}｜{cand_full_short}") <= max_width:
+        return cand_full_short
+
+    # 2. Drop leading/trailing filler words (The, Mod) and take the longest fitting core-word prefix
+    core = [w for w in shortened_words if w.lower() not in _ABBREV_STOPWORDS] or shortened_words
+    best_prefix = ""
+    for k in range(len(core), 0, -1):
+        cand = " ".join(core[:k])
+        if _estimate_section_width(f"{tr_val}｜{cand}") <= max_width:
+            best_prefix = cand
+            break
+    if best_prefix and len(best_prefix) >= 4:
+        return best_prefix
+
+    # 3. Last resort: uppercase initials
+    return _abbreviate_mod_name(en_val)
+
+
 def _format_mod_section(
     tr_val: str,
     en_val: str,
@@ -102,7 +140,7 @@ def _format_mod_section(
     if abbreviations:
         abbrev = abbreviations.get(en_val.strip().lower(), "")
     if not abbrev:
-        abbrev = _abbreviate_mod_name(en_val)
+        abbrev = _shorten_mod_name_for_width(tr_val, en_val, max_width)
     return f"{tr_val}｜{abbrev}" if abbrev else full
 
 

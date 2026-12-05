@@ -318,7 +318,7 @@ class PipelineEndToEndTest(unittest.TestCase):
             self.assertEqual(merged["Options.OPTION[InfoLoom.Hide]"], "隐藏分区")
             self.assertEqual(merged["Options.SECTION[InfoLoom.Mod]"], "信息织机｜Info Loom")
             self.assertEqual(merged["Options.SECTION[EAI.Mod]"], "额外资产导入器｜EAI")
-            self.assertEqual(merged["Options.SECTION[PO2.Mod]"], "程序化物件2｜PO2")
+            self.assertEqual(merged["Options.SECTION[PO2.Mod]"], "程序化物件2｜Procedural")
 
             built_normal = mod_build.run_build(config_path=cfg_path, mode="normal")
             merged_normal = read_json(Path(built_normal["output_file"]))

@@ -1,0 +1,11 @@
+{
+  "Assets.DESCRIPTION[HotelsAndMotels Hotels EU]": "酒店商业功能区。此处仅建造酒店，适用于2x2至6x6的任意地块，并与其他商业建筑一样进行升级。",
+  "Assets.DESCRIPTION[HotelsAndMotels Hotels NA]": "酒店商业功能区。此处仅建造酒店，适用于2x2至6x6的任意地块，并与其他商业建筑一样进行升级。",
+  "Assets.DESCRIPTION[HotelsAndMotels Motels EU]": "汽车旅馆商业功能区：客房沿带顶走廊环绕停车庭院分布。非常适合规划在靠近市外连接的路旁地块。",
+  "Assets.DESCRIPTION[HotelsAndMotels Motels NA]": "汽车旅馆商业功能区：客房沿带顶走廊环绕停车庭院分布。非常适合规划在靠近市外连接的路旁地块。",
+  "Assets.NAME[HotelsAndMotels Hotels EU]": "酒店",
+  "Assets.NAME[HotelsAndMotels Hotels NA]": "酒店",
+  "Assets.NAME[HotelsAndMotels Motels EU]": "汽车旅馆",
+  "Assets.NAME[HotelsAndMotels Motels NA]": "汽车旅馆",
+  "Assets.NAME[HotelsAndMotels]": "酒店与汽车旅馆"
+}

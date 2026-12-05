@@ -1,0 +1,8 @@
+{
+  "Assets.DESCRIPTION[ITOAmbulanceStationEXT1]": "This building extension will extend the right building with an additional ambulance garage.",
+  "Assets.DESCRIPTION[ITOAmbulanceStationEXT2]": "This building extension will extend the left building with an additional ambulance garage.",
+  "Assets.DESCRIPTION[ITOAmbulanceStation]": "This ambulance station provides your city with 3 ambulances. It will pick-up your Cims and transport them to the nearest hospital or clinic.",
+  "Assets.NAME[ITOAmbulanceStationEXT1]": "Rechte Building Extension",
+  "Assets.NAME[ITOAmbulanceStationEXT2]": "Left Building Extension",
+  "Assets.NAME[ITOAmbulanceStation]": "Ambulance Station"
+}

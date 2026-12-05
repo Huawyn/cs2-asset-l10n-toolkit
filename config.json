@@ -73,6 +73,7 @@
     "158217",
     "158552",
     "161931",
+    "163638",
     "163804",
     "165541",
     "167886",
@@ -86,18 +87,21 @@
   "mod_section_max_width": 24.0,
   "mod_section_abbreviations": {
     "Advanced Simulation Speed": "Sim Speed",
-    "Asset Menu Tweaks": "AMT",
-    "Brush Size Unlimiter": "BSU",
+    "Asset Menu Tweaks": "Asset Menu",
+    "Brush Size Unlimiter": "Brush Size",
     "Camera Field Of View": "Camera FOV",
-    "Detailed Descriptions": "DD",
+    "Detailed Descriptions": "Detailed Desc",
     "Extra Assets Importer": "EAI",
-    "Map Texture Replacer": "MTR",
-    "Node Controller": "NC",
-    "Region Flag Icons": "RFI",
+    "Map Texture Replacer": "Map Texture",
+    "Node Controller": "Node Ctrl",
+    "Region Flag Icons": "Region Flag",
     "The Curbside Mod": "Curbside",
-    "Toggleable Overlays": "TO",
-    "Vehicle Controller": "VC"
+    "Toggleable Overlays": "Overlays",
+    "Vehicle Controller": "Vehicle Ctrl"
   },
+  "lint_keep_original_keys": [
+    "Options.GROUP[MedianGrassReplacement.MedianGrassReplacement.Mod.About]"
+  ],
   "ai": {
     "api_base": "https://api.openai.com/v1",
     "api_key_env": "OPENAI_API_KEY",

@@ -1,0 +1,17 @@
+{
+  "Assets.DESCRIPTION[AK-HCM-Ghusl-khana]": "改造至地下室的停尸房升级设施。",
+  "Assets.DESCRIPTION[AK-HCM-Shops-v2]": "新增伊斯兰服饰与书店的外观升级。提升当地生活质量。",
+  "Assets.DESCRIPTION[AK-HCM-Shops]": "新增伊斯兰服饰与书店的外观升级。提升当地生活质量。",
+  "Assets.DESCRIPTION[AK-HCM-v1]": "该建筑以英国伦敦的一座清真寺为原型，作为社会保障局建造，并配有额外的殡葬服务升级项。由于原版资产毗邻住宅，此版本支持贴墙建造。鉴于建造时额外空间有限，地下室仅提供极少量的停车位。",
+  "Assets.DESCRIPTION[AK-HCM-v2]": "该建筑以英国伦敦的一座清真寺为原型，作为社会保障局建造，并在地下室配有额外的殡葬服务升级项。此版本为独立建筑。鉴于建造时额外空间有限，地下室仅提供极少量的停车位。",
+  "Assets.NAME[AK - ChachiThreads (poster)]": "AK——「ChachiThreads」（海报）",
+  "Assets.NAME[AK - ChachiThreads (sign)]": "AK——「ChachiThreads」（招牌）",
+  "Assets.NAME[AK - NorthNotesPaper (sign)]": "AK——「NorthNotesPaper」（招牌）",
+  "Assets.NAME[AK - NorthNotesPaper]": "AK——「NorthNotesPaper」",
+  "Assets.NAME[AK-HCM-Ghusl-khana]": "净身房",
+  "Assets.NAME[AK-HCM-Shops-v2]": "商店升级",
+  "Assets.NAME[AK-HCM-Shops]": "商店升级",
+  "Assets.NAME[AK-HCM-v1]": "中央清真寺与伊斯兰中心（墙贴墙）",
+  "Assets.NAME[AK-HCM-v2]": "中央清真寺与伊斯兰中心（独立式）",
+  "Assets.NAME[AK-MosqueTile]": "AK清真寺地砖"
+}

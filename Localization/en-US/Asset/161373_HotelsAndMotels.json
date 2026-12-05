@@ -1,0 +1,11 @@
+{
+  "Assets.DESCRIPTION[HotelsAndMotels Hotels EU]": "A commercial zone for hotels. Only hotels are built here, on any lot from 2x2 to 6x6, and they level up like other commercial buildings.",
+  "Assets.DESCRIPTION[HotelsAndMotels Hotels NA]": "A commercial zone for hotels. Only hotels are built here, on any lot from 2x2 to 6x6, and they level up like other commercial buildings.",
+  "Assets.DESCRIPTION[HotelsAndMotels Motels EU]": "A commercial zone for motels: rooms on covered walkways round a parking court. Well suited to roadside plots near your outside connections.",
+  "Assets.DESCRIPTION[HotelsAndMotels Motels NA]": "A commercial zone for motels: rooms on covered walkways round a parking court. Well suited to roadside plots near your outside connections.",
+  "Assets.NAME[HotelsAndMotels Hotels EU]": "Hotels",
+  "Assets.NAME[HotelsAndMotels Hotels NA]": "Hotels",
+  "Assets.NAME[HotelsAndMotels Motels EU]": "Motels",
+  "Assets.NAME[HotelsAndMotels Motels NA]": "Motels",
+  "Assets.NAME[HotelsAndMotels]": "HotelsAndMotels"
+}
