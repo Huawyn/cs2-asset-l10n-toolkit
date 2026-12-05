@@ -1004,6 +1004,70 @@ def extract_dll_options_locale(dll_path: Path, raw: bytes) -> Dict[str, str]:
         return {}
 
 
+_UI_STATIC_CONST_RE = re.compile(r'static\s+([A-Za-z_$][\w$]*)\s*=\s*"([^"\\]+)"')
+_UI_CALL_CONST_RE = re.compile(
+    r'[A-Za-z_$][\w$]*\(\s*[A-Za-z_$][\w$]*\.([A-Za-z_$][\w$]*)\s*,\s*"((?:[^"\\]|\\.)*)"\s*\)'
+)
+_UI_CALL_LITERAL_RE = re.compile(
+    r'[A-Za-z_$][\w$]*\(\s*"([A-Za-z_][\w]*(?:\.[\w]+)*\[[^"\]\\]+\]|[A-Za-z_][\w]*\.[\w.]+)"\s*,\s*"((?:[^"\\]|\\.)*)"\s*\)'
+)
+_UI_CALL_NULLISH_RE = re.compile(
+    r'[A-Za-z_$][\w$]*\(\s*"([A-Za-z_][\w]*(?:\.[\w]+)*\[[^"\]\\]+\]|[A-Za-z_][\w]*\.[\w.]+)"\s*\)\s*(?:\?\?|\|\|)\s*"((?:[^"\\]|\\.)*)"'
+)
+
+
+def _key_namespace(key: str) -> str:
+    return re.split(r"[.\[]", key, maxsplit=1)[0]
+
+
+def extract_ui_module_fallbacks(text: str, namespaces: Set[str]) -> Dict[str, str]:
+    """Extract `translate("Mod.Key", "English fallback")` and `translate("Mod.Key") ?? "English fallback"`
+    pairs from a mod's UI bundle (.mjs/.js).
+
+    Many UI mods call `translate(key, fallback)` (or `translate(key) ?? fallback`) for keys that are
+    NOT registered in the DLL's locale source, so the English fallback is shown in game. Such keys can
+    still be supplied via I18n EveryWhere. Only keys belonging to the mod's own namespaces (or wrapped
+    in `Tooltip.LABEL[<ModNamespace>...]`) are kept (never official game keys like `SelectedInfoPanel.*`).
+    """
+    if not namespaces:
+        return {}
+    consts: Dict[str, str] = {}
+    for m in _UI_STATIC_CONST_RE.finditer(text):
+        consts.setdefault(m.group(1), m.group(2))
+
+    def _matches_ns(token: str) -> bool:
+        if len(token) < 4:
+            return False
+        return any(token == n or (len(n) >= 4 and (token.startswith(n) or n.startswith(token))) for n in namespaces)
+
+    def ns_ok(key: str) -> bool:
+        if _matches_ns(_key_namespace(key)):
+            return True
+        if key.startswith("Tooltip.") and "[" in key:
+            inner = key.split("[", 1)[1].rstrip("]")
+            return _matches_ns(_key_namespace(inner))
+        return False
+
+    def decode(s: str) -> str:
+        try:
+            return json.loads(f'"{s}"')
+        except Exception:
+            return s
+
+    found: Dict[str, str] = {}
+    for m in _UI_CALL_CONST_RE.finditer(text):
+        key = consts.get(m.group(1))
+        val = decode(m.group(2)).strip()
+        if key and val and ns_ok(key):
+            found.setdefault(key, val)
+    for rx in (_UI_CALL_LITERAL_RE, _UI_CALL_NULLISH_RE):
+        for m in rx.finditer(text):
+            key, val = m.group(1), decode(m.group(2)).strip()
+            if val and ns_ok(key):
+                found.setdefault(key, val)
+    return found
+
+
 def extract_from_mod_dir(
     mod_dir: Path,
     source_locales: List[str],
@@ -1017,6 +1081,7 @@ def extract_from_mod_dir(
     prefab_fallback_entries: Dict[str, str] = {}
     has_target_locale = False
     sources_used: Set[str] = set()
+    ui_bundles: List[str] = []
 
     def process_file_bytes(rel_name: str, raw: bytes) -> None:
         nonlocal has_target_locale
@@ -1111,6 +1176,24 @@ def extract_from_mod_dir(
                         sources_used.add("dll")
             except Exception:
                 continue
+        elif extract_dll and suffix in (".mjs", ".js") and "node_modules" not in rel.lower():
+            try:
+                ui_bundles.append(file_path.read_text(encoding="utf-8", errors="ignore"))
+            except Exception:
+                continue
+
+    if ui_bundles and explicit_entries:
+        namespaces = {
+            _key_namespace(k)
+            for k in explicit_entries
+            if _key_namespace(k) not in ("Options", "Assets", "AssetPack", "SubServices", "Services", "Menu", "Common")
+        }
+        for bundle in ui_bundles:
+            ui_entries = extract_ui_module_fallbacks(bundle, namespaces)
+            added = {k: v for k, v in ui_entries.items() if k not in explicit_entries}
+            if added:
+                explicit_entries.update(added)
+                sources_used.add("ui_fallback")
 
     merged = dict(prefab_fallback_entries)
     merged.update(explicit_entries)

@@ -1,6 +1,6 @@
 {
   "Options.AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.TYPE[Display]": "显示",
-  "Options.AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.TYPE[Doubled]": "双倍／减半",
+  "Options.AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.TYPE[Doubled]": "双倍/减半",
   "Options.AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.TYPE[Fixed]": "固定",
   "Options.GROUP[AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.Controls]": "控制",
   "Options.GROUP[AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.other]": "其他",
@@ -13,7 +13,7 @@
   "Options.OPTION_DESCRIPTION[AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.Setting.DecimalPlaces]": "显示平滑速度的小数位数",
   "Options.OPTION_DESCRIPTION[AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.Setting.Reset]": "重置为默认设置",
   "Options.OPTION_DESCRIPTION[AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.Setting.Step]": "模拟速度的步长增量（仅在类型为「固定」时使用）",
-  "Options.OPTION_DESCRIPTION[AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.Setting.Type]": "模拟速度类型（小于1时双倍／减半、保持恒定的固定模式，或仅用于显示）",
+  "Options.OPTION_DESCRIPTION[AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.Setting.Type]": "模拟速度类型（小于1时双倍/减半、保持恒定的固定模式，或仅用于显示）",
   "Options.SECTION[AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod]": "高级模拟速度",
   "Options.TAB[AdvancedSimulationSpeed.AdvancedSimulationSpeed.Mod.Main]": "主要"
 }

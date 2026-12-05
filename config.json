@@ -100,7 +100,8 @@
     "Vehicle Controller": "Vehicle Ctrl"
   },
   "lint_keep_original_keys": [
-    "Options.GROUP[MedianGrassReplacement.MedianGrassReplacement.Mod.About]"
+    "Options.GROUP[MedianGrassReplacement.MedianGrassReplacement.Mod.About]",
+    "AP.TextDirection"
   ],
   "ai": {
     "api_base": "https://api.openai.com/v1",

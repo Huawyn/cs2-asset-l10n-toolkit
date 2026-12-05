@@ -1,10 +1,10 @@
 # 已覆盖外文模组与资产本地化清单
 
-- 更新时间：`2026-12-05T13:22:49+08:00`
+- 更新时间：`2026-12-06T00:48:03+08:00`
 - 构建模式：`bilingual-desc`
-- 已支持语种：`zh-HANS` (21334 条)
-- 总覆盖模组数：**382** 个（资产包 369 个 / 功能模组 13 个）
-- 主语种（`zh-HANS`）词条进度：**21418 / 21418** (100.0%)
+- 已支持语种：`zh-HANS` (23335 条)
+- 总覆盖模组数：**408** 个（资产包 394 个 / 功能模组 14 个）
+- 主语种（`zh-HANS`）词条进度：**23420 / 23420** (100.0%)
 
 | 分类 | Mod ID | 模组名称 | 词典文件 | 版本 | 已翻/总计 | 完成度 |
 | :---: | :--- | :--- | :--- | :---: | :---: | :---: |
@@ -25,6 +25,7 @@
 | 资产包 | [115132](https://mods.paradoxplaza.com/mods/115132/Windows) | Fences | [`115132_Fences.json`](./Localization/zh-HANS/Asset/115132_Fences.json) | v1 | 43/43 | 100.0% |
 | 资产包 | [115233](https://mods.paradoxplaza.com/mods/115233/Windows) | Bollards | [`115233_Bollards.json`](./Localization/zh-HANS/Asset/115233_Bollards.json) | v1 | 6/6 | 100.0% |
 | 资产包 | [124160](https://mods.paradoxplaza.com/mods/124160/Windows) | BridgeExpansionAssetPack2 | [`124160_BridgeExpansionAssetPack2.json`](./Localization/zh-HANS/Asset/124160_BridgeExpansionAssetPack2.json) | v3 | 47/47 | 100.0% |
+| 资产包 | [125566](https://mods.paradoxplaza.com/mods/125566/Windows) | Mcdonalds_37f21fc4d3438aed8ee29152d5ecde6b | [`125566_Mcdonalds.json`](./Localization/zh-HANS/Asset/125566_Mcdonalds.json) | v1 | 13/13 | 100.0% |
 | 资产包 | [126486](https://mods.paradoxplaza.com/mods/126486/Windows) | Brickworks02-Mixed_L1_4x4_b04561898a8efc3a827537d7f0922dfe | [`126486_Brickworks02-Mixed_L1_4x4.json`](./Localization/zh-HANS/Asset/126486_Brickworks02-Mixed_L1_4x4.json) | v2 | 28/28 | 100.0% |
 | 资产包 | [126645](https://mods.paradoxplaza.com/mods/126645/Windows) | trist1322-Eastborne_80a5db49579a0d4c74cf0832acab5396 | [`126645_trist1322-Eastborne.json`](./Localization/zh-HANS/Asset/126645_trist1322-Eastborne.json) | v2 | 4/4 | 100.0% |
 | 资产包 | [126662](https://mods.paradoxplaza.com/mods/126662/Windows) | WGRaven-01_892371ae5a3cbfa86817270823bfc6e4 | [`126662_WGRaven-01.json`](./Localization/zh-HANS/Asset/126662_WGRaven-01.json) | v2 | 2/2 | 100.0% |
@@ -35,7 +36,10 @@
 | 资产包 | [127063](https://mods.paradoxplaza.com/mods/127063/Windows) | officemiraemotors3x2_c88c652f7f91b218f3e20b93f5ad0c87 | [`127063_officemiraemotors3x2.json`](./Localization/zh-HANS/Asset/127063_officemiraemotors3x2.json) | v1 | 2/2 | 100.0% |
 | 资产包 | [127244](https://mods.paradoxplaza.com/mods/127244/Windows) | SECCellTower01_c7c20d1f17d41f20a67211749c53032e | [`127244_SECCellTower01.json`](./Localization/zh-HANS/Asset/127244_SECCellTower01.json) | v1 | 2/2 | 100.0% |
 | 资产包 | [127313](https://mods.paradoxplaza.com/mods/127313/Windows) | Subway Underpass Crossing Entrance | [`127313_Subway_Underpass_Crossing_Entrance.json`](./Localization/zh-HANS/Asset/127313_Subway_Underpass_Crossing_Entrance.json) | v1 | 1/1 | 100.0% |
+| 资产包 | [127323](https://mods.paradoxplaza.com/mods/127323/Windows) | McDonald's_c0c7fd2c29952d1085431f6f69348922 | [`127323_McDonald's.json`](./Localization/zh-HANS/Asset/127323_McDonald's.json) | v1 | 2/2 | 100.0% |
+| 资产包 | [127334](https://mods.paradoxplaza.com/mods/127334/Windows) | Supermarket_4ab00b011bd36f75bf3efb840299b171 | [`127334_Supermarket.json`](./Localization/zh-HANS/Asset/127334_Supermarket.json) | v2 | 26/26 | 100.0% |
 | 资产包 | [127361](https://mods.paradoxplaza.com/mods/127361/Windows) | ExtractorOffshoreOilRig-Pipe | [`127361_ExtractorOffshoreOilRig-Pipe.json`](./Localization/zh-HANS/Asset/127361_ExtractorOffshoreOilRig-Pipe.json) | v1 | 1/1 | 100.0% |
+| 资产包 | [127460](https://mods.paradoxplaza.com/mods/127460/Windows) | United States Capitol_2d64c6840653f3f6f4949471e5e20bc0 | [`127460_United_States_Capitol.json`](./Localization/zh-HANS/Asset/127460_United_States_Capitol.json) | v3 | 2/2 | 100.0% |
 | 资产包 | [127780](https://mods.paradoxplaza.com/mods/127780/Windows) | UV Residential Low | [`127780_UV_Residential_Low.json`](./Localization/zh-HANS/Asset/127780_UV_Residential_Low.json) | v2 | 420/420 | 100.0% |
 | 资产包 | [127892](https://mods.paradoxplaza.com/mods/127892/Windows) | NA Residential Medium Suburban | [`127892_NA_Residential_Medium_Suburban.json`](./Localization/zh-HANS/Asset/127892_NA_Residential_Medium_Suburban.json) | v1 | 149/149 | 100.0% |
 | 资产包 | [127894](https://mods.paradoxplaza.com/mods/127894/Windows) | NA Residential Medium Old | [`127894_NA_Residential_Medium_Old.json`](./Localization/zh-HANS/Asset/127894_NA_Residential_Medium_Old.json) | v1 | 401/401 | 100.0% |
@@ -56,12 +60,14 @@
 | 资产包 | [128877](https://mods.paradoxplaza.com/mods/128877/Windows) | UV Residential Low | [`128877_UV_Residential_Low.json`](./Localization/zh-HANS/Asset/128877_UV_Residential_Low.json) | v2 | 242/242 | 100.0% |
 | 资产包 | [128934](https://mods.paradoxplaza.com/mods/128934/Windows) | Walmart_a356c2fe17432edb5b5e275d0f1b1717 | [`128934_Walmart.json`](./Localization/zh-HANS/Asset/128934_Walmart.json) | v2 | 3/3 | 100.0% |
 | 资产包 | [129492](https://mods.paradoxplaza.com/mods/129492/Windows) | Fire and Ambulance station | [`129492_Fire_and_Ambulance_station.json`](./Localization/zh-HANS/Asset/129492_Fire_and_Ambulance_station.json) | v4 | 2/2 | 100.0% |
+| 资产包 | [129629](https://mods.paradoxplaza.com/mods/129629/Windows) | Deutsche Bahn Official | [`129629_Deutsche_Bahn_Official.json`](./Localization/zh-HANS/Asset/129629_Deutsche_Bahn_Official.json) | v5 | 507/507 | 100.0% |
 | 资产包 | [129958](https://mods.paradoxplaza.com/mods/129958/Windows) | guardrailConcrete1m_8998b4c25222fca81b7f3036bbf1d5b4 | [`129958_guardrailConcrete1m.json`](./Localization/zh-HANS/Asset/129958_guardrailConcrete1m.json) | v1 | 54/54 | 100.0% |
 | 资产包 | [130264](https://mods.paradoxplaza.com/mods/130264/Windows) | zhongshibieshu_988eec29877bed04e888bf6c369a5012 | [`130264_zhongshibieshu.json`](./Localization/zh-HANS/Asset/130264_zhongshibieshu.json) | v1 | 1/1 | 100.0% |
 | 资产包 | [130320](https://mods.paradoxplaza.com/mods/130320/Windows) | UK Newsagents | [`130320_UK_Newsagents.json`](./Localization/zh-HANS/Asset/130320_UK_Newsagents.json) | v8 | 6/6 | 100.0% |
 | 资产包 | [130495](https://mods.paradoxplaza.com/mods/130495/Windows) | raisedPlanter1x1_f4a68f19df7d7dab0da774ed3bc954d2 | [`130495_raisedPlanter1x1.json`](./Localization/zh-HANS/Asset/130495_raisedPlanter1x1.json) | v1 | 32/32 | 100.0% |
 | 资产包 | [130603](https://mods.paradoxplaza.com/mods/130603/Windows) | EU_A1_L1_2x2_27ccb1b7658c409591376503cb597c43 | [`130603_EU_A1_L1_2x2.json`](./Localization/zh-HANS/Asset/130603_EU_A1_L1_2x2.json) | v1 | 6/6 | 100.0% |
 | 资产包 | [130611](https://mods.paradoxplaza.com/mods/130611/Windows) | ITOIntegratedDoctorsOffice1 | [`130611_ITOIntegratedDoctorsOffice1.json`](./Localization/zh-HANS/Asset/130611_ITOIntegratedDoctorsOffice1.json) | v3 | 4/4 | 100.0% |
+| 资产包 | [130770](https://mods.paradoxplaza.com/mods/130770/Windows) | Heiliggeistkirche_564d467c5777dd44d1ac096cc3f1d7ba | [`130770_Heiliggeistkirche.json`](./Localization/zh-HANS/Asset/130770_Heiliggeistkirche.json) | v1 | 2/2 | 100.0% |
 | 资产包 | [130800](https://mods.paradoxplaza.com/mods/130800/Windows) | AUS Terrace House Row Low | [`130800_AUS_Terrace_House_Row_Low.json`](./Localization/zh-HANS/Asset/130800_AUS_Terrace_House_Row_Low.json) | v9 | 66/66 | 100.0% |
 | 资产包 | [130868](https://mods.paradoxplaza.com/mods/130868/Windows) | CSKRPilotiVillaABCD | [`130868_CSKRPilotiVillaABCD.json`](./Localization/zh-HANS/Asset/130868_CSKRPilotiVillaABCD.json) | v5 | 8/8 | 100.0% |
 | 资产包 | [130898](https://mods.paradoxplaza.com/mods/130898/Windows) | JP Residential Low Compact | [`130898_JP_Residential_Low_Compact.json`](./Localization/zh-HANS/Asset/130898_JP_Residential_Low_Compact.json) | v17 | 111/111 | 100.0% |
@@ -71,24 +77,32 @@
 | 资产包 | [131746](https://mods.paradoxplaza.com/mods/131746/Windows) | ITOAmbulanceStation | [`131746_ITOAmbulanceStation.json`](./Localization/zh-HANS/Asset/131746_ITOAmbulanceStation.json) | v2 | 6/6 | 100.0% |
 | 资产包 | [131867](https://mods.paradoxplaza.com/mods/131867/Windows) | EU Ambulance prop (lights on) | [`131867_EU_Ambulance_prop_(lights_on).json`](./Localization/zh-HANS/Asset/131867_EU_Ambulance_prop_(lights_on).json) | v1 | 16/16 | 100.0% |
 | 资产包 | [132207](https://mods.paradoxplaza.com/mods/132207/Windows) | BrutalistOfficeBuilding_44f40537e0ce12e936769d7fd84c7dd1 | [`132207_BrutalistOfficeBuilding.json`](./Localization/zh-HANS/Asset/132207_BrutalistOfficeBuilding.json) | v1 | 1/1 | 100.0% |
+| 资产包 | [132209](https://mods.paradoxplaza.com/mods/132209/Windows) | TargetStore_75e0b13114f36dddab8233183e07065b | [`132209_TargetStore.json`](./Localization/zh-HANS/Asset/132209_TargetStore.json) | v3 | 1/1 | 100.0% |
 | 资产包 | [132399](https://mods.paradoxplaza.com/mods/132399/Windows) | OldWarehouse | [`132399_OldWarehouse.json`](./Localization/zh-HANS/Asset/132399_OldWarehouse.json) | v2 | 5/5 | 100.0% |
 | 资产包 | [132517](https://mods.paradoxplaza.com/mods/132517/Windows) | csemart_8316e7b11fe52a42850ca96c2af2cc34 | [`132517_csemart.json`](./Localization/zh-HANS/Asset/132517_csemart.json) | v1 | 2/2 | 100.0% |
 | 资产包 | [132598](https://mods.paradoxplaza.com/mods/132598/Windows) | DoctorsHouse_NA_L3_3x3 | [`132598_DoctorsHouse_NA_L3_3x3.json`](./Localization/zh-HANS/Asset/132598_DoctorsHouse_NA_L3_3x3.json) | v1 | 2/2 | 100.0% |
 | 资产包 | [132677](https://mods.paradoxplaza.com/mods/132677/Windows) | MobileHome01_L1_1x3 | [`132677_MobileHome01_L1_1x3.json`](./Localization/zh-HANS/Asset/132677_MobileHome01_L1_1x3.json) | v1 | 79/79 | 100.0% |
 | 资产包 | [132754](https://mods.paradoxplaza.com/mods/132754/Windows) | JP_MedicalClinicSmall01 | [`132754_JP_MedicalClinicSmall01.json`](./Localization/zh-HANS/Asset/132754_JP_MedicalClinicSmall01.json) | v1 | 1/1 | 100.0% |
+| 资产包 | [132930](https://mods.paradoxplaza.com/mods/132930/Windows) | Anfield Stadium V2 | [`132930_Anfield_Stadium_V2.json`](./Localization/zh-HANS/Asset/132930_Anfield_Stadium_V2.json) | v2 | 5/5 | 100.0% |
 | 资产包 | [133209](https://mods.paradoxplaza.com/mods/133209/Windows) | Yeouido XI_6cc80a99a38b010ad513a0303017ffd5 | [`133209_Yeouido_XI.json`](./Localization/zh-HANS/Asset/133209_Yeouido_XI.json) | v3 | 2/2 | 100.0% |
 | 资产包 | [133512](https://mods.paradoxplaza.com/mods/133512/Windows) | USPS Post Office | [`133512_USPS_Post_Office.json`](./Localization/zh-HANS/Asset/133512_USPS_Post_Office.json) | v2 | 18/18 | 100.0% |
 | 资产包 | [133515](https://mods.paradoxplaza.com/mods/133515/Windows) | FR Residential Low | [`133515_FR_Residential_Low.json`](./Localization/zh-HANS/Asset/133515_FR_Residential_Low.json) | v3 | 82/82 | 100.0% |
 | 资产包 | [133543](https://mods.paradoxplaza.com/mods/133543/Windows) | Mediterranean Residential Mixed | [`133543_Mediterranean_Residential_Mixed.json`](./Localization/zh-HANS/Asset/133543_Mediterranean_Residential_Mixed.json) | v2 | 75/75 | 100.0% |
 | 资产包 | [133606](https://mods.paradoxplaza.com/mods/133606/Windows) | csstarbucksdt_8907ae6ccca9450b893145ed3650ff9f | [`133606_csstarbucksdt.json`](./Localization/zh-HANS/Asset/133606_csstarbucksdt.json) | v2 | 2/2 | 100.0% |
+| 资产包 | [133642](https://mods.paradoxplaza.com/mods/133642/Windows) | St Pauls Cathedral_a4af3eff65fb0891bb7ab797ed3449f5 | [`133642_St_Pauls_Cathedral.json`](./Localization/zh-HANS/Asset/133642_St_Pauls_Cathedral.json) | v4 | 20/20 | 100.0% |
 | 资产包 | [133825](https://mods.paradoxplaza.com/mods/133825/Windows) | EU_ModernOffice_L1_4x4_19802def6638e2307adb9a04d3b75334 | [`133825_EU_ModernOffice_L1_4x4.json`](./Localization/zh-HANS/Asset/133825_EU_ModernOffice_L1_4x4.json) | v6 | 2/2 | 100.0% |
 | 资产包 | [134038](https://mods.paradoxplaza.com/mods/134038/Windows) | Volchoria Map Theme 2K test | [`134038_Volchoria_Map_Theme_2K_test.json`](./Localization/zh-HANS/Asset/134038_Volchoria_Map_Theme_2K_test.json) | v1 | 1/1 | 100.0% |
 | 资产包 | [134115](https://mods.paradoxplaza.com/mods/134115/Windows) | BuceesSign_349772ffa0de0e5f668ba8d9fed8786d | [`134115_BuceesSign.json`](./Localization/zh-HANS/Asset/134115_BuceesSign.json) | v2 | 3/3 | 100.0% |
 | 资产包 | [134186](https://mods.paradoxplaza.com/mods/134186/Windows) | PostBox_0165ee91063c922c894d26389fa0e290 | [`134186_PostBox.json`](./Localization/zh-HANS/Asset/134186_PostBox.json) | v3 | 3/3 | 100.0% |
 | 资产包 | [134506](https://mods.paradoxplaza.com/mods/134506/Windows) | GaryPostOffice_318164e01b20de62b8b4e442a484ee1f | [`134506_GaryPostOffice.json`](./Localization/zh-HANS/Asset/134506_GaryPostOffice.json) | v3 | 2/2 | 100.0% |
 | 资产包 | [134530](https://mods.paradoxplaza.com/mods/134530/Windows) | cskrstonefencewall2m_6d3f5cc723823b229eb90c5835e6cc11 | [`134530_cskrstonefencewall2m.json`](./Localization/zh-HANS/Asset/134530_cskrstonefencewall2m.json) | v1 | 8/8 | 100.0% |
-| 资产包 | [134562](https://mods.paradoxplaza.com/mods/134562/Windows) | Bench_b91a9359ed01eaae5e19e28924f0fb69 | [`134562_Bench.json`](./Localization/zh-HANS/Asset/134562_Bench.json) | v8 | 42/42 | 100.0% |
+| 资产包 | [134562](https://mods.paradoxplaza.com/mods/134562/Windows) | Bench_b91a9359ed01eaae5e19e28924f0fb69 | [`134562_Bench.json`](./Localization/zh-HANS/Asset/134562_Bench.json) | v9 | 42/42 | 100.0% |
 | 资产包 | [134788](https://mods.paradoxplaza.com/mods/134788/Windows) | FKI Head Office Building_2d61a91d36a93ce0c8b424b75618d33e | [`134788_FKI_Head_Office_Building.json`](./Localization/zh-HANS/Asset/134788_FKI_Head_Office_Building.json) | v2 | 12/12 | 100.0% |
+| 资产包 | [135036](https://mods.paradoxplaza.com/mods/135036/Windows) | Costco_c6ec04b692a9d2700e216d85fbdf3755 | [`135036_Costco.json`](./Localization/zh-HANS/Asset/135036_Costco.json) | v4 | 1/1 | 100.0% |
+| 资产包 | [135037](https://mods.paradoxplaza.com/mods/135037/Windows) | WholeFoods_3272f36b6044700d1b4da94d567aee75 | [`135037_WholeFoods.json`](./Localization/zh-HANS/Asset/135037_WholeFoods.json) | v2 | 1/1 | 100.0% |
+| 资产包 | [135038](https://mods.paradoxplaza.com/mods/135038/Windows) | IkeaStore_1fd5769a4cd712dd37eea2c89ae3c901 | [`135038_IkeaStore.json`](./Localization/zh-HANS/Asset/135038_IkeaStore.json) | v3 | 3/3 | 100.0% |
+| 资产包 | [135040](https://mods.paradoxplaza.com/mods/135040/Windows) | HomeDepot_d8422832e2ce60bd7c54f9cd2985fcbe | [`135040_HomeDepot.json`](./Localization/zh-HANS/Asset/135040_HomeDepot.json) | v3 | 1/1 | 100.0% |
+| 资产包 | [135041](https://mods.paradoxplaza.com/mods/135041/Windows) | BarnesAndNoble_0b5bb2e7dfde9bfbeedabd4f659e29f7 | [`135041_BarnesAndNoble.json`](./Localization/zh-HANS/Asset/135041_BarnesAndNoble.json) | v1 | 1/1 | 100.0% |
 | 资产包 | [135181](https://mods.paradoxplaza.com/mods/135181/Windows) | SoFi Stand Straight Stack_b963873389f42bb3c484e42ac0d2e0fd | [`135181_SoFi_Stand_Straight_Stack.json`](./Localization/zh-HANS/Asset/135181_SoFi_Stand_Straight_Stack.json) | v10 | 28/28 | 100.0% |
 | 资产包 | [135609](https://mods.paradoxplaza.com/mods/135609/Windows) | Church001_b600a94e2cf87c4a15e412e35584f0fe | [`135609_Church001.json`](./Localization/zh-HANS/Asset/135609_Church001.json) | v3 | 1/1 | 100.0% |
 | 资产包 | [136089](https://mods.paradoxplaza.com/mods/136089/Windows) | Yeouido Park Centre_f49d7f6ec8e920680c67b0aa7f8e1a69 | [`136089_Yeouido_Park_Centre.json`](./Localization/zh-HANS/Asset/136089_Yeouido_Park_Centre.json) | v4 | 2/2 | 100.0% |
@@ -123,11 +137,13 @@
 | 资产包 | [140394](https://mods.paradoxplaza.com/mods/140394/Windows) | AKBaleSilo01 | [`140394_AKBaleSilo01.json`](./Localization/zh-HANS/Asset/140394_AKBaleSilo01.json) | v2 | 40/40 | 100.0% |
 | 资产包 | [140571](https://mods.paradoxplaza.com/mods/140571/Windows) | EurasiaTowers1_dd12195c7d64666a5fe8ac502f32af28 | [`140571_EurasiaTowers1.json`](./Localization/zh-HANS/Asset/140571_EurasiaTowers1.json) | v2 | 4/4 | 100.0% |
 | 资产包 | [140599](https://mods.paradoxplaza.com/mods/140599/Windows) | RoadPolice3_cda7dec7139024a38d9505f9d0f8cc81 | [`140599_RoadPolice3.json`](./Localization/zh-HANS/Asset/140599_RoadPolice3.json) | v3 | 3/3 | 100.0% |
+| 资产包 | [140601](https://mods.paradoxplaza.com/mods/140601/Windows) | ShippingContainersPack01 | [`140601_ShippingContainersPack01.json`](./Localization/zh-HANS/Asset/140601_ShippingContainersPack01.json) | v8 | 335/335 | 100.0% |
 | 资产包 | [140897](https://mods.paradoxplaza.com/mods/140897/Windows) | CommunityHospital_fcb08d5539567b215dcc70dd14ceb5dd | [`140897_CommunityHospital.json`](./Localization/zh-HANS/Asset/140897_CommunityHospital.json) | v1 | 2/2 | 100.0% |
 | 资产包 | [140923](https://mods.paradoxplaza.com/mods/140923/Windows) | Modern Brick SF Rowhomes | [`140923_Modern_Brick_SF_Rowhomes.json`](./Localization/zh-HANS/Asset/140923_Modern_Brick_SF_Rowhomes.json) | v1 | 37/37 | 100.0% |
 | 资产包 | [141043](https://mods.paradoxplaza.com/mods/141043/Windows) | CS Starfield | [`141043_CS_Starfield.json`](./Localization/zh-HANS/Asset/141043_CS_Starfield.json) | v2 | 5/5 | 100.0% |
 | 资产包 | [141079](https://mods.paradoxplaza.com/mods/141079/Windows) | CommercialUniversam_8320c782b9bd30ba355d6538232cfa7f | [`141079_CommercialUniversam.json`](./Localization/zh-HANS/Asset/141079_CommercialUniversam.json) | v3 | 2/2 | 100.0% |
 | 资产包 | [141090](https://mods.paradoxplaza.com/mods/141090/Windows) | jp biyouin01_41914820a825348f78c6f468f59733bd | [`141090_jp_biyouin01.json`](./Localization/zh-HANS/Asset/141090_jp_biyouin01.json) | v1 | 1/1 | 100.0% |
+| 资产包 | [141109](https://mods.paradoxplaza.com/mods/141109/Windows) | NA_ShippingContainersPack01 | [`141109_NA_ShippingContainersPack01.json`](./Localization/zh-HANS/Asset/141109_NA_ShippingContainersPack01.json) | v4 | 48/48 | 100.0% |
 | 资产包 | [141118](https://mods.paradoxplaza.com/mods/141118/Windows) | curbLargeCircle_916fcde4cc67563bcb7b6b94c591d52c | [`141118_curbLargeCircle.json`](./Localization/zh-HANS/Asset/141118_curbLargeCircle.json) | v1 | 32/32 | 100.0% |
 | 资产包 | [141168](https://mods.paradoxplaza.com/mods/141168/Windows) | EU_titangd0009x01-MixedZoneBaroqueOldTown | [`141168_EU_titangd0009x01-MixedZoneBaroqueOldTown.json`](./Localization/zh-HANS/Asset/141168_EU_titangd0009x01-MixedZoneBaroqueOldTown.json) | v1 | 2/2 | 100.0% |
 | 资产包 | [141173](https://mods.paradoxplaza.com/mods/141173/Windows) | USNE_ResidentialMediumCorner_L1_4x5 | [`141173_USNE_ResidentialMediumCorner_L1_4x5.json`](./Localization/zh-HANS/Asset/141173_USNE_ResidentialMediumCorner_L1_4x5.json) | v2 | 5/5 | 100.0% |
@@ -137,6 +153,7 @@
 | 资产包 | [141757](https://mods.paradoxplaza.com/mods/141757/Windows) | Generic_Office_1_46cdf2f2368488745305e9421e068159 | [`141757_Generic_Office_1.json`](./Localization/zh-HANS/Asset/141757_Generic_Office_1.json) | v1 | 2/2 | 100.0% |
 | 资产包 | [141841](https://mods.paradoxplaza.com/mods/141841/Windows) | Generic_Office_2_c2afa1b5c2549dbfed4a3504f3a0a45f | [`141841_Generic_Office_2.json`](./Localization/zh-HANS/Asset/141841_Generic_Office_2.json) | v1 | 2/2 | 100.0% |
 | 资产包 | [141852](https://mods.paradoxplaza.com/mods/141852/Windows) | Generic Office 3_86c41c40c0d241edc8b42ee6473f0fa9 | [`141852_Generic_Office_3.json`](./Localization/zh-HANS/Asset/141852_Generic_Office_3.json) | v2 | 2/2 | 100.0% |
+| 资产包 | [142097](https://mods.paradoxplaza.com/mods/142097/Windows) | NA_TruckTrailerPack01Props | [`142097_NA_TruckTrailerPack01Props.json`](./Localization/zh-HANS/Asset/142097_NA_TruckTrailerPack01Props.json) | v8 | 253/253 | 100.0% |
 | 资产包 | [142146](https://mods.paradoxplaza.com/mods/142146/Windows) | AKExtractorOilDrillingRig01 (upgrade) | [`142146_AKExtractorOilDrillingRig01_(upgrade).json`](./Localization/zh-HANS/Asset/142146_AKExtractorOilDrillingRig01_(upgrade).json) | v2 | 23/23 | 100.0% |
 | 资产包 | [142195](https://mods.paradoxplaza.com/mods/142195/Windows) | ZealandStudios_e444dab8d568fac6743c87f29e86e753 | [`142195_ZealandStudios.json`](./Localization/zh-HANS/Asset/142195_ZealandStudios.json) | v2 | 4/4 | 100.0% |
 | 资产包 | [142253](https://mods.paradoxplaza.com/mods/142253/Windows) | EcoCity Xi A_994bf0bf4a7f04524df40b4bdba9a172 | [`142253_EcoCity_Xi_A.json`](./Localization/zh-HANS/Asset/142253_EcoCity_Xi_A.json) | v1 | 48/48 | 100.0% |
@@ -149,6 +166,14 @@
 | 资产包 | [142782](https://mods.paradoxplaza.com/mods/142782/Windows) | jp pachinkoya01_72f03d0531fd9864ac62873a89a85df8 | [`142782_jp_pachinkoya01.json`](./Localization/zh-HANS/Asset/142782_jp_pachinkoya01.json) | v1 | 1/1 | 100.0% |
 | 资产包 | [143004](https://mods.paradoxplaza.com/mods/143004/Windows) | Bjornes Eastern European Medium Residential Row | [`143004_Bjornes_Eastern_European_Medium_Residential.json`](./Localization/zh-HANS/Asset/143004_Bjornes_Eastern_European_Medium_Residential.json) | v3 | 80/80 | 100.0% |
 | 资产包 | [143082](https://mods.paradoxplaza.com/mods/143082/Windows) | Small Village Cemetery | [`143082_Small_Village_Cemetery.json`](./Localization/zh-HANS/Asset/143082_Small_Village_Cemetery.json) | v2 | 14/14 | 100.0% |
+| 资产包 | [143163](https://mods.paradoxplaza.com/mods/143163/Windows) | BeaverlyFallsCommercialHigh_ee04f1ee4818808c099ec4c47236ebe8 | [`143163_BeaverlyFallsCommercialHigh.json`](./Localization/zh-HANS/Asset/143163_BeaverlyFallsCommercialHigh.json) | v2 | 10/10 | 100.0% |
+| 资产包 | [143164](https://mods.paradoxplaza.com/mods/143164/Windows) | MacysDepartmentStore_c5fbdd83c482869decb88a44d4fc76cb | [`143164_MacysDepartmentStore.json`](./Localization/zh-HANS/Asset/143164_MacysDepartmentStore.json) | v3 | 1/1 | 100.0% |
+| 资产包 | [143165](https://mods.paradoxplaza.com/mods/143165/Windows) | NordstromStoreGround_4b943025a948f3397b4ee88792c218a8 | [`143165_NordstromStoreGround.json`](./Localization/zh-HANS/Asset/143165_NordstromStoreGround.json) | v2 | 2/2 | 100.0% |
+| 资产包 | [143167](https://mods.paradoxplaza.com/mods/143167/Windows) | BeaverdaleMallGround_046932339691bf10637ed5f8c5d52907 | [`143167_BeaverdaleMallGround.json`](./Localization/zh-HANS/Asset/143167_BeaverdaleMallGround.json) | v2 | 15/15 | 100.0% |
+| 资产包 | [143169](https://mods.paradoxplaza.com/mods/143169/Windows) | AppleStore_11429993000bbacbdb80b53f291f4d46 | [`143169_AppleStore.json`](./Localization/zh-HANS/Asset/143169_AppleStore.json) | v2 | 3/3 | 100.0% |
+| 资产包 | [143170](https://mods.paradoxplaza.com/mods/143170/Windows) | HandM_0ee6c91f11ee8a09ae9456a2ccc7e501 | [`143170_HandM.json`](./Localization/zh-HANS/Asset/143170_HandM.json) | v1 | 1/1 | 100.0% |
+| 资产包 | [143172](https://mods.paradoxplaza.com/mods/143172/Windows) | StarbucksReserve_96f729074168860b66b5e166cee1d89c | [`143172_StarbucksReserve.json`](./Localization/zh-HANS/Asset/143172_StarbucksReserve.json) | v2 | 1/1 | 100.0% |
+| 资产包 | [143173](https://mods.paradoxplaza.com/mods/143173/Windows) | TheCheesecakeFactory_ae524b0cc47c2d9a4b6b4f3183cccfbe | [`143173_TheCheesecakeFactory.json`](./Localization/zh-HANS/Asset/143173_TheCheesecakeFactory.json) | v2 | 1/1 | 100.0% |
 | 资产包 | [143178](https://mods.paradoxplaza.com/mods/143178/Windows) | Agriculture Area Placeholder - Sheep | [`143178_Agriculture_Area_Placeholder_-_Sheep.json`](./Localization/zh-HANS/Asset/143178_Agriculture_Area_Placeholder_-_Sheep.json) | v1 | 16/16 | 100.0% |
 | 资产包 | [143467](https://mods.paradoxplaza.com/mods/143467/Windows) | PileCoalSmall_AK | [`143467_PileCoalSmall_AK.json`](./Localization/zh-HANS/Asset/143467_PileCoalSmall_AK.json) | v6 | 66/66 | 100.0% |
 | 资产包 | [143561](https://mods.paradoxplaza.com/mods/143561/Windows) | HistoricIndustrialManufacturingPack | [`143561_HistoricIndustrialManufacturingPack.json`](./Localization/zh-HANS/Asset/143561_HistoricIndustrialManufacturingPack.json) | v6 | 414/414 | 100.0% |
@@ -381,12 +406,13 @@
 | 功能模组 | [76050](https://mods.paradoxplaza.com/mods/76050/Windows) | MapTextureReplacer | [`076050_MapTextureReplacer.json`](./Localization/zh-HANS/Mod/076050_MapTextureReplacer.json) | v17 | 19/19 | 100.0% |
 | 功能模组 | [80529](https://mods.paradoxplaza.com/mods/80529/Windows) | ExtraAssetsImporter | [`080529_ExtraAssetsImporter.json`](./Localization/zh-HANS/Mod/080529_ExtraAssetsImporter.json) | v44 | 48/48 | 100.0% |
 | 功能模组 | [80931](https://mods.paradoxplaza.com/mods/80931/Windows) | ToggleableOverlays | [`080931_ToggleableOverlays.json`](./Localization/zh-HANS/Mod/080931_ToggleableOverlays.json) | v11 | 27/27 | 100.0% |
-| 功能模组 | [91433](https://mods.paradoxplaza.com/mods/91433/Windows) | Info Loom | [`091433_Info_Loom.json`](./Localization/zh-HANS/Mod/091433_Info_Loom.json) | v49 | 860/860 | 100.0% |
+| 功能模组 | [91433](https://mods.paradoxplaza.com/mods/91433/Windows) | Info Loom | [`091433_Info_Loom.json`](./Localization/zh-HANS/Mod/091433_Info_Loom.json) | v49 | 874/874 | 100.0% |
 | 功能模组 | [95437](https://mods.paradoxplaza.com/mods/95437/Windows) | RegionFlagIcons | [`095437_RegionFlagIcons.json`](./Localization/zh-HANS/Mod/095437_RegionFlagIcons.json) | v15 | 32/32 | 100.0% |
 | 功能模组 | [95872](https://mods.paradoxplaza.com/mods/95872/Windows) | CameraFieldOfView | [`095872_CameraFieldOfView.json`](./Localization/zh-HANS/Mod/095872_CameraFieldOfView.json) | v2 | 5/5 | 100.0% |
 | 功能模组 | [104707](https://mods.paradoxplaza.com/mods/104707/Windows) | DetailedDescriptions | [`104707_DetailedDescriptions.json`](./Localization/zh-HANS/Mod/104707_DetailedDescriptions.json) | v10 | 32/32 | 100.0% |
 | 功能模组 | [104781](https://mods.paradoxplaza.com/mods/104781/Windows) | VehicleController | [`104781_VehicleController.json`](./Localization/zh-HANS/Mod/104781_VehicleController.json) | v5 | 116/116 | 100.0% |
 | 功能模组 | [124304](https://mods.paradoxplaza.com/mods/124304/Windows) | Advanced Simulation Speed | [`124304_AdvancedSimulationSpeed.json`](./Localization/zh-HANS/Mod/124304_AdvancedSimulationSpeed.json) | v7 | 17/17 | 100.0% |
-| 功能模组 | [138523](https://mods.paradoxplaza.com/mods/138523/Windows) | NodeController | [`138523_NodeController.json`](./Localization/zh-HANS/Mod/138523_NodeController.json) | v13 | 126/126 | 100.0% |
+| 功能模组 | [138523](https://mods.paradoxplaza.com/mods/138523/Windows) | NodeController | [`138523_NodeController.json`](./Localization/zh-HANS/Mod/138523_NodeController.json) | v13 | 132/132 | 100.0% |
 | 功能模组 | [148616](https://mods.paradoxplaza.com/mods/148616/Windows) | Asset Menu Tweaks | [`148616_AssetMenuTweaks.json`](./Localization/zh-HANS/Mod/148616_AssetMenuTweaks.json) | v8 | 26/26 | 100.0% |
-| 功能模组 | [165355](https://mods.paradoxplaza.com/mods/165355/Windows) | MedianGrassReplacement | [`165355_MedianGrassReplacement.json`](./Localization/zh-HANS/Mod/165355_MedianGrassReplacement.json) | v19 | 758/758 | 100.0% |
+| 功能模组 | [165052](https://mods.paradoxplaza.com/mods/165052/Windows) | ApartmentPlan | [`165052_ApartmentPlan.json`](./Localization/zh-HANS/Mod/165052_ApartmentPlan.json) | v22 | 727/727 | 100.0% |
+| 功能模组 | [165355](https://mods.paradoxplaza.com/mods/165355/Windows) | MedianGrassReplacement | [`165355_MedianGrassReplacement.json`](./Localization/zh-HANS/Mod/165355_MedianGrassReplacement.json) | v20 | 758/758 | 100.0% |

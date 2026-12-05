@@ -294,7 +294,7 @@ class PipelineEndToEndTest(unittest.TestCase):
             write_json(
                 root / "Localization" / "zh-HANS" / "Mod" / "091433_InfoLoom.json",
                 {
-                    "Options.SECTION[InfoLoom.Mod]": "信息织机",
+                    "Options.SECTION[InfoLoom.Mod]": "信息凸显",
                     "Options.SECTION[EAI.Mod]": "额外资产导入器",
                     "Options.SECTION[PO2.Mod]": "程序化物件2",
                     "Options.OPTION[InfoLoom.Hide]": "隐藏分区",
@@ -316,13 +316,13 @@ class PipelineEndToEndTest(unittest.TestCase):
             # Asset description gets [原名: ...], Mod options stay clean, Mod SECTION gets 中文｜英文/缩写
             self.assertIn("[原名: House A]", merged["Assets.DESCRIPTION[HouseA]"])
             self.assertEqual(merged["Options.OPTION[InfoLoom.Hide]"], "隐藏分区")
-            self.assertEqual(merged["Options.SECTION[InfoLoom.Mod]"], "信息织机｜Info Loom")
+            self.assertEqual(merged["Options.SECTION[InfoLoom.Mod]"], "信息凸显｜Info Loom")
             self.assertEqual(merged["Options.SECTION[EAI.Mod]"], "额外资产导入器｜EAI")
             self.assertEqual(merged["Options.SECTION[PO2.Mod]"], "程序化物件2｜Procedural")
 
             built_normal = mod_build.run_build(config_path=cfg_path, mode="normal")
             merged_normal = read_json(Path(built_normal["output_file"]))
-            self.assertEqual(merged_normal["Options.SECTION[InfoLoom.Mod]"], "信息织机")
+            self.assertEqual(merged_normal["Options.SECTION[InfoLoom.Mod]"], "信息凸显")
 
 
 if __name__ == "__main__":
