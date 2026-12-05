@@ -45,6 +45,22 @@
       "upstream_has_zh": false,
       "version": "5"
     },
+    "105801": {
+      "category": "Mod",
+      "file": "105801_PrefabUpdateMod.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 7,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "105801",
+      "name": "Asset Update Mod",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 7,
+      "upstream_has_zh": false,
+      "version": "6"
+    },
     "112128": {
       "category": "Asset",
       "file": "112128_Street-Lights.json",
@@ -4732,6 +4748,21 @@
       "upstream_has_zh": false,
       "version": "11"
     },
+    "160320": {
+      "category": "Mod",
+      "file": "160320_BridgeBuilder.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 49,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "160320",
+      "name": "Bridge Builder",
+      "sources": [
+        "dll_options"
+      ],
+      "translated_count": 49,
+      "upstream_has_zh": true,
+      "version": "24"
+    },
     "160506": {
       "category": "Asset",
       "file": "160506_AKExtractorForestryHickory.json",
@@ -4845,6 +4876,23 @@
       "translated_count": 1,
       "upstream_has_zh": false,
       "version": "1"
+    },
+    "160828": {
+      "category": "Mod",
+      "file": "160828_TransitPlanner.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 171,
+      "last_extracted": "2026-12-06T01:14:58+08:00",
+      "mod_id": "160828",
+      "name": "TransitPlanner",
+      "sources": [
+        "dll",
+        "dll_options",
+        "ui_fallback"
+      ],
+      "translated_count": 171,
+      "upstream_has_zh": false,
+      "version": "2"
     },
     "161129": {
       "category": "Asset",
@@ -6233,6 +6281,21 @@
       "upstream_has_zh": false,
       "version": "3"
     },
+    "74539": {
+      "category": "Mod",
+      "file": "074539_ImageOverlay.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 76,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "74539",
+      "name": "Image Overlay",
+      "sources": [
+        "dll_csv"
+      ],
+      "translated_count": 76,
+      "upstream_has_zh": true,
+      "version": "21"
+    },
     "75249": {
       "category": "Mod",
       "file": "075249_BrushSizeUnlimiter.json",
@@ -6249,6 +6312,97 @@
       "upstream_has_zh": false,
       "version": "9"
     },
+    "75426": {
+      "category": "Mod",
+      "file": "075426_I18NEverywhere.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 28,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "75426",
+      "name": "I18N Everywhere",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 28,
+      "upstream_has_zh": true,
+      "version": "74"
+    },
+    "75613": {
+      "category": "Mod",
+      "file": "075613_WaterFeatures.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 135,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "75613",
+      "name": "Water Features",
+      "sources": [
+        "dll_options"
+      ],
+      "translated_count": 135,
+      "upstream_has_zh": true,
+      "version": "21"
+    },
+    "75728": {
+      "category": "Mod",
+      "file": "075728_ExtraLandscapingTools.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 60,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "75728",
+      "name": "Extra Landscaping Tools",
+      "sources": [
+        "dll"
+      ],
+      "translated_count": 60,
+      "upstream_has_zh": false,
+      "version": "17"
+    },
+    "75816": {
+      "category": "Mod",
+      "file": "075816_LineTool.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 60,
+      "last_extracted": "2026-12-06T02:17:47+08:00",
+      "mod_id": "75816",
+      "name": "Advanced Line Tool",
+      "sources": [
+        "dll_csv"
+      ],
+      "translated_count": 60,
+      "upstream_has_zh": true,
+      "version": "42"
+    },
+    "75826": {
+      "category": "Mod",
+      "file": "075826_PlopTheGrowables.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 14,
+      "last_extracted": "2026-12-06T02:17:47+08:00",
+      "mod_id": "75826",
+      "name": "Plop the Growables",
+      "sources": [
+        "dll_csv"
+      ],
+      "translated_count": 14,
+      "upstream_has_zh": true,
+      "version": "27"
+    },
+    "75862": {
+      "category": "Mod",
+      "file": "075862_ExtendedRadio.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 48,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "75862",
+      "name": "ExtendedRadio",
+      "sources": [
+        "dll"
+      ],
+      "translated_count": 48,
+      "upstream_has_zh": false,
+      "version": "22"
+    },
     "76050": {
       "category": "Mod",
       "file": "076050_MapTextureReplacer.json",
@@ -6264,6 +6418,117 @@
       "translated_count": 19,
       "upstream_has_zh": false,
       "version": "17"
+    },
+    "76849": {
+      "category": "Mod",
+      "file": "076849_SunGlasses.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 29,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "76849",
+      "name": "Sun Glasses",
+      "sources": [
+        "dll",
+        "dll_options",
+        "json"
+      ],
+      "translated_count": 29,
+      "upstream_has_zh": true,
+      "version": "8"
+    },
+    "77260": {
+      "category": "Mod",
+      "file": "077260_WaterVisualTweaks.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 53,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "77260",
+      "name": "Water Visual Tweaks",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 53,
+      "upstream_has_zh": false,
+      "version": "12"
+    },
+    "78188": {
+      "category": "Mod",
+      "file": "078188_ExtendedTooltip.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 176,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "78188",
+      "name": "Extended Tooltip",
+      "sources": [
+        "dll"
+      ],
+      "translated_count": 176,
+      "upstream_has_zh": false,
+      "version": "21"
+    },
+    "78847": {
+      "category": "Mod",
+      "file": "078847_AssetVariationChanger.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 19,
+      "last_extracted": "2026-12-06T02:17:47+08:00",
+      "mod_id": "78847",
+      "name": "Asset Variation Changer",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 19,
+      "upstream_has_zh": false,
+      "version": "8"
+    },
+    "79237": {
+      "category": "Mod",
+      "file": "079237_FirstPersonCameraContinued.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 128,
+      "last_extracted": "2026-12-06T02:17:47+08:00",
+      "mod_id": "79237",
+      "name": "First Person Camera Continued",
+      "sources": [
+        "dll_csv"
+      ],
+      "translated_count": 128,
+      "upstream_has_zh": true,
+      "version": "25"
+    },
+    "79634": {
+      "category": "Mod",
+      "file": "079634_AssetIconLibrary.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 17,
+      "last_extracted": "2026-12-06T02:17:47+08:00",
+      "mod_id": "79634",
+      "name": "Asset Icon Library",
+      "sources": [
+        "dll",
+        "dll_options"
+      ],
+      "translated_count": 17,
+      "upstream_has_zh": false,
+      "version": "23"
+    },
+    "80528": {
+      "category": "Mod",
+      "file": "080528_ExtraDetailingTools.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 136,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "80528",
+      "name": "Extra Detailing Tools",
+      "sources": [
+        "dll",
+        "ui_fallback"
+      ],
+      "translated_count": 136,
+      "upstream_has_zh": false,
+      "version": "18"
     },
     "80529": {
       "category": "Mod",
@@ -6327,6 +6592,54 @@
       "translated_count": 9,
       "upstream_has_zh": false,
       "version": "30"
+    },
+    "86260": {
+      "category": "Mod",
+      "file": "086260_Compass.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 27,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "86260",
+      "name": "Compass",
+      "sources": [
+        "dll_csv"
+      ],
+      "translated_count": 27,
+      "upstream_has_zh": true,
+      "version": "5"
+    },
+    "87190": {
+      "category": "Mod",
+      "file": "087190_RoadBuilder.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 205,
+      "last_extracted": "2026-12-06T02:17:47+08:00",
+      "mod_id": "87190",
+      "name": "Road Builder",
+      "sources": [
+        "dll",
+        "ui_fallback"
+      ],
+      "translated_count": 205,
+      "upstream_has_zh": false,
+      "version": "44"
+    },
+    "88893": {
+      "category": "Mod",
+      "file": "088893_TimeWeatherAnarchy.json",
+      "i18n_builtin_covered": 0,
+      "key_count": 94,
+      "last_extracted": "2026-12-06T01:57:28+08:00",
+      "mod_id": "88893",
+      "name": "Time and Weather Anarchy",
+      "sources": [
+        "dll",
+        "dll_options",
+        "json"
+      ],
+      "translated_count": 94,
+      "upstream_has_zh": true,
+      "version": "18"
     },
     "90896": {
       "category": "Asset",
@@ -6515,5 +6828,5 @@
       "version": "4"
     }
   },
-  "updated_at": "2026-12-06T00:45:21+08:00"
+  "updated_at": "2026-12-06T02:17:48+08:00"
 }

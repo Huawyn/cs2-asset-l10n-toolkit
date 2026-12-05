@@ -255,7 +255,7 @@
   "AP.Network.BuiltinOnly": "仅内置道路",
   "AP.Network.Empty": "没有符合条件的兼容道路。",
   "AP.Network.NotReady": "不可用",
-  "AP.Network.RoadBuilderOnly": "仅限「Road Builder」",
+  "AP.Network.RoadBuilderOnly": "仅限「道路建造器」",
   "AP.Network.aisle": "内部道路",
   "AP.Network.main": "主路",
   "AP.Network.pedestrian": "步行小路",

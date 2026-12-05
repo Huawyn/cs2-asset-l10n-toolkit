@@ -84,7 +84,7 @@
     "170030",
     "170667"
   ],
-  "mod_section_max_width": 24.0,
+  "mod_section_max_width": 26.0,
   "mod_section_abbreviations": {
     "Advanced Simulation Speed": "Sim Speed",
     "Asset Menu Tweaks": "Asset Menu",
@@ -97,7 +97,16 @@
     "Region Flag Icons": "Region Flag",
     "The Curbside Mod": "Curbside",
     "Toggleable Overlays": "Overlays",
-    "Vehicle Controller": "Vehicle Ctrl"
+    "Vehicle Controller": "Vehicle Ctrl",
+    "Time and Weather Anarchy": "Weather Anarchy",
+    "Extra Detailing Tools": "Extra Detailing",
+    "Extra Landscaping Tools": "Landscaping",
+    "Asset Update Mod": "Asset Update",
+    "Water Visual Tweaks": "Water Visual",
+    "First Person Camera Continued": "First Person",
+    "Plop the Growables": "Plop Growables",
+    "Asset Variation Changer": "Asset Variation",
+    "Advanced Line Tool": "Line Tool"
   },
   "lint_keep_original_keys": [
     "Options.GROUP[MedianGrassReplacement.MedianGrassReplacement.Mod.About]",

@@ -1,0 +1,16 @@
+{
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.ApplyToExisting]": "应用于现有建筑",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.Historical]": "设为历史建筑",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.SpawnedBuildings]": "非手动放置建筑",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "将所有现有建筑设为历史建筑",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.MakePloppedHistorical]": "手动放置建筑时设为历史建筑",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "清除所有现有建筑的废弃状态",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "将所有现有建筑设为非历史建筑",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "非手动放置建筑需要功能区",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "立即将所有现有自生长建筑设为历史建筑。这不会影响按下此按钮后放置或生成的建筑。",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.MakePloppedHistorical]": "启用此设置时，所有手动放置的自生长建筑都将自动设为历史建筑。",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "立即清除所有现有自生长建筑的废弃状态。这不会影响按下此按钮后放置或生成的建筑。",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "立即将所有现有自生长建筑设为非历史建筑。这不会影响按下此按钮后放置或生成的建筑。",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "启用此项后，非手动放置（自然生成）的自生长建筑仍需正常的功能区规划。若该功能区被移除或更改，受影响的非手动放置建筑将被判定拆除。",
+  "Options.SECTION[PlopTheGrowables.PlopTheGrowables.Mod]": "自由放置"
+}

@@ -4,7 +4,7 @@
 
 * **官方模组订阅页面**：[点击订阅（模组编号：170667）](https://mods.paradoxplaza.com/mods/170667/Windows)
 * **官方论坛讨论与许愿帖**：[前往 Paradox 官方论坛讨论区](https://forum.paradoxplaza.com/forum/threads/mod-asset-packs-multi-language-localization-collection-id-170667.1953150/)
-* **完整已覆盖模组与资产清单**：[查看全部 408 个已收录模组与资产包（COVERAGE.md）](./COVERAGE.md)
+* **完整已覆盖模组与资产清单**：[查看全部 428 个已收录模组与资产包（COVERAGE.md）](./COVERAGE.md)
 * **所有分语种词典源码目录**：[`Localization/`](./Localization)（按 `语言代码 / Asset | Mod / 模组编号_名称.json` 有序归档）
 
 ---

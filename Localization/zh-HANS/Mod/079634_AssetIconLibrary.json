@@ -1,0 +1,19 @@
+{
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "自定义",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "设置",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "彩色无道具",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "彩色含道具",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "将与资产同名的图片文件放入自定义图标文件夹，即可为资产使用自定义图标。",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "图标样式",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "打开自定义图标文件夹",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "覆盖现有图标",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RenderPrefabIcons]": "渲染预设图标",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️更改这些设置后需要重启游戏才能生效。",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "白色无道具",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "在适用处更改资产图标所使用的样式。",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "添加个人自定义图标，以覆盖原版或「资产图标库」的图标。",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "启用时，「资产图标库」将覆盖原版资产的图标，即使该资产已有图标。",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RenderPrefabIcons]": "启用时，资产编辑器中的渲染预设在可用情况下将使用其关联资产的图标。",
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "资产图标库",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "主要"
+}

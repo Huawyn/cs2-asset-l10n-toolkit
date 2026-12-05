@@ -1,10 +1,10 @@
 # 已覆盖外文模组与资产本地化清单
 
-- 更新时间：`2026-12-06T00:48:03+08:00`
+- 更新时间：`2026-12-06T02:38:37+08:00`
 - 构建模式：`bilingual-desc`
-- 已支持语种：`zh-HANS` (23335 条)
-- 总覆盖模组数：**408** 个（资产包 394 个 / 功能模组 14 个）
-- 主语种（`zh-HANS`）词条进度：**23420 / 23420** (100.0%)
+- 已支持语种：`zh-HANS` (24867 条)
+- 总覆盖模组数：**428** 个（资产包 394 个 / 功能模组 34 个）
+- 主语种（`zh-HANS`）词条进度：**24952 / 24952** (100.0%)
 
 | 分类 | Mod ID | 模组名称 | 词典文件 | 版本 | 已翻/总计 | 完成度 |
 | :---: | :--- | :--- | :--- | :---: | :---: | :---: |
@@ -402,17 +402,37 @@
 | 资产包 | [170522](https://mods.paradoxplaza.com/mods/170522/Windows) | LadaVesta_0e538306de0865f35370b825e01767a5 | [`170522_LadaVesta.json`](./Localization/zh-HANS/Asset/170522_LadaVesta.json) | v4 | 2/2 | 100.0% |
 | 资产包 | [170523](https://mods.paradoxplaza.com/mods/170523/Windows) | LadaAura_8ecd8438e39ae5726bd893b173827738 | [`170523_LadaAura.json`](./Localization/zh-HANS/Asset/170523_LadaAura.json) | v3 | 1/1 | 100.0% |
 | 资产包 | [170526](https://mods.paradoxplaza.com/mods/170526/Windows) | Moskvich3_8d07ee8c383ab1772c78175fdc2dcc80 | [`170526_Moskvich3.json`](./Localization/zh-HANS/Asset/170526_Moskvich3.json) | v3 | 2/2 | 100.0% |
+| 功能模组 | [74539](https://mods.paradoxplaza.com/mods/74539/Windows) | Image Overlay | [`074539_ImageOverlay.json`](./Localization/zh-HANS/Mod/074539_ImageOverlay.json) | v21 | 76/76 | 100.0% |
 | 功能模组 | [75249](https://mods.paradoxplaza.com/mods/75249/Windows) | BrushSizeUnlimiter | [`075249_BrushSizeUnlimiter.json`](./Localization/zh-HANS/Mod/075249_BrushSizeUnlimiter.json) | v9 | 9/9 | 100.0% |
+| 功能模组 | [75426](https://mods.paradoxplaza.com/mods/75426/Windows) | I18N Everywhere | [`075426_I18NEverywhere.json`](./Localization/zh-HANS/Mod/075426_I18NEverywhere.json) | v74 | 28/28 | 100.0% |
+| 功能模组 | [75613](https://mods.paradoxplaza.com/mods/75613/Windows) | Water Features | [`075613_WaterFeatures.json`](./Localization/zh-HANS/Mod/075613_WaterFeatures.json) | v21 | 135/135 | 100.0% |
+| 功能模组 | [75728](https://mods.paradoxplaza.com/mods/75728/Windows) | Extra Landscaping Tools | [`075728_ExtraLandscapingTools.json`](./Localization/zh-HANS/Mod/075728_ExtraLandscapingTools.json) | v17 | 60/60 | 100.0% |
+| 功能模组 | [75816](https://mods.paradoxplaza.com/mods/75816/Windows) | Advanced Line Tool | [`075816_LineTool.json`](./Localization/zh-HANS/Mod/075816_LineTool.json) | v42 | 60/60 | 100.0% |
+| 功能模组 | [75826](https://mods.paradoxplaza.com/mods/75826/Windows) | Plop the Growables | [`075826_PlopTheGrowables.json`](./Localization/zh-HANS/Mod/075826_PlopTheGrowables.json) | v27 | 14/14 | 100.0% |
+| 功能模组 | [75862](https://mods.paradoxplaza.com/mods/75862/Windows) | ExtendedRadio | [`075862_ExtendedRadio.json`](./Localization/zh-HANS/Mod/075862_ExtendedRadio.json) | v22 | 48/48 | 100.0% |
 | 功能模组 | [76050](https://mods.paradoxplaza.com/mods/76050/Windows) | MapTextureReplacer | [`076050_MapTextureReplacer.json`](./Localization/zh-HANS/Mod/076050_MapTextureReplacer.json) | v17 | 19/19 | 100.0% |
+| 功能模组 | [76849](https://mods.paradoxplaza.com/mods/76849/Windows) | Sun Glasses | [`076849_SunGlasses.json`](./Localization/zh-HANS/Mod/076849_SunGlasses.json) | v8 | 29/29 | 100.0% |
+| 功能模组 | [77260](https://mods.paradoxplaza.com/mods/77260/Windows) | Water Visual Tweaks | [`077260_WaterVisualTweaks.json`](./Localization/zh-HANS/Mod/077260_WaterVisualTweaks.json) | v12 | 53/53 | 100.0% |
+| 功能模组 | [78188](https://mods.paradoxplaza.com/mods/78188/Windows) | Extended Tooltip | [`078188_ExtendedTooltip.json`](./Localization/zh-HANS/Mod/078188_ExtendedTooltip.json) | v21 | 176/176 | 100.0% |
+| 功能模组 | [78847](https://mods.paradoxplaza.com/mods/78847/Windows) | Asset Variation Changer | [`078847_AssetVariationChanger.json`](./Localization/zh-HANS/Mod/078847_AssetVariationChanger.json) | v8 | 19/19 | 100.0% |
+| 功能模组 | [79237](https://mods.paradoxplaza.com/mods/79237/Windows) | First Person Camera Continued | [`079237_FirstPersonCameraContinued.json`](./Localization/zh-HANS/Mod/079237_FirstPersonCameraContinued.json) | v25 | 128/128 | 100.0% |
+| 功能模组 | [79634](https://mods.paradoxplaza.com/mods/79634/Windows) | Asset Icon Library | [`079634_AssetIconLibrary.json`](./Localization/zh-HANS/Mod/079634_AssetIconLibrary.json) | v23 | 17/17 | 100.0% |
+| 功能模组 | [80528](https://mods.paradoxplaza.com/mods/80528/Windows) | Extra Detailing Tools | [`080528_ExtraDetailingTools.json`](./Localization/zh-HANS/Mod/080528_ExtraDetailingTools.json) | v18 | 136/136 | 100.0% |
 | 功能模组 | [80529](https://mods.paradoxplaza.com/mods/80529/Windows) | ExtraAssetsImporter | [`080529_ExtraAssetsImporter.json`](./Localization/zh-HANS/Mod/080529_ExtraAssetsImporter.json) | v44 | 48/48 | 100.0% |
 | 功能模组 | [80931](https://mods.paradoxplaza.com/mods/80931/Windows) | ToggleableOverlays | [`080931_ToggleableOverlays.json`](./Localization/zh-HANS/Mod/080931_ToggleableOverlays.json) | v11 | 27/27 | 100.0% |
+| 功能模组 | [86260](https://mods.paradoxplaza.com/mods/86260/Windows) | Compass | [`086260_Compass.json`](./Localization/zh-HANS/Mod/086260_Compass.json) | v5 | 27/27 | 100.0% |
+| 功能模组 | [87190](https://mods.paradoxplaza.com/mods/87190/Windows) | Road Builder | [`087190_RoadBuilder.json`](./Localization/zh-HANS/Mod/087190_RoadBuilder.json) | v44 | 205/205 | 100.0% |
+| 功能模组 | [88893](https://mods.paradoxplaza.com/mods/88893/Windows) | Time and Weather Anarchy | [`088893_TimeWeatherAnarchy.json`](./Localization/zh-HANS/Mod/088893_TimeWeatherAnarchy.json) | v18 | 94/94 | 100.0% |
 | 功能模组 | [91433](https://mods.paradoxplaza.com/mods/91433/Windows) | Info Loom | [`091433_Info_Loom.json`](./Localization/zh-HANS/Mod/091433_Info_Loom.json) | v49 | 874/874 | 100.0% |
 | 功能模组 | [95437](https://mods.paradoxplaza.com/mods/95437/Windows) | RegionFlagIcons | [`095437_RegionFlagIcons.json`](./Localization/zh-HANS/Mod/095437_RegionFlagIcons.json) | v15 | 32/32 | 100.0% |
 | 功能模组 | [95872](https://mods.paradoxplaza.com/mods/95872/Windows) | CameraFieldOfView | [`095872_CameraFieldOfView.json`](./Localization/zh-HANS/Mod/095872_CameraFieldOfView.json) | v2 | 5/5 | 100.0% |
 | 功能模组 | [104707](https://mods.paradoxplaza.com/mods/104707/Windows) | DetailedDescriptions | [`104707_DetailedDescriptions.json`](./Localization/zh-HANS/Mod/104707_DetailedDescriptions.json) | v10 | 32/32 | 100.0% |
 | 功能模组 | [104781](https://mods.paradoxplaza.com/mods/104781/Windows) | VehicleController | [`104781_VehicleController.json`](./Localization/zh-HANS/Mod/104781_VehicleController.json) | v5 | 116/116 | 100.0% |
+| 功能模组 | [105801](https://mods.paradoxplaza.com/mods/105801/Windows) | Asset Update Mod | [`105801_PrefabUpdateMod.json`](./Localization/zh-HANS/Mod/105801_PrefabUpdateMod.json) | v6 | 7/7 | 100.0% |
 | 功能模组 | [124304](https://mods.paradoxplaza.com/mods/124304/Windows) | Advanced Simulation Speed | [`124304_AdvancedSimulationSpeed.json`](./Localization/zh-HANS/Mod/124304_AdvancedSimulationSpeed.json) | v7 | 17/17 | 100.0% |
 | 功能模组 | [138523](https://mods.paradoxplaza.com/mods/138523/Windows) | NodeController | [`138523_NodeController.json`](./Localization/zh-HANS/Mod/138523_NodeController.json) | v13 | 132/132 | 100.0% |
 | 功能模组 | [148616](https://mods.paradoxplaza.com/mods/148616/Windows) | Asset Menu Tweaks | [`148616_AssetMenuTweaks.json`](./Localization/zh-HANS/Mod/148616_AssetMenuTweaks.json) | v8 | 26/26 | 100.0% |
+| 功能模组 | [160320](https://mods.paradoxplaza.com/mods/160320/Windows) | Bridge Builder | [`160320_BridgeBuilder.json`](./Localization/zh-HANS/Mod/160320_BridgeBuilder.json) | v24 | 49/49 | 100.0% |
+| 功能模组 | [160828](https://mods.paradoxplaza.com/mods/160828/Windows) | TransitPlanner | [`160828_TransitPlanner.json`](./Localization/zh-HANS/Mod/160828_TransitPlanner.json) | v2 | 171/171 | 100.0% |
 | 功能模组 | [165052](https://mods.paradoxplaza.com/mods/165052/Windows) | ApartmentPlan | [`165052_ApartmentPlan.json`](./Localization/zh-HANS/Mod/165052_ApartmentPlan.json) | v22 | 727/727 | 100.0% |
 | 功能模组 | [165355](https://mods.paradoxplaza.com/mods/165355/Windows) | MedianGrassReplacement | [`165355_MedianGrassReplacement.json`](./Localization/zh-HANS/Mod/165355_MedianGrassReplacement.json) | v20 | 758/758 | 100.0% |
